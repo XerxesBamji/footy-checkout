@@ -53,14 +53,18 @@ for t,c in [('FIFA World Cup','WC'),('UEFA Euro','EU')]:
         else: hit+=1
         P[i]['rows'].append([c,'',-1,int(k),-1])
 print('tournament scorers matched',hit,'added',miss)
+exec(open(HERE/'teammates.py').read())
 clubs=sorted({r[1] for v in P.values() for r in v['rows']});ci={c:i for i,c in enumerate(clubs)}
 L=[]
 for i,v in P.items():
     if not v['rows']: continue
     a=[v['nm'],v['nat'],v['yr']]
     for c,k,x,y,z in v['rows']: a+=[c,ci[k],x,y,z]
-    L.append((-sum(max(r[2],0) for r in v['rows']),a))
+    L.append((-sum(max(r[2],0) for r in v['rows']),a,i))
 L.sort(key=lambda t:t[0])
 J=lambda a:'[\n'+',\n'.join(json.dumps(x,allow_nan=False,ensure_ascii=False,separators=(',',':')) for x in a)+'\n]\n'
 open(OUT/'players.json','w').write(J([x[1] for x in L]));open(OUT/'clubs.json','w').write(J(clubs))
+# star -> positions in players.json
+at={x[2]:n for n,x in enumerate(L)}
+open(OUT/'teammates.json','w').write('{\n'+',\n'.join(json.dumps(k,ensure_ascii=False)+':'+json.dumps(sorted(at[j] for j in v if j in at),separators=(',',':')) for k,v in MATES.items())+'\n}\n')
 print(len(L),'players',len(clubs),'clubs');import os;print(os.path.getsize(OUT/'players.json'))
