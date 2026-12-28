@@ -1,0 +1,15407 @@
+{
+"awards": {
+"PFA Team of the Year": [
+"Aaron Ramsdale",
+"Adam Lallana",
+"Alan Shearer",
+"Alan Wright",
+"Alexander Isak",
+"Alexis Mac Allister",
+"Alexis Sánchez",
+"Alisson Becker",
+"Andrew Johnson",
+"Andy Cole",
+"Andy Robertson",
+"Antoine Semenyo",
+"Antonio Rüdiger",
+"Antonio Valencia",
+"Arjen Robben",
+"Ashley Cole",
+"Ashley Young",
+"Aymeric Laporte",
+"Bacary Sagna",
+"Bernardo Silva",
+"Brad Friedel",
+"Branislav Ivanović",
+"Bruno Fernandes",
+"Bukayo Saka",
+"Carlos Tevez",
+"Cesc Fàbregas",
+"Chris Sutton",
+"Chris Wood",
+"Christian Eriksen",
+"Colin Hendry",
+"Cristiano Ronaldo",
+"Daniel Sturridge",
+"Danny Rose",
+"Darren Fletcher",
+"David Bardsley",
+"David Batty",
+"David Beckham",
+"David Ginola",
+"David James",
+"David Luiz",
+"David Raya",
+"David Seaman",
+"David Silva",
+"David de Gea",
+"Declan Rice",
+"Dele Alli",
+"Denis Irwin",
+"Dennis Bergkamp",
+"Didier Drogba",
+"Diego Costa",
+"Dimitar Berbatov",
+"Dimitri Payet",
+"Dwight Yorke",
+"Eden Hazard",
+"Ederson",
+"Edwin van der Sar",
+"Emmanuel Adebayor",
+"Emmanuel Petit",
+"Eric Cantona",
+"Erling Haaland",
+"Fabien Barthez",
+"Fabricio Coloccini",
+"Fernandinho",
+"Fernando Torres",
+"Frank Lampard",
+"Gabriel",
+"Gareth Bale",
+"Gary Cahill",
+"Gary Kelly",
+"Gary McAllister",
+"Gary Neville",
+"Gary Pallister",
+"Gary Speed",
+"Gaël Clichy",
+"Glen Johnson",
+"Graeme Le Saux",
+"Harry Kane",
+"Harry Kewell",
+"Héctor Bellerín",
+"Ian Harte",
+"Ian Wright",
+"Igor Thiago",
+"Jaap Stam",
+"Jack Wilshere",
+"James Milner",
+"Jamie Carragher",
+"Jamie Vardy",
+"Jan Vertonghen",
+"Joe Cole",
+"Joe Hart",
+"John Stones",
+"John Terry",
+"Jordan Henderson",
+"João Cancelo",
+"Juan Mata",
+"Jurriën Timber",
+"Jürgen Klinsmann",
+"Kevin De Bruyne",
+"Kevin Phillips",
+"Kieran Trippier",
+"Kieron Dyer",
+"Kyle Walker",
+"Lauren",
+"Leighton Baines",
+"Les Ferdinand",
+"Luis Suárez",
+"Luke Shaw",
+"Marcos Alonso",
+"Mark Wright",
+"Martin Ødegaard",
+"Matt Le Tissier",
+"Matz Sels",
+"Michael Carrick",
+"Michael Owen",
+"Milos Kerkez",
+"Mohamed Salah",
+"N'Golo Kanté",
+"Nani",
+"Nemanja Matić",
+"Nemanja Vidić",
+"Nick Pope",
+"Nicky Butt",
+"Nico O'Reilly",
+"Nicolas Anelka",
+"Nicolás Otamendi",
+"Nigel Martyn",
+"Ollie Watkins",
+"Pablo Zabaleta",
+"Pascal Chimbonda",
+"Patrice Evra",
+"Patrick Vieira",
+"Paul Ince",
+"Paul McGrath",
+"Paul Pogba",
+"Paul Scholes",
+"Peter Beardsley",
+"Peter Schmeichel",
+"Petr Čech",
+"Phil Foden",
+"Philippe Coutinho",
+"Pierre-Emerick Aubameyang",
+"Raheem Sterling",
+"Rayan Cherki",
+"Richard Dunne",
+"Rio Ferdinand",
+"Riyad Mahrez",
+"Rob Jones",
+"Rob Lee",
+"Robert Pires",
+"Robin van Persie",
+"Rodri",
+"Romelu Lukaku",
+"Roy Keane",
+"Ruud Gullit",
+"Ruud van Nistelrooy",
+"Ryan Bertrand",
+"Ryan Giggs",
+"Ryan Gravenberch",
+"Rúben Dias",
+"Sadio Mané",
+"Sami Hyypiä",
+"Samir Nasri",
+"Scott Parker",
+"Sergio Agüero",
+"Shaun Wright-Phillips",
+"Shay Given",
+"Sol Campbell",
+"Son Heung-min",
+"Stephen Carr",
+"Steve Finnan",
+"Steve McManaman",
+"Steve Stone",
+"Steven Gerrard",
+"Stig Inge Bjørnebye",
+"Sylvinho",
+"Séamus Coleman",
+"Teddy Sheringham",
+"Thiago",
+"Thierry Henry",
+"Thomas Vermaelen",
+"Tim Flowers",
+"Tim Howard",
+"Tim Sherwood",
+"Toby Alderweireld",
+"Tony Adams",
+"Tony Dorigo",
+"Trent Alexander-Arnold",
+"Ugo Ehiogu",
+"Vincent Kompany",
+"Virgil van Dijk",
+"Wayne Bridge",
+"Wayne Rooney",
+"Wes Brown",
+"Wes Morgan",
+"William Gallas",
+"William Saliba",
+"Yaya Touré",
+"Çağlar Söyüncü",
+"İlkay Gündoğan"
+],
+"Premier League Player of the Month": [
+"Aaron Ramsey",
+"Adam Johnson",
+"Adam Le Fondre",
+"Alan Shearer",
+"Alan Smith",
+"Alex Manninger",
+"Alexander Isak",
+"Alexis Mac Allister",
+"Andrei Kanchelskis",
+"Andrew Johnson",
+"Andrey Arshavin",
+"André Ayew",
+"Andy Cole",
+"Anthony Martial",
+"Antoine Semenyo",
+"Anton Ferdinand",
+"Arjen Robben",
+"Ashley Young",
+"Bruno Fernandes",
+"Bryan Mbeumo",
+"Bukayo Saka",
+"Carlos Tevez",
+"Cesc Fàbregas",
+"Charlie Austin",
+"Chris Sutton",
+"Chris Waddle",
+"Chris Wood",
+"Christian Benteke",
+"Cole Palmer",
+"Connor Wickham",
+"Cristiano Ronaldo",
+"Daniel Sturridge",
+"Danny Murphy",
+"Darren Bent",
+"David Beckham",
+"David Ginola",
+"David Luiz",
+"David Seaman",
+"David Silva",
+"David de Gea",
+"Deco",
+"Dele Alli",
+"Demba Ba",
+"Dennis Bergkamp",
+"Diafra Sakho",
+"Diego Costa",
+"Dimitar Berbatov",
+"Diogo Jota",
+"Dion Dublin",
+"Dominic Calvert-Lewin",
+"Dominic Solanke",
+"Duncan Ferguson",
+"Dwight Yorke",
+"Eden Hazard",
+"Edin Džeko",
+"Edu",
+"Emmanuel Petit",
+"Eric Cantona",
+"Erling Haaland",
+"Fernando Torres",
+"Florent Malouda",
+"Florian Wirtz",
+"Frank Lampard",
+"Fraser Forster",
+"Freddie Ljungberg",
+"Gabriel Agbonlahor",
+"Gareth Bale",
+"Gareth Southgate",
+"Gary McAllister",
+"Gianfranco Zola",
+"Graziano Pellè",
+"Gylfi Sigurðsson",
+"Harry Kane",
+"Harry Maguire",
+"Ian Wright",
+"Igor Thiago",
+"Jack Grealish",
+"James Beattie",
+"James Maddison",
+"Jamie Vardy",
+"Jan Vertonghen",
+"Jay-Jay Okocha",
+"Jermain Defoe",
+"Jesse Lingard",
+"Jimmy Bullard",
+"Joe Cole",
+"Joe Willock",
+"Johan Elmander",
+"John Terry",
+"José Antonio Reyes",
+"João Pedro",
+"Joël Matip",
+"Juan Mata",
+"Juan Sebastián Verón",
+"Juninho Paulista",
+"Justin Kluivert",
+"Jürgen Klinsmann",
+"Kelechi Iheanacho",
+"Kevin Campbell",
+"Kevin Davies",
+"Kevin Nolan",
+"Kevin Phillips",
+"Ledley King",
+"Leroy Sané",
+"Louis Saha",
+"Lucas Moura",
+"Luis Suárez",
+"Marcus Bent",
+"Marcus Rashford",
+"Mark Schwarzer",
+"Marouane Fellaini",
+"Martin Ødegaard",
+"Matt Le Tissier",
+"Micah Richards",
+"Michael Owen",
+"Michail Antonio",
+"Mickey Evans",
+"Miguel Almirón",
+"Mikael Forssell",
+"Mohamed Salah",
+"Morgan Gibbs-White",
+"Muzzy Izzet",
+"Nemanja Vidić",
+"Nicolas Anelka",
+"Nicolas Jackson",
+"Nikica Jelavić",
+"Odion Ighalo",
+"Olivier Giroud",
+"Pascal Groß",
+"Patrik Berger",
+"Paul Ince",
+"Paul Merson",
+"Paul Robinson",
+"Paul Scholes",
+"Paulo Wanchope",
+"Peter Odemwingie",
+"Petr Čech",
+"Phil Jagielka",
+"Pierre-Emerick Aubameyang",
+"Rafael van der Vaart",
+"Raheem Sterling",
+"Rasmus Højlund",
+"Ray Parlour",
+"Rio Ferdinand",
+"Rob Lee",
+"Robbie Earle",
+"Robbie Fowler",
+"Robbie Keane",
+"Robert Pires",
+"Robin van Persie",
+"Rodrigo Muniz",
+"Romelu Lukaku",
+"Roque Santa Cruz",
+"Roy Keane",
+"Ruud van Nistelrooy",
+"Ryan Giggs",
+"Sadio Mané",
+"Sami Hyypiä",
+"Samir Nasri",
+"Scott Parker",
+"Sergio Agüero",
+"Son Heung-min",
+"Stan Collymore",
+"Steve McManaman",
+"Steven Fletcher",
+"Steven Gerrard",
+"Stuart Pearce",
+"Sylvain Wiltord",
+"Teddy Sheringham",
+"Teemu Pukki",
+"Thierry Henry",
+"Tim Flowers",
+"Tim Krul",
+"Tony Yeboah",
+"Trent Alexander-Arnold",
+"Trevor Sinclair",
+"Virgil van Dijk",
+"Wayne Rooney",
+"Wilfried Zaha",
+"Zlatan Ibrahimović",
+"İlkay Gündoğan"
+],
+"Premier League Goal of the Month": [
+"Aaron Ramsey",
+"Alejandro Garnacho",
+"Alexander Isak",
+"Alexandre Lacazette",
+"Alexis Mac Allister",
+"Alireza Jahanbakhsh",
+"Allan Saint-Maximin",
+"Andros Townsend",
+"André Schürrle",
+"Andy Carroll",
+"Anthony Elanga",
+"Anthony Knockaert",
+"Antonio Valencia",
+"Bruno Fernandes",
+"Carlos Baleba",
+"Charlie Daniels",
+"Christian Eriksen",
+"Cole Palmer",
+"Cristhian Stuani",
+"Cristiano Ronaldo",
+"Daniel Sturridge",
+"Danny Ings",
+"David Brooks",
+"Demarai Gray",
+"Diego Gómez",
+"Dimitri Payet",
+"Dominic Solanke",
+"Dominik Szoboszlai",
+"Eden Hazard",
+"Edinson Cavani",
+"Emiliano Buendía",
+"Erik Lamela",
+"Fabian Schär",
+"Harrison Reed",
+"Harry Wilson",
+"Harvey Barnes",
+"Henrikh Mkhitaryan",
+"Ivan Toney",
+"James Maddison",
+"Jamie Vardy",
+"Jean Michaël Seri",
+"Jens Cajuste",
+"Jermain Defoe",
+"Jesse Lingard",
+"Jhon Durán",
+"Jonny",
+"Jordan Henderson",
+"Kaoru Mitoma",
+"Kevin De Bruyne",
+"Kobbie Mainoo",
+"Lewis Dunk",
+"Manuel Lanzini",
+"Marcus Rashford",
+"Martín Zubimendi",
+"Mateo Kovačić",
+"Matheus Nunes",
+"Matty Longstaff",
+"Matěj Vydra",
+"Michael Olise",
+"Miguel Almirón",
+"Mohamed Salah",
+"Moussa Djenepo",
+"Nicolas Jackson",
+"Ola Aina",
+"Oscar Bobb",
+"Pedro",
+"Rodri",
+"Saman Ghoddos",
+"Sofiane Boufal",
+"Son Heung-min",
+"Sébastien Haller",
+"Tyler Adams",
+"Victor Wanyama",
+"Wayne Rooney",
+"Wilfried Zaha",
+"William Osula",
+"Willian"
+],
+"hat-trick": [
+"Aaron Ramsey",
+"Adam Johnson",
+"Afonso Alves",
+"Alan Shearer",
+"Alexander Isak",
+"Alexis Sánchez",
+"Amad Diallo",
+"Andre Gray",
+"Andrei Arshavin",
+"Andrei Kanchelskis",
+"Andrew Johnson",
+"André Schürrle",
+"Andy Booth",
+"Andy Carroll",
+"Andy Cole",
+"Andy Sinton",
+"Anthony Martial",
+"Arouna Koné",
+"Aruna Dindane",
+"Ayoze Pérez",
+"Benjani Mwaruwari",
+"Bernardo Silva",
+"Bradley Allen",
+"Brian Deane",
+"Bruno Fernandes",
+"Callum Wilson",
+"Carlos Tevez",
+"Charlie Austin",
+"Chris Armstrong",
+"Chris Bart-Williams",
+"Chris Sutton",
+"Chris Wood",
+"Christian Benteke",
+"Christian Pulisic",
+"Clint Dempsey",
+"Clive Mendonca",
+"Cole Palmer",
+"Cristiano Ronaldo",
+"Dango Ouattara",
+"Daniel Sturridge",
+"Darren Bent",
+"Darren Huckerby",
+"David Bentley",
+"Dean Holdsworth",
+"Dean Saunders",
+"Dean Windass",
+"Demba Ba",
+"Dennis Bergkamp",
+"Didier Drogba",
+"Diego Costa",
+"Dimitar Berbatov",
+"Diogo Jota",
+"Dion Dublin",
+"Dirk Kuyt",
+"Dominic Calvert-Lewin",
+"Dominic Solanke",
+"Duncan Ferguson",
+"Dwight Yorke",
+"Eberechi Eze",
+"Eddie Nketiah",
+"Eden Hazard",
+"Edin Džeko",
+"Efan Ekoku",
+"Eiður Guðjohnsen",
+"Elijah Adebayo",
+"Emile Heskey",
+"Emmanuel Adebayor",
+"Eric Cantona",
+"Erling Haaland",
+"Evan Ferguson",
+"Fabrizio Ravanelli",
+"Fernando Torres",
+"Ferran Torres",
+"Frank Lampard",
+"Freddie Ljungberg",
+"Fredi Bobic",
+"Gabriel Agbonlahor",
+"Gabriel Jesus",
+"Gareth Bale",
+"Gary McAllister",
+"Gary Speed",
+"Gavin Peacock",
+"Georginio Wijnaldum",
+"Gerard Deulofeu",
+"Gianfranco Zola",
+"Gianluca Vialli",
+"Gordon Strachan",
+"Harry Kane",
+"Henri Camara",
+"Ian Marshall",
+"Ian Wright",
+"Igor Thiago",
+"Ivan Toney",
+"Jack Harrison",
+"James Beattie",
+"Jamie Vardy",
+"Jan Åge Fjørtoft",
+"Jarrod Bowen",
+"Jean-Philippe Mateta",
+"Jermain Defoe",
+"Jermaine Pennant",
+"Jimmy Floyd Hasselbaink",
+"John Carew",
+"John Hendrie",
+"Jonathan Walters",
+"Jordi Gómez",
+"Joshua King",
+"Justin Kluivert",
+"Jürgen Klinsmann",
+"Kelechi Iheanacho",
+"Kevin Campbell",
+"Kevin De Bruyne",
+"Kevin Gallacher",
+"Kevin Lisbie",
+"Kevin Nolan",
+"Kevin Phillips",
+"Kevin Schade",
+"Leandro Trossard",
+"Leon Best",
+"Les Ferdinand",
+"Louis Saha",
+"Lucas Moura",
+"Luis Suárez",
+"Luke Moore",
+"Marc Overmars",
+"Marcus Bent",
+"Marcus Stewart",
+"Mario Balotelli",
+"Mark Hughes",
+"Mark Robins",
+"Mark Viduka",
+"Mark Walters",
+"Marlon Harewood",
+"Mason Mount",
+"Matheus Cunha",
+"Matthew Le Tissier",
+"Maxi Rodríguez",
+"Michael Bridges",
+"Michael Owen",
+"Michail Antonio",
+"Micky Quinn",
+"Mikael Forssell",
+"Milan Baroš",
+"Mohamed Salah",
+"Morgan Gibbs-White",
+"Nick Barmby",
+"Nicolas Anelka",
+"Nicolas Jackson",
+"Noni Madueke",
+"Nwankwo Kanu",
+"Ole Gunnar Solskjær",
+"Olivier Giroud",
+"Ollie Watkins",
+"Omar Marmoush",
+"Patrick Bamford",
+"Patrik Berger",
+"Paul Kitson",
+"Paul Scholes",
+"Paulo Wanchope",
+"Pavel Pogrebnyak",
+"Peter Beardsley",
+"Peter Crouch",
+"Peter Ndlovu",
+"Peter Odemwingie",
+"Phil Foden",
+"Pierre-Emerick Aubameyang",
+"Raheem Sterling",
+"Ray Parlour",
+"Riyad Mahrez",
+"Robbie Fowler",
+"Robbie Keane",
+"Robert Earnshaw",
+"Robert Pires",
+"Roberto Firmino",
+"Robin van Persie",
+"Rod Wallace",
+"Romelu Lukaku",
+"Roque Santa Cruz",
+"Ruud van Nistelrooy",
+"Sadio Mané",
+"Salomon Kalou",
+"Salomón Rondón",
+"Samuel Eto'o",
+"Santi Cazorla",
+"Savo Milošević",
+"Sergio Agüero",
+"Shinji Kagawa",
+"Somen Tchoyi",
+"Stan Collymore",
+"Steffen Iversen",
+"Steve Watson",
+"Steven Gerrard",
+"Steven Naismith",
+"Sylvain Wiltord",
+"Tammy Abraham",
+"Teddy Sheringham",
+"Teemu Pukki",
+"Theo Walcott",
+"Thierry Henry",
+"Tommy Johnson",
+"Tony Cottee",
+"Tony Yeboah",
+"Tore André Flo",
+"Wayne Rooney",
+"Yannick Bolasie",
+"Yaya Touré",
+"Yossi Benayoun",
+"Álvaro Morata"
+]
+},
+"euros": {
+"1996|England": [
+[
+"David Seaman",
+"1963-09-19"
+],
+[
+"Gary Neville",
+"1975-02-18"
+],
+[
+"Stuart Pearce",
+"1962-04-24"
+],
+[
+"Paul Ince",
+"1967-10-21"
+],
+[
+"Tony Adams",
+"1966-10-10"
+],
+[
+"Gareth Southgate",
+"1970-09-03"
+],
+[
+"David Platt",
+"1966-06-10"
+],
+[
+"Paul Gascoigne",
+"1967-05-27"
+],
+[
+"Alan Shearer",
+"1970-08-13"
+],
+[
+"Teddy Sheringham",
+"1966-04-02"
+],
+[
+"Darren Anderton",
+"1972-03-03"
+],
+[
+"Steve Howey",
+"1971-10-26"
+],
+[
+"Tim Flowers",
+"1967-02-03"
+],
+[
+"Nick Barmby",
+"1974-02-11"
+],
+[
+"Jamie Redknapp",
+"1973-06-25"
+],
+[
+"Sol Campbell",
+"1974-09-18"
+],
+[
+"Steve McManaman",
+"1972-02-11"
+],
+[
+"Les Ferdinand",
+"1966-12-08"
+],
+[
+"Phil Neville",
+"1977-01-21"
+],
+[
+"Steve Stone",
+"1971-08-20"
+],
+[
+"Robbie Fowler",
+"1975-04-09"
+],
+[
+"Ian Walker",
+"1971-10-31"
+]
+],
+"1996|Netherlands": [
+[
+"Edwin van der Sar",
+"1970-10-29"
+],
+[
+"Michael Reiziger",
+"1973-05-03"
+],
+[
+"Danny Blind",
+"1961-08-01"
+],
+[
+"Clarence Seedorf",
+"1976-04-01"
+],
+[
+"Jaap Stam",
+"1972-07-17"
+],
+[
+"Ronald de Boer",
+"1970-05-15"
+],
+[
+"Gaston Taument",
+"1970-10-01"
+],
+[
+"Edgar Davids",
+"1973-03-13"
+],
+[
+"Patrick Kluivert",
+"1976-07-01"
+],
+[
+"Dennis Bergkamp",
+"1969-05-10"
+],
+[
+"Peter Hoekstra",
+"1973-04-04"
+],
+[
+"Aron Winter",
+"1967-03-01"
+],
+[
+"Arthur Numan",
+"1969-12-14"
+],
+[
+"Richard Witschge",
+"1969-09-20"
+],
+[
+"Winston Bogarde",
+"1970-10-22"
+],
+[
+"Ed de Goey",
+"1966-12-20"
+],
+[
+"Jordi Cruyff",
+"1974-02-09"
+],
+[
+"Johan de Kock",
+"1964-10-25"
+],
+[
+"Youri Mulder",
+"1969-03-23"
+],
+[
+"Phillip Cocu",
+"1970-10-29"
+],
+[
+"Ruud Hesp",
+"1965-10-31"
+],
+[
+"John Veldman",
+"1968-02-24"
+]
+],
+"1996|Scotland": [
+[
+"Jim Leighton",
+"1958-07-24"
+],
+[
+"Stewart McKimmie",
+"1962-10-27"
+],
+[
+"Tom Boyd",
+"1965-11-24"
+],
+[
+"Colin Calderwood",
+"1965-01-20"
+],
+[
+"Colin Hendry",
+"1965-12-07"
+],
+[
+"Derek Whyte",
+"1968-08-31"
+],
+[
+"John Spencer",
+"1970-09-11"
+],
+[
+"Stuart McCall",
+"1964-06-10"
+],
+[
+"Ally McCoist",
+"1962-09-24"
+],
+[
+"Gary McAllister",
+"1964-12-25"
+],
+[
+"John Collins",
+"1968-01-31"
+],
+[
+"Andy Goram",
+"1964-04-13"
+],
+[
+"Tosh McKinlay",
+"1964-12-03"
+],
+[
+"Gordon Durie",
+"1965-12-06"
+],
+[
+"Eoin Jess",
+"1970-12-13"
+],
+[
+"Craig Burley",
+"1971-09-24"
+],
+[
+"Billy McKinlay",
+"1969-04-22"
+],
+[
+"Kevin Gallacher",
+"1966-11-23"
+],
+[
+"Darren Jackson",
+"1966-07-25"
+],
+[
+"Scott Booth",
+"1971-12-16"
+],
+[
+"Scot Gemmill",
+"1971-01-02"
+],
+[
+"Nicky Walker",
+"1962-09-29"
+]
+],
+"1996|Switzerland": [
+[
+"Marco Pascolo",
+"1966-05-09"
+],
+[
+"Marc Hottiger",
+"1967-11-07"
+],
+[
+"Yvan Quentin",
+"1970-05-02"
+],
+[
+"Stéphane Henchoz",
+"1974-09-07"
+],
+[
+"Alain Geiger",
+"1960-11-05"
+],
+[
+"Raphaël Wicky",
+"1977-04-26"
+],
+[
+"Sébastien Fournier",
+"1971-06-27"
+],
+[
+"Patrick Sylvestre",
+"1968-09-01"
+],
+[
+"Marco Grassi",
+"1968-08-08"
+],
+[
+"Ciriaco Sforza",
+"1970-03-02"
+],
+[
+"Stéphane Chapuisat",
+"1969-06-28"
+],
+[
+"Stephan Lehmann",
+"1963-08-15"
+],
+[
+"Sébastien Jeanneret",
+"1973-12-12"
+],
+[
+"Kubilay Türkyilmaz",
+"1967-03-04"
+],
+[
+"Ramon Vega",
+"1971-06-14"
+],
+[
+"Marcel Koller",
+"1960-11-11"
+],
+[
+"Johann Vogel",
+"1977-03-08"
+],
+[
+"Régis Rothenbühler",
+"1970-10-11"
+],
+[
+"David Sesa",
+"1973-07-10"
+],
+[
+"Alexandre Comisetti",
+"1973-07-21"
+],
+[
+"Christophe Bonvin",
+"1965-04-14"
+],
+[
+"Joël Corminboeuf",
+"1964-03-16"
+]
+],
+"1996|Bulgaria": [
+[
+"Borislav Mihaylov",
+"1963-02-12"
+],
+[
+"Radostin Kishishev",
+"1974-07-30"
+],
+[
+"Trifon Ivanov",
+"1965-07-27"
+],
+[
+"Iliyan Kiryakov",
+"1967-08-04"
+],
+[
+"Petar Hubchev",
+"1964-02-26"
+],
+[
+"Zlatko Yankov",
+"1966-06-07"
+],
+[
+"Emil Kostadinov",
+"1967-08-12"
+],
+[
+"Hristo Stoichkov",
+"1966-02-08"
+],
+[
+"Lyuboslav Penev",
+"1966-08-31"
+],
+[
+"Krasimir Balakov",
+"1966-03-29"
+],
+[
+"Yordan Letchkov",
+"1967-07-09"
+],
+[
+"Dimitar Popov",
+"1970-02-27"
+],
+[
+"Boncho Genchev",
+"1964-07-07"
+],
+[
+"Nasko Sirakov",
+"1962-04-26"
+],
+[
+"Ivaylo Yordanov",
+"1968-04-22"
+],
+[
+"Daniel Borimirov",
+"1970-01-15"
+],
+[
+"Emil Kremenliev",
+"1969-08-13"
+],
+[
+"Tsanko Tsvetanov",
+"1970-01-06"
+],
+[
+"Gosho Ginchev",
+"1969-02-02"
+],
+[
+"Georgi Donkov",
+"1970-06-02"
+],
+[
+"Ivo Georgiev",
+"1972-05-12"
+],
+[
+"Zdravko Zdravkov",
+"1970-10-04"
+]
+],
+"1996|France": [
+[
+"Bernard Lama",
+"1963-04-07"
+],
+[
+"Jocelyn Angloma",
+"1965-08-07"
+],
+[
+"Éric Di Meco",
+"1963-09-07"
+],
+[
+"Frank Leboeuf",
+"1968-01-22"
+],
+[
+"Laurent Blanc",
+"1965-11-19"
+],
+[
+"Vincent Guérin",
+"1965-11-22"
+],
+[
+"Didier Deschamps",
+"1968-10-15"
+],
+[
+"Marcel Desailly",
+"1968-09-07"
+],
+[
+"Youri Djorkaeff",
+"1968-03-09"
+],
+[
+"Zinedine Zidane",
+"1972-06-23"
+],
+[
+"Patrice Loko",
+"1970-02-06"
+],
+[
+"Bixente Lizarazu",
+"1969-12-09"
+],
+[
+"Christophe Dugarry",
+"1972-03-24"
+],
+[
+"Sabri Lamouchi",
+"1971-11-09"
+],
+[
+"Lilian Thuram",
+"1972-01-01"
+],
+[
+"Fabien Barthez",
+"1971-06-28"
+],
+[
+"Mickaël Madar",
+"1968-05-08"
+],
+[
+"Reynald Pedros",
+"1971-10-10"
+],
+[
+"Christian Karembeu",
+"1970-12-03"
+],
+[
+"Alain Roche",
+"1967-10-14"
+],
+[
+"Corentin Martins",
+"1969-07-11"
+],
+[
+"Bruno Martini",
+"1962-01-25"
+]
+],
+"1996|Romania": [
+[
+"Bogdan Stelea",
+"1967-12-05"
+],
+[
+"Dan Petrescu",
+"1967-12-22"
+],
+[
+"Daniel Prodan",
+"1972-03-23"
+],
+[
+"Miodrag Belodedici",
+"1964-05-20"
+],
+[
+"Ioan Lupescu",
+"1968-12-09"
+],
+[
+"Gheorghe Popescu",
+"1967-10-09"
+],
+[
+"Marius Lăcătuș",
+"1964-04-05"
+],
+[
+"Ioan Sabău",
+"1968-02-12"
+],
+[
+"Florin Răducioiu",
+"1970-03-17"
+],
+[
+"Gheorghe Hagi",
+"1965-02-05"
+],
+[
+"Dorinel Munteanu",
+"1968-06-25"
+],
+[
+"Florin Prunea",
+"1968-08-08"
+],
+[
+"Tibor Selymes",
+"1970-05-14"
+],
+[
+"Constantin Gâlcă",
+"1972-03-08"
+],
+[
+"Anton Doboș",
+"1965-10-13"
+],
+[
+"Gheorghe Mihali",
+"1965-12-09"
+],
+[
+"Iulian Filipescu",
+"1974-03-29"
+],
+[
+"Ovidiu Stîngă",
+"1972-12-05"
+],
+[
+"Adrian Ilie",
+"1974-04-20"
+],
+[
+"Viorel Moldovan",
+"1972-07-08"
+],
+[
+"Ion Vlădoiu",
+"1968-11-05"
+],
+[
+"Florin Tene",
+"1968-11-10"
+]
+],
+"1996|Spain": [
+[
+"Andoni Zubizarreta",
+"1961-10-23"
+],
+[
+"Juanma López",
+"1969-09-03"
+],
+[
+"Alberto Belsué",
+"1968-03-02"
+],
+[
+"Rafael Alkorta",
+"1968-09-16"
+],
+[
+"Abelardo",
+"1970-04-19"
+],
+[
+"Fernando Hierro",
+"1968-03-23"
+],
+[
+"José Amavisca",
+"1971-06-19"
+],
+[
+"Julen Guerrero",
+"1974-01-07"
+],
+[
+"Juan Antonio Pizzi",
+"1968-06-07"
+],
+[
+"Donato",
+"1962-12-30"
+],
+[
+"Alfonso",
+"1972-09-26"
+],
+[
+"Sergi",
+"1971-12-28"
+],
+[
+"Santiago Cañizares",
+"1969-12-18"
+],
+[
+"Kiko",
+"1972-04-26"
+],
+[
+"José Luis Caminero",
+"1967-11-08"
+],
+[
+"Jorge Otero",
+"1969-01-28"
+],
+[
+"Javier Manjarín",
+"1969-12-31"
+],
+[
+"Guillermo Amor",
+"1967-12-04"
+],
+[
+"Julio Salinas",
+"1962-09-11"
+],
+[
+"Miguel Ángel Nadal",
+"1966-07-28"
+],
+[
+"Luis Enrique",
+"1970-05-08"
+],
+[
+"José Francisco Molina",
+"1970-08-08"
+]
+],
+"1996|Czech Republic": [
+[
+"Petr Kouba",
+"1969-11-28"
+],
+[
+"Radoslav Látal",
+"1970-01-06"
+],
+[
+"Jan Suchopárek",
+"1969-09-23"
+],
+[
+"Pavel Nedvěd",
+"1972-08-30"
+],
+[
+"Miroslav Kadlec",
+"1964-06-22"
+],
+[
+"Václav Němeček",
+"1967-01-25"
+],
+[
+"Jiří Němec",
+"1966-05-15"
+],
+[
+"Karel Poborský",
+"1972-03-30"
+],
+[
+"Pavel Kuka",
+"1968-07-19"
+],
+[
+"Radek Drulák",
+"1962-01-12"
+],
+[
+"Martin Frýdek",
+"1969-03-09"
+],
+[
+"Luboš Kubík",
+"1964-01-20"
+],
+[
+"Radek Bejbl",
+"1972-08-29"
+],
+[
+"Patrik Berger",
+"1973-11-10"
+],
+[
+"Michal Horňák",
+"1970-04-28"
+],
+[
+"Pavel Srníček",
+"1968-03-10"
+],
+[
+"Vladimír Šmicer",
+"1973-05-24"
+],
+[
+"Martin Kotůlek",
+"1969-09-11"
+],
+[
+"Karel Rada",
+"1971-03-02"
+],
+[
+"Pavel Novotný",
+"1973-09-14"
+],
+[
+"Milan Kerbr",
+"1967-06-09"
+],
+[
+"Ladislav Maier",
+"1966-01-04"
+]
+],
+"1996|Germany": [
+[
+"Andreas Köpke",
+"1962-03-12"
+],
+[
+"Stefan Reuter",
+"1966-10-16"
+],
+[
+"Marco Bode",
+"1969-07-23"
+],
+[
+"Steffen Freund",
+"1970-01-19"
+],
+[
+"Thomas Helmer",
+"1965-04-21"
+],
+[
+"Matthias Sammer",
+"1967-09-05"
+],
+[
+"Andreas Möller",
+"1967-09-02"
+],
+[
+"Mehmet Scholl",
+"1970-10-16"
+],
+[
+"Fredi Bobic",
+"1971-10-30"
+],
+[
+"Thomas Häßler",
+"1966-05-30"
+],
+[
+"Stefan Kuntz",
+"1962-10-30"
+],
+[
+"Oliver Kahn",
+"1969-06-15"
+],
+[
+"Mario Basler",
+"1968-12-18"
+],
+[
+"Markus Babbel",
+"1972-09-08"
+],
+[
+"Jürgen Kohler",
+"1965-10-06"
+],
+[
+"René Schneider",
+"1973-02-01"
+],
+[
+"Christian Ziege",
+"1972-02-01"
+],
+[
+"Jürgen Klinsmann",
+"1964-07-30"
+],
+[
+"Thomas Strunz",
+"1968-04-25"
+],
+[
+"Oliver Bierhoff",
+"1968-05-01"
+],
+[
+"Dieter Eilts",
+"1964-12-13"
+],
+[
+"Oliver Reck",
+"1965-02-27"
+],
+[
+"Jens Todt",
+"1970-01-05"
+]
+],
+"1996|Italy": [
+[
+"Angelo Peruzzi",
+"1970-02-16"
+],
+[
+"Luigi Apolloni",
+"1967-05-02"
+],
+[
+"Paolo Maldini",
+"1968-06-26"
+],
+[
+"Amedeo Carboni",
+"1965-04-06"
+],
+[
+"Alessandro Costacurta",
+"1966-04-24"
+],
+[
+"Alessandro Nesta",
+"1976-03-19"
+],
+[
+"Roberto Donadoni",
+"1963-09-09"
+],
+[
+"Roberto Mussi",
+"1963-08-25"
+],
+[
+"Moreno Torricelli",
+"1970-01-23"
+],
+[
+"Demetrio Albertini",
+"1971-08-23"
+],
+[
+"Dino Baggio",
+"1971-07-24"
+],
+[
+"Francesco Toldo",
+"1971-12-02"
+],
+[
+"Fabio Rossitto",
+"1971-09-21"
+],
+[
+"Alessandro Del Piero",
+"1974-11-09"
+],
+[
+"Angelo Di Livio",
+"1966-07-26"
+],
+[
+"Roberto Di Matteo",
+"1970-05-29"
+],
+[
+"Diego Fuser",
+"1968-11-11"
+],
+[
+"Pierluigi Casiraghi",
+"1969-03-04"
+],
+[
+"Enrico Chiesa",
+"1970-12-29"
+],
+[
+"Fabrizio Ravanelli",
+"1968-11-12"
+],
+[
+"Gianfranco Zola",
+"1966-07-05"
+],
+[
+"Luca Bucci",
+"1969-03-13"
+]
+],
+"1996|Russia": [
+[
+"Dmitri Kharine",
+"1968-08-16"
+],
+[
+"Omari Tetradze",
+"1969-10-13"
+],
+[
+"Yuri Nikiforov",
+"1970-09-16"
+],
+[
+"Ilya Tsymbalar",
+"1969-06-17"
+],
+[
+"Yuri Kovtun",
+"1970-01-05"
+],
+[
+"Valery Karpin",
+"1969-02-02"
+],
+[
+"Viktor Onopko",
+"1969-10-14"
+],
+[
+"Andrei Kanchelskis",
+"1969-01-23"
+],
+[
+"Igor Kolyvanov",
+"1968-03-06"
+],
+[
+"Aleksandr Mostovoi",
+"1968-08-22"
+],
+[
+"Sergei Kiriakov",
+"1970-01-01"
+],
+[
+"Stanislav Cherchesov",
+"1963-09-02"
+],
+[
+"Yevgeni Bushmanov",
+"1971-11-02"
+],
+[
+"Igor Dobrovolski",
+"1967-08-27"
+],
+[
+"Igor Shalimov",
+"1969-02-02"
+],
+[
+"Igor Simutenkov",
+"1973-04-03"
+],
+[
+"Vladimir Beschastnykh",
+"1974-04-01"
+],
+[
+"Igor Yanovsky",
+"1974-08-03"
+],
+[
+"Vladislav Radimov",
+"1975-11-26"
+],
+[
+"Sergei Gorlukovich",
+"1961-11-18"
+],
+[
+"Dmitri Khokhlov",
+"1975-12-22"
+],
+[
+"Sergei Ovchinnikov",
+"1970-11-10"
+]
+],
+"1996|Croatia": [
+[
+"Dražen Ladić",
+"1963-01-01"
+],
+[
+"Nikola Jurčević",
+"1966-09-14"
+],
+[
+"Robert Jarni",
+"1968-10-26"
+],
+[
+"Igor Štimac",
+"1967-09-06"
+],
+[
+"Nikola Jerkan",
+"1964-12-08"
+],
+[
+"Slaven Bilić",
+"1968-09-11"
+],
+[
+"Aljoša Asanović",
+"1965-12-14"
+],
+[
+"Robert Prosinečki",
+"1969-01-12"
+],
+[
+"Davor Šuker",
+"1968-01-01"
+],
+[
+"Zvonimir Boban",
+"1968-10-08"
+],
+[
+"Alen Bokšić",
+"1970-01-21"
+],
+[
+"Marijan Mrmić",
+"1965-05-06"
+],
+[
+"Mario Stanić",
+"1972-04-10"
+],
+[
+"Zvonimir Soldo",
+"1967-11-02"
+],
+[
+"Dubravko Pavličić",
+"1967-11-28"
+],
+[
+"Mladen Mladenović",
+"1964-09-13"
+],
+[
+"Igor Pamić",
+"1969-11-19"
+],
+[
+"Elvis Brajković",
+"1969-06-12"
+],
+[
+"Goran Vlaović",
+"1972-08-07"
+],
+[
+"Dario Šimić",
+"1975-11-12"
+],
+[
+"Igor Cvitanović",
+"1970-11-01"
+],
+[
+"Tonči Gabrić",
+"1961-11-11"
+]
+],
+"1996|Denmark": [
+[
+"Peter Schmeichel",
+"1963-11-18"
+],
+[
+"Thomas Helveg",
+"1971-06-24"
+],
+[
+"Marc Rieper",
+"1968-06-05"
+],
+[
+"Lars Olsen",
+"1961-02-02"
+],
+[
+"Jes Høgh",
+"1966-05-07"
+],
+[
+"Michael Schjønberg",
+"1967-01-19"
+],
+[
+"Brian Steen Nielsen",
+"1968-12-28"
+],
+[
+"Claus Thomsen",
+"1970-05-31"
+],
+[
+"Mikkel Beck",
+"1973-05-12"
+],
+[
+"Michael Laudrup",
+"1964-06-15"
+],
+[
+"Brian Laudrup",
+"1969-02-22"
+],
+[
+"Torben Piechnik",
+"1963-05-21"
+],
+[
+"Henrik Larsen",
+"1966-05-17"
+],
+[
+"Jens Risager",
+"1971-04-09"
+],
+[
+"Erik Bo Andersen",
+"1970-11-14"
+],
+[
+"Lars Høgh",
+"1959-01-14"
+],
+[
+"Allan Nielsen",
+"1971-03-13"
+],
+[
+"Kim Vilfort",
+"1962-11-15"
+],
+[
+"Stig Tøfting",
+"1969-08-14"
+],
+[
+"Jacob Laursen",
+"1971-10-06"
+],
+[
+"Søren Andersen",
+"1970-01-31"
+],
+[
+"Mogens Krogh",
+"1963-10-31"
+]
+],
+"1996|Portugal": [
+[
+"Vítor Baía",
+"1969-10-15"
+],
+[
+"Carlos Secretário",
+"1970-05-12"
+],
+[
+"Paulinho Santos",
+"1970-11-21"
+],
+[
+"Oceano",
+"1962-07-29"
+],
+[
+"Fernando Couto",
+"1969-08-02"
+],
+[
+"José Tavares",
+"1966-04-25"
+],
+[
+"Vítor Paneira",
+"1966-02-16"
+],
+[
+"João Pinto",
+"1971-08-19"
+],
+[
+"Sá Pinto",
+"1972-10-10"
+],
+[
+"Rui Costa",
+"1972-03-29"
+],
+[
+"Jorge Cadete",
+"1968-08-27"
+],
+[
+"Alfredo Castro",
+"1962-10-05"
+],
+[
+"Dimas",
+"1969-02-16"
+],
+[
+"Pedro Barbosa",
+"1970-08-06"
+],
+[
+"Domingos",
+"1969-01-02"
+],
+[
+"Hélder",
+"1971-03-21"
+],
+[
+"Hugo Porfírio",
+"1973-09-28"
+],
+[
+"António Folha",
+"1971-05-21"
+],
+[
+"Paulo Sousa",
+"1970-08-30"
+],
+[
+"Luís Figo",
+"1972-11-04"
+],
+[
+"Paulo Madeira",
+"1970-09-06"
+],
+[
+"Rui Correia",
+"1967-10-22"
+]
+],
+"1996|Turkey": [
+[
+"Adnan Erkan",
+"1968-01-15"
+],
+[
+"Recep Çetin",
+"1965-10-01"
+],
+[
+"Alpay Özalan",
+"1973-05-29"
+],
+[
+"Vedat İnceefe",
+"1974-04-01"
+],
+[
+"Tugay Kerimoğlu",
+"1970-08-24"
+],
+[
+"Ertuğrul Sağlam",
+"1969-11-19"
+],
+[
+"Hami Mandıralı",
+"1968-07-20"
+],
+[
+"Ogün Temizkanoğlu",
+"1969-10-06"
+],
+[
+"Hakan Şükür",
+"1971-09-01"
+],
+[
+"Oğuz Çetin",
+"1963-02-15"
+],
+[
+"Orhan Çıkırıkçı",
+"1967-04-15"
+],
+[
+"Faruk Yiğit",
+"1968-04-15"
+],
+[
+"Rahim Zafer",
+"1971-01-25"
+],
+[
+"Saffet Sancaklı",
+"1966-02-27"
+],
+[
+"Tayfun Korkut",
+"1974-04-02"
+],
+[
+"Sergen Yalçın",
+"1972-10-05"
+],
+[
+"Abdullah Ercan",
+"1971-12-08"
+],
+[
+"Arif Erdem",
+"1972-01-02"
+],
+[
+"Tolunay Kafkas",
+"1968-03-31"
+],
+[
+"Bülent Korkmaz",
+"1968-11-24"
+],
+[
+"Şanver Göymen",
+"1967-01-22"
+],
+[
+"Rüştü Reçber",
+"1973-05-10"
+]
+],
+"2000|England": [
+[
+"David Seaman",
+"1963-09-19"
+],
+[
+"Gary Neville",
+"1975-02-18"
+],
+[
+"Phil Neville",
+"1977-01-21"
+],
+[
+"Sol Campbell",
+"1974-09-18"
+],
+[
+"Tony Adams",
+"1966-10-10"
+],
+[
+"Martin Keown",
+"1966-07-24"
+],
+[
+"David Beckham",
+"1975-05-02"
+],
+[
+"Paul Scholes",
+"1974-11-16"
+],
+[
+"Alan Shearer",
+"1970-08-13"
+],
+[
+"Michael Owen",
+"1979-12-14"
+],
+[
+"Steve McManaman",
+"1972-02-11"
+],
+[
+"Gareth Southgate",
+"1970-09-03"
+],
+[
+"Nigel Martyn",
+"1966-08-11"
+],
+[
+"Paul Ince",
+"1967-10-21"
+],
+[
+"Gareth Barry",
+"1981-02-23"
+],
+[
+"Steven Gerrard",
+"1980-05-30"
+],
+[
+"Dennis Wise",
+"1966-12-16"
+],
+[
+"Nick Barmby",
+"1974-02-11"
+],
+[
+"Emile Heskey",
+"1978-01-11"
+],
+[
+"Kevin Phillips",
+"1973-07-25"
+],
+[
+"Robbie Fowler",
+"1975-04-09"
+],
+[
+"Richard Wright",
+"1977-11-05"
+]
+],
+"2000|Germany": [
+[
+"Oliver Kahn",
+"1969-06-15"
+],
+[
+"Markus Babbel",
+"1972-09-08"
+],
+[
+"Marko Rehmer",
+"1972-04-29"
+],
+[
+"Thomas Linke",
+"1969-12-26"
+],
+[
+"Marco Bode",
+"1969-07-23"
+],
+[
+"Jens Nowotny",
+"1974-01-11"
+],
+[
+"Mehmet Scholl",
+"1970-10-16"
+],
+[
+"Thomas Häßler",
+"1966-05-30"
+],
+[
+"Ulf Kirsten",
+"1965-12-04"
+],
+[
+"Lothar Matthäus",
+"1961-03-21"
+],
+[
+"Paulo Rink",
+"1973-02-21"
+],
+[
+"Jens Lehmann",
+"1969-11-10"
+],
+[
+"Michael Ballack",
+"1976-09-26"
+],
+[
+"Dietmar Hamann",
+"1973-08-27"
+],
+[
+"Dariusz Wosz",
+"1969-06-08"
+],
+[
+"Jens Jeremies",
+"1974-03-05"
+],
+[
+"Christian Ziege",
+"1972-02-01"
+],
+[
+"Sebastian Deisler",
+"1980-01-05"
+],
+[
+"Carsten Jancker",
+"1974-08-28"
+],
+[
+"Oliver Bierhoff",
+"1968-05-01"
+],
+[
+"Carsten Ramelow",
+"1974-03-20"
+],
+[
+"Hans-Jörg Butt",
+"1974-05-28"
+]
+],
+"2000|Portugal": [
+[
+"Vítor Baía",
+"1969-10-15"
+],
+[
+"Jorge Costa",
+"1971-10-14"
+],
+[
+"Rui Jorge",
+"1973-03-27"
+],
+[
+"José Luís Vidigal",
+"1973-03-15"
+],
+[
+"Fernando Couto",
+"1969-08-02"
+],
+[
+"Paulo Sousa",
+"1970-08-30"
+],
+[
+"Luís Figo",
+"1972-11-04"
+],
+[
+"João Pinto",
+"1971-08-19"
+],
+[
+"Ricardo Sá Pinto",
+"1972-10-10"
+],
+[
+"Rui Costa",
+"1972-03-29"
+],
+[
+"Sérgio Conceição",
+"1974-11-15"
+],
+[
+"Pedro Espinha",
+"1965-09-25"
+],
+[
+"Dimas Teixeira",
+"1969-02-16"
+],
+[
+"Abel Xavier",
+"1972-11-30"
+],
+[
+"Costinha",
+"1974-12-01"
+],
+[
+"Beto",
+"1976-05-03"
+],
+[
+"Paulo Bento",
+"1969-06-20"
+],
+[
+"Pauleta",
+"1973-04-28"
+],
+[
+"Capucho",
+"1972-02-21"
+],
+[
+"Carlos Secretário",
+"1970-05-12"
+],
+[
+"Nuno Gomes",
+"1976-07-05"
+],
+[
+"Quim",
+"1975-11-13"
+]
+],
+"2000|Romania": [
+[
+"Bogdan Lobonț",
+"1978-01-18"
+],
+[
+"Dan Petrescu",
+"1967-12-22"
+],
+[
+"Liviu Ciobotariu",
+"1971-03-26"
+],
+[
+"Iulian Filipescu",
+"1974-03-29"
+],
+[
+"Constantin Gâlcă",
+"1972-03-08"
+],
+[
+"Gheorghe Popescu",
+"1967-10-09"
+],
+[
+"Adrian Mutu",
+"1979-01-08"
+],
+[
+"Dorinel Munteanu",
+"1968-06-25"
+],
+[
+"Viorel Moldovan",
+"1972-07-08"
+],
+[
+"Gheorghe Hagi",
+"1965-02-05"
+],
+[
+"Adrian Ilie",
+"1974-04-20"
+],
+[
+"Bogdan Stelea",
+"1967-12-05"
+],
+[
+"Cristian Chivu",
+"1980-10-26"
+],
+[
+"Florentin Petre",
+"1976-01-15"
+],
+[
+"Ioan Lupescu",
+"1968-12-09"
+],
+[
+"Laurențiu Roșu",
+"1975-10-26"
+],
+[
+"Miodrag Belodedici",
+"1964-05-20"
+],
+[
+"Ionel Ganea",
+"1973-08-10"
+],
+[
+"Eric Lincar",
+"1978-10-16"
+],
+[
+"Cătălin Hîldan",
+"1976-02-03"
+],
+[
+"Florin Prunea",
+"1968-08-08"
+],
+[
+"Cosmin Contra",
+"1975-12-15"
+]
+],
+"2000|Belgium": [
+[
+"Filip De Wilde",
+"1964-07-05"
+],
+[
+"Eric Deflandre",
+"1973-08-02"
+],
+[
+"Joos Valgaeren",
+"1976-03-03"
+],
+[
+"Lorenzo Staelens",
+"1964-04-30"
+],
+[
+"Philippe Clement",
+"1974-03-22"
+],
+[
+"Yves Vanderhaeghe",
+"1970-01-30"
+],
+[
+"Marc Wilmots",
+"1969-02-22"
+],
+[
+"Bart Goor",
+"1973-04-09"
+],
+[
+"Émile Mpenza",
+"1978-07-04"
+],
+[
+"Branko Strupar",
+"1970-02-09"
+],
+[
+"Gert Verheyen",
+"1970-09-20"
+],
+[
+"Geert De Vlieger",
+"1971-10-16"
+],
+[
+"Frédéric Herpoel",
+"1974-08-16"
+],
+[
+"Johan Walem",
+"1972-02-01"
+],
+[
+"Jacky Peeters",
+"1969-12-13"
+],
+[
+"Luc Nilis",
+"1967-05-25"
+],
+[
+"Philippe Léonard",
+"1974-02-12"
+],
+[
+"Nico Van Kerckhoven",
+"1970-12-14"
+],
+[
+"Eric Van Meir",
+"1968-02-28"
+],
+[
+"Gilles De Bilde",
+"1971-06-09"
+],
+[
+"Mbo Mpenza",
+"1976-12-04"
+],
+[
+"Marc Hendrikx",
+"1974-07-02"
+]
+],
+"2000|Italy": [
+[
+"Christian Abbiati",
+"1977-07-08"
+],
+[
+"Ciro Ferrara",
+"1967-02-11"
+],
+[
+"Paolo Maldini",
+"1968-06-26"
+],
+[
+"Demetrio Albertini",
+"1971-08-23"
+],
+[
+"Fabio Cannavaro",
+"1973-09-13"
+],
+[
+"Paolo Negro",
+"1972-04-16"
+],
+[
+"Angelo Di Livio",
+"1966-07-26"
+],
+[
+"Antonio Conte",
+"1969-07-31"
+],
+[
+"Filippo Inzaghi",
+"1973-08-09"
+],
+[
+"Alessandro Del Piero",
+"1974-11-09"
+],
+[
+"Gianluca Pessotto",
+"1970-08-11"
+],
+[
+"Francesco Toldo",
+"1971-12-02"
+],
+[
+"Alessandro Nesta",
+"1976-03-19"
+],
+[
+"Luigi Di Biagio",
+"1971-06-03"
+],
+[
+"Mark Iuliano",
+"1973-08-12"
+],
+[
+"Massimo Ambrosini",
+"1977-05-29"
+],
+[
+"Gianluca Zambrotta",
+"1977-02-19"
+],
+[
+"Stefano Fiore",
+"1975-04-17"
+],
+[
+"Vincenzo Montella",
+"1974-06-18"
+],
+[
+"Francesco Totti",
+"1976-09-27"
+],
+[
+"Marco Delvecchio",
+"1973-04-07"
+],
+[
+"Francesco Antonioli",
+"1969-09-14"
+]
+],
+"2000|Sweden": [
+[
+"Magnus Hedman",
+"1973-03-19"
+],
+[
+"Roland Nilsson",
+"1963-11-27"
+],
+[
+"Patrik Andersson",
+"1971-08-18"
+],
+[
+"Joachim Björklund",
+"1971-03-15"
+],
+[
+"Teddy Lučić",
+"1973-04-15"
+],
+[
+"Gary Sundgren",
+"1967-10-25"
+],
+[
+"Håkan Mild",
+"1971-06-14"
+],
+[
+"Tomas Gustafsson",
+"1973-05-07"
+],
+[
+"Freddie Ljungberg",
+"1977-04-16"
+],
+[
+"Jörgen Pettersson",
+"1975-05-29"
+],
+[
+"Niclas Alexandersson",
+"1971-12-29"
+],
+[
+"Magnus Kihlstedt",
+"1972-02-29"
+],
+[
+"Magnus Svensson",
+"1969-03-10"
+],
+[
+"Olof Mellberg",
+"1977-09-03"
+],
+[
+"Daniel Andersson",
+"1977-08-28"
+],
+[
+"Anders Andersson",
+"1974-03-15"
+],
+[
+"Johan Mjällby",
+"1971-02-09"
+],
+[
+"Yksel Osmanovski",
+"1977-02-24"
+],
+[
+"Kennet Andersson",
+"1967-10-06"
+],
+[
+"Henrik Larsson",
+"1971-09-20"
+],
+[
+"Marcus Allbäck",
+"1973-07-05"
+],
+[
+"Mattias Asper",
+"1974-03-20"
+]
+],
+"2000|Turkey": [
+[
+"Rüştü Reçber",
+"1973-05-10"
+],
+[
+"Tayfur Havutçu",
+"1970-04-23"
+],
+[
+"Ogün Temizkanoğlu",
+"1969-10-06"
+],
+[
+"Fatih Akyel",
+"1977-12-26"
+],
+[
+"Alpay Özalan",
+"1973-05-29"
+],
+[
+"Arif Erdem",
+"1972-01-02"
+],
+[
+"Okan Buruk",
+"1973-10-19"
+],
+[
+"Tugay Kerimoğlu",
+"1970-08-24"
+],
+[
+"Hakan Şükür",
+"1971-09-01"
+],
+[
+"Sergen Yalçın",
+"1972-10-05"
+],
+[
+"Tayfun Korkut",
+"1974-04-02"
+],
+[
+"Ömer Çatkıç",
+"1974-10-15"
+],
+[
+"Osman Özköylü",
+"1971-08-26"
+],
+[
+"Suat Kaya",
+"1967-08-26"
+],
+[
+"Muzzy Izzet",
+"1974-10-31"
+],
+[
+"Ergün Penbe",
+"1972-05-17"
+],
+[
+"Oktay Derelioğlu",
+"1975-12-17"
+],
+[
+"Ayhan Akman",
+"1977-02-23"
+],
+[
+"Abdullah Ercan",
+"1971-12-08"
+],
+[
+"Hakan Ünsal",
+"1973-05-14"
+],
+[
+"Fevzi Tuncay",
+"1977-09-14"
+],
+[
+"Ümit Davala",
+"1973-07-30"
+]
+],
+"2000|FR Yugoslavia": [
+[
+"Milorad Korać",
+"1969-03-10"
+],
+[
+"Ivan Dudić",
+"1977-02-13"
+],
+[
+"Goran Đorović",
+"1971-11-11"
+],
+[
+"Slaviša Jokanović",
+"1968-08-16"
+],
+[
+"Miroslav Đukić",
+"1966-02-19"
+],
+[
+"Dejan Stanković",
+"1978-09-11"
+],
+[
+"Vladimir Jugović",
+"1969-08-30"
+],
+[
+"Predrag Mijatović",
+"1969-01-19"
+],
+[
+"Savo Milošević",
+"1973-09-02"
+],
+[
+"Dragan Stojković",
+"1965-03-03"
+],
+[
+"Siniša Mihajlović",
+"1969-02-20"
+],
+[
+"Željko Cicović",
+"1970-09-02"
+],
+[
+"Slobodan Komljenović",
+"1971-01-02"
+],
+[
+"Niša Saveljić",
+"1970-03-27"
+],
+[
+"Goran Bunjevčević",
+"1973-02-17"
+],
+[
+"Dejan Govedarica",
+"1969-10-02"
+],
+[
+"Ljubinko Drulović",
+"1968-09-11"
+],
+[
+"Darko Kovačević",
+"1973-11-18"
+],
+[
+"Jovan Stanković",
+"1971-03-04"
+],
+[
+"Mateja Kežman",
+"1979-04-12"
+],
+[
+"Albert Nađ",
+"1974-10-29"
+],
+[
+"Ivica Kralj",
+"1973-03-26"
+]
+],
+"2000|Norway": [
+[
+"Thomas Myhre",
+"1973-10-16"
+],
+[
+"André Bergdølmo",
+"1971-10-13"
+],
+[
+"Bjørn Otto Bragstad",
+"1971-01-05"
+],
+[
+"Henning Berg",
+"1969-09-01"
+],
+[
+"Trond Andersen",
+"1975-01-06"
+],
+[
+"Roar Strand",
+"1970-02-02"
+],
+[
+"Erik Mykland",
+"1971-07-21"
+],
+[
+"Ståle Solbakken",
+"1968-02-27"
+],
+[
+"Tore André Flo",
+"1973-06-15"
+],
+[
+"Kjetil Rekdal",
+"1968-11-06"
+],
+[
+"Bent Skammelsrud",
+"1966-05-18"
+],
+[
+"Frode Olsen",
+"1967-10-12"
+],
+[
+"Morten Bakke",
+"1968-12-16"
+],
+[
+"Vegard Heggem",
+"1975-07-13"
+],
+[
+"John Arne Riise",
+"1980-09-24"
+],
+[
+"Dan Eggen",
+"1970-01-13"
+],
+[
+"John Carew",
+"1979-09-05"
+],
+[
+"Steffen Iversen",
+"1976-11-10"
+],
+[
+"Eirik Bakke",
+"1977-09-13"
+],
+[
+"Ole Gunnar Solskjær",
+"1973-02-26"
+],
+[
+"Vidar Riseth",
+"1972-04-21"
+],
+[
+"Stig Inge Bjørnebye",
+"1969-12-11"
+]
+],
+"2000|Slovenia": [
+[
+"Marko Simeunovič",
+"1967-12-06"
+],
+[
+"Spasoje Bulajič",
+"1975-11-24"
+],
+[
+"Željko Milinovič",
+"1969-10-12"
+],
+[
+"Darko Milanič",
+"1967-12-18"
+],
+[
+"Marinko Galič",
+"1970-04-22"
+],
+[
+"Aleksander Knavs",
+"1975-12-05"
+],
+[
+"Džoni Novak",
+"1969-09-04"
+],
+[
+"Aleš Čeh",
+"1968-04-07"
+],
+[
+"Sašo Udovič",
+"1968-12-13"
+],
+[
+"Zlatko Zahovič",
+"1971-02-01"
+],
+[
+"Miran Pavlin",
+"1971-10-08"
+],
+[
+"Mladen Dabanovič",
+"1971-09-13"
+],
+[
+"Mladen Rudonja",
+"1971-07-26"
+],
+[
+"Saša Gajser",
+"1974-02-11"
+],
+[
+"Rudi Istenič",
+"1971-01-10"
+],
+[
+"Anton Žlogar",
+"1977-11-24"
+],
+[
+"Ermin Šiljak",
+"1973-05-11"
+],
+[
+"Milenko Ačimovič",
+"1977-02-15"
+],
+[
+"Amir Karič",
+"1973-12-31"
+],
+[
+"Milan Osterc",
+"1975-07-04"
+],
+[
+"Zoran Pavlovič",
+"1976-06-27"
+],
+[
+"Dejan Nemec",
+"1977-03-01"
+]
+],
+"2000|Spain": [
+[
+"Santiago Cañizares",
+"1969-12-18"
+],
+[
+"Míchel Salgado",
+"1975-10-22"
+],
+[
+"Agustín Aranzábal",
+"1973-03-15"
+],
+[
+"Pep Guardiola",
+"1971-01-18"
+],
+[
+"Abelardo",
+"1970-04-19"
+],
+[
+"Fernando Hierro",
+"1968-03-23"
+],
+[
+"Iván Helguera",
+"1975-03-28"
+],
+[
+"Fran",
+"1969-07-14"
+],
+[
+"Pedro Munitis",
+"1975-06-19"
+],
+[
+"Raúl",
+"1977-06-27"
+],
+[
+"Alfonso",
+"1972-09-26"
+],
+[
+"Sergi",
+"1971-12-28"
+],
+[
+"Iker Casillas",
+"1981-05-20"
+],
+[
+"Gerard",
+"1979-03-12"
+],
+[
+"Vicente Engonga",
+"1965-10-20"
+],
+[
+"Gaizka Mendieta",
+"1974-03-27"
+],
+[
+"Joseba Etxeberria",
+"1977-09-05"
+],
+[
+"Paco Jémez",
+"1970-04-18"
+],
+[
+"Juan Velasco",
+"1977-05-17"
+],
+[
+"Ismael Urzaiz",
+"1971-10-07"
+],
+[
+"Juan Carlos Valerón",
+"1975-06-17"
+],
+[
+"José Molina",
+"1970-08-08"
+]
+],
+"2000|Czech Republic": [
+[
+"Pavel Srníček",
+"1968-03-10"
+],
+[
+"Tomáš Řepka",
+"1974-01-02"
+],
+[
+"Radoslav Látal",
+"1970-01-06"
+],
+[
+"Pavel Nedvěd",
+"1972-08-30"
+],
+[
+"Milan Fukal",
+"1975-05-16"
+],
+[
+"Petr Vlček",
+"1973-10-18"
+],
+[
+"Jiří Němec",
+"1966-05-15"
+],
+[
+"Karel Poborský",
+"1972-03-30"
+],
+[
+"Pavel Kuka",
+"1968-07-19"
+],
+[
+"Jan Koller",
+"1973-03-30"
+],
+[
+"Tomáš Rosický",
+"1980-10-04"
+],
+[
+"Vratislav Lokvenc",
+"1973-09-27"
+],
+[
+"Radek Bejbl",
+"1972-08-29"
+],
+[
+"Pavel Horváth",
+"1975-04-22"
+],
+[
+"Marek Jankulovski",
+"1977-05-09"
+],
+[
+"Ladislav Maier",
+"1966-01-04"
+],
+[
+"Vladimír Šmicer",
+"1973-05-24"
+],
+[
+"Jiří Novotný",
+"1970-04-07"
+],
+[
+"Karel Rada",
+"1971-03-02"
+],
+[
+"Patrik Berger",
+"1973-11-10"
+],
+[
+"Petr Gabriel",
+"1973-05-17"
+],
+[
+"Jaromír Blažek",
+"1972-12-29"
+]
+],
+"2000|Denmark": [
+[
+"Peter Schmeichel",
+"1963-11-18"
+],
+[
+"Michael Schjønberg",
+"1967-01-19"
+],
+[
+"René Henriksen",
+"1969-08-27"
+],
+[
+"Jes Høgh",
+"1966-05-07"
+],
+[
+"Jan Heintze",
+"1963-08-17"
+],
+[
+"Thomas Helveg",
+"1971-06-24"
+],
+[
+"Allan Nielsen",
+"1971-03-13"
+],
+[
+"Jesper Grønkjær",
+"1977-08-12"
+],
+[
+"Jon Dahl Tomasson",
+"1976-08-29"
+],
+[
+"Martin Jørgensen",
+"1975-10-06"
+],
+[
+"Ebbe Sand",
+"1972-07-19"
+],
+[
+"Søren Colding",
+"1972-09-02"
+],
+[
+"Martin Laursen",
+"1977-07-26"
+],
+[
+"Brian Steen Nielsen",
+"1968-12-28"
+],
+[
+"Stig Tøfting",
+"1969-08-14"
+],
+[
+"Thomas Sørensen",
+"1976-06-12"
+],
+[
+"Bjarne Goldbæk",
+"1968-10-06"
+],
+[
+"Miklos Molnar",
+"1970-04-10"
+],
+[
+"Morten Bisgaard",
+"1974-06-25"
+],
+[
+"Thomas Gravesen",
+"1976-03-11"
+],
+[
+"Mikkel Beck",
+"1973-05-12"
+],
+[
+"Peter Kjær",
+"1965-11-05"
+]
+],
+"2000|France": [
+[
+"Bernard Lama",
+"1963-04-07"
+],
+[
+"Vincent Candela",
+"1973-10-24"
+],
+[
+"Bixente Lizarazu",
+"1969-12-09"
+],
+[
+"Patrick Vieira",
+"1976-06-23"
+],
+[
+"Laurent Blanc",
+"1965-11-19"
+],
+[
+"Youri Djorkaeff",
+"1968-03-09"
+],
+[
+"Didier Deschamps",
+"1968-10-15"
+],
+[
+"Marcel Desailly",
+"1968-09-07"
+],
+[
+"Nicolas Anelka",
+"1979-03-14"
+],
+[
+"Zinedine Zidane",
+"1972-06-23"
+],
+[
+"Robert Pires",
+"1973-10-29"
+],
+[
+"Thierry Henry",
+"1977-08-17"
+],
+[
+"Sylvain Wiltord",
+"1974-05-10"
+],
+[
+"Johan Micoud",
+"1973-07-24"
+],
+[
+"Lilian Thuram",
+"1972-01-01"
+],
+[
+"Fabien Barthez",
+"1971-06-28"
+],
+[
+"Emmanuel Petit",
+"1970-09-22"
+],
+[
+"Frank Lebœuf",
+"1968-01-22"
+],
+[
+"Christian Karembeu",
+"1970-12-03"
+],
+[
+"David Trezeguet",
+"1977-10-15"
+],
+[
+"Christophe Dugarry",
+"1972-03-24"
+],
+[
+"Ulrich Ramé",
+"1972-09-19"
+]
+],
+"2000|Netherlands": [
+[
+"Edwin van der Sar",
+"1970-10-29"
+],
+[
+"Michael Reiziger",
+"1973-05-03"
+],
+[
+"Jaap Stam",
+"1972-07-17"
+],
+[
+"Frank de Boer",
+"1970-05-15"
+],
+[
+"Boudewijn Zenden",
+"1976-08-15"
+],
+[
+"Clarence Seedorf",
+"1976-04-01"
+],
+[
+"Phillip Cocu",
+"1970-10-29"
+],
+[
+"Edgar Davids",
+"1973-03-13"
+],
+[
+"Patrick Kluivert",
+"1976-07-01"
+],
+[
+"Dennis Bergkamp",
+"1969-05-10"
+],
+[
+"Marc Overmars",
+"1973-03-29"
+],
+[
+"Giovanni van Bronckhorst",
+"1975-02-05"
+],
+[
+"Bert Konterman",
+"1971-01-14"
+],
+[
+"Peter van Vossen",
+"1968-04-21"
+],
+[
+"Paul Bosvelt",
+"1970-03-26"
+],
+[
+"Ronald de Boer",
+"1970-05-15"
+],
+[
+"Pierre van Hooijdonk",
+"1969-11-29"
+],
+[
+"Ed de Goey",
+"1966-12-20"
+],
+[
+"Arthur Numan",
+"1969-12-14"
+],
+[
+"Aron Winter",
+"1967-03-01"
+],
+[
+"Roy Makaay",
+"1975-03-09"
+],
+[
+"Sander Westerveld",
+"1974-10-23"
+]
+],
+"2004|Greece": [
+[
+"Antonios Nikopolidis",
+"1971-01-14"
+],
+[
+"Giourkas Seitaridis",
+"1981-06-04"
+],
+[
+"Stylianos Venetidis",
+"1976-11-19"
+],
+[
+"Nikos Dabizas",
+"1973-08-03"
+],
+[
+"Traianos Dellas",
+"1976-01-31"
+],
+[
+"Angelos Basinas",
+"1976-01-03"
+],
+[
+"Theodoros Zagorakis",
+"1971-10-27"
+],
+[
+"Stelios Giannakopoulos",
+"1974-07-12"
+],
+[
+"Angelos Charisteas",
+"1980-02-09"
+],
+[
+"Vasilios Tsiartas",
+"1972-11-12"
+],
+[
+"Demis Nikolaidis",
+"1973-09-17"
+],
+[
+"Kostas Chalkias",
+"1974-05-30"
+],
+[
+"Fanis Katergiannakis",
+"1974-02-16"
+],
+[
+"Takis Fyssas",
+"1973-06-12"
+],
+[
+"Zisis Vryzas",
+"1973-11-09"
+],
+[
+"Pantelis Kafes",
+"1978-06-24"
+],
+[
+"Georgios Georgiadis",
+"1972-03-08"
+],
+[
+"Giannis Goumas",
+"1975-05-24"
+],
+[
+"Michalis Kapsis",
+"1973-10-18"
+],
+[
+"Giorgos Karagounis",
+"1977-03-06"
+],
+[
+"Kostas Katsouranis",
+"1979-06-21"
+],
+[
+"Dimitrios Papadopoulos",
+"1981-09-20"
+],
+[
+"Vasilios Lakis",
+"1976-09-10"
+]
+],
+"2004|Portugal": [
+[
+"Ricardo",
+"1976-02-11"
+],
+[
+"Paulo Ferreira",
+"1979-01-18"
+],
+[
+"Rui Jorge",
+"1973-03-27"
+],
+[
+"Jorge Andrade",
+"1978-04-09"
+],
+[
+"Fernando Couto",
+"1969-08-02"
+],
+[
+"Costinha",
+"1974-12-01"
+],
+[
+"Luís Figo",
+"1972-11-04"
+],
+[
+"Petit",
+"1976-09-25"
+],
+[
+"Pauleta",
+"1973-04-28"
+],
+[
+"Rui Costa",
+"1972-03-29"
+],
+[
+"Simão",
+"1979-10-31"
+],
+[
+"Quim",
+"1975-11-13"
+],
+[
+"Miguel",
+"1980-01-04"
+],
+[
+"Nuno Valente",
+"1974-09-12"
+],
+[
+"Beto",
+"1976-05-03"
+],
+[
+"Ricardo Carvalho",
+"1978-05-18"
+],
+[
+"Cristiano Ronaldo",
+"1985-02-05"
+],
+[
+"Maniche",
+"1977-11-11"
+],
+[
+"Tiago",
+"1981-05-02"
+],
+[
+"Deco",
+"1977-08-27"
+],
+[
+"Nuno Gomes",
+"1976-07-05"
+],
+[
+"José Moreira",
+"1982-03-20"
+],
+[
+"Hélder Postiga",
+"1982-08-02"
+]
+],
+"2004|Russia": [
+[
+"Sergei Ovchinnikov",
+"1970-11-10"
+],
+[
+"Vladislav Radimov",
+"1975-11-26"
+],
+[
+"Dmitri Sychev",
+"1983-10-26"
+],
+[
+"Alexey Smertin",
+"1975-05-01"
+],
+[
+"Andrei Karyaka",
+"1978-04-01"
+],
+[
+"Igor Semshov",
+"1978-04-06"
+],
+[
+"Marat Izmailov",
+"1982-09-21"
+],
+[
+"Rolan Gusev",
+"1977-09-17"
+],
+[
+"Dmitri Bulykin",
+"1979-11-20"
+],
+[
+"Aleksandr Mostovoi",
+"1968-08-22"
+],
+[
+"Aleksandr Kerzhakov",
+"1982-11-27"
+],
+[
+"Vyacheslav Malafeev",
+"1979-03-04"
+],
+[
+"Roman Sharonov",
+"1976-09-08"
+],
+[
+"Aleksandr Anyukov",
+"1982-09-28"
+],
+[
+"Dmitri Alenichev",
+"1972-10-20"
+],
+[
+"Vadim Evseev",
+"1976-01-08"
+],
+[
+"Dmitri Sennikov",
+"1976-06-24"
+],
+[
+"Dmitri Kirichenko",
+"1977-01-17"
+],
+[
+"Vladimir Bystrov",
+"1984-01-31"
+],
+[
+"Dmitri Loskov",
+"1974-02-12"
+],
+[
+"Aleksei Bugayev",
+"1981-08-25"
+],
+[
+"Evgeni Aldonin",
+"1980-01-22"
+],
+[
+"Igor Akinfeev",
+"1986-04-08"
+]
+],
+"2004|Spain": [
+[
+"Santiago Cañizares",
+"1969-12-18"
+],
+[
+"Joan Capdevila",
+"1978-02-03"
+],
+[
+"Carlos Marchena",
+"1979-07-31"
+],
+[
+"David Albelda",
+"1977-09-01"
+],
+[
+"Carles Puyol",
+"1978-04-13"
+],
+[
+"Iván Helguera",
+"1975-03-28"
+],
+[
+"Raúl",
+"1977-06-27"
+],
+[
+"Rubén Baraja",
+"1975-07-11"
+],
+[
+"Fernando Torres",
+"1984-03-20"
+],
+[
+"Fernando Morientes",
+"1976-04-05"
+],
+[
+"Albert Luque",
+"1978-03-11"
+],
+[
+"Gabri",
+"1979-02-10"
+],
+[
+"Daniel Aranzubia",
+"1979-09-18"
+],
+[
+"Vicente",
+"1981-07-16"
+],
+[
+"Raúl Bravo",
+"1981-04-14"
+],
+[
+"Xabi Alonso",
+"1981-11-25"
+],
+[
+"Joseba Etxeberria",
+"1977-09-05"
+],
+[
+"César Martín",
+"1977-04-03"
+],
+[
+"Joaquín",
+"1981-07-21"
+],
+[
+"Xavi",
+"1980-01-25"
+],
+[
+"Juan Carlos Valerón",
+"1975-06-17"
+],
+[
+"Juanito",
+"1976-07-23"
+],
+[
+"Iker Casillas",
+"1981-05-20"
+]
+],
+"2004|Croatia": [
+[
+"Vladimir Vasilj",
+"1975-07-06"
+],
+[
+"Mario Tokić",
+"1975-07-23"
+],
+[
+"Josip Šimunić",
+"1978-02-18"
+],
+[
+"Stjepan Tomas",
+"1976-03-06"
+],
+[
+"Igor Tudor",
+"1978-04-16"
+],
+[
+"Boris Živković",
+"1975-11-15"
+],
+[
+"Milan Rapaić",
+"1973-08-16"
+],
+[
+"Darijo Srna",
+"1982-05-01"
+],
+[
+"Dado Pršo",
+"1974-11-05"
+],
+[
+"Niko Kovač",
+"1971-10-15"
+],
+[
+"Tomislav Šokota",
+"1977-04-08"
+],
+[
+"Tomislav Butina",
+"1974-03-30"
+],
+[
+"Dario Šimić",
+"1975-11-12"
+],
+[
+"Mato Neretljak",
+"1979-06-03"
+],
+[
+"Jerko Leko",
+"1980-04-09"
+],
+[
+"Marko Babić",
+"1981-01-28"
+],
+[
+"Ivan Klasnić",
+"1980-01-29"
+],
+[
+"Ivica Olić",
+"1979-09-14"
+],
+[
+"Ivica Mornar",
+"1974-01-12"
+],
+[
+"Đovani Roso",
+"1972-11-17"
+],
+[
+"Robert Kovač",
+"1974-04-06"
+],
+[
+"Nenad Bjelica",
+"1971-08-20"
+],
+[
+"Joey Didulica",
+"1977-10-14"
+]
+],
+"2004|England": [
+[
+"David James",
+"1970-08-01"
+],
+[
+"Gary Neville",
+"1975-02-18"
+],
+[
+"Ashley Cole",
+"1980-12-20"
+],
+[
+"Steven Gerrard",
+"1980-05-30"
+],
+[
+"John Terry",
+"1980-12-07"
+],
+[
+"Sol Campbell",
+"1974-09-18"
+],
+[
+"David Beckham",
+"1975-05-02"
+],
+[
+"Paul Scholes",
+"1974-11-16"
+],
+[
+"Wayne Rooney",
+"1985-10-24"
+],
+[
+"Michael Owen",
+"1979-12-14"
+],
+[
+"Frank Lampard",
+"1978-06-20"
+],
+[
+"Wayne Bridge",
+"1980-08-05"
+],
+[
+"Paul Robinson",
+"1979-10-15"
+],
+[
+"Phil Neville",
+"1977-01-21"
+],
+[
+"Ledley King",
+"1980-10-12"
+],
+[
+"Jamie Carragher",
+"1978-01-28"
+],
+[
+"Nicky Butt",
+"1975-01-21"
+],
+[
+"Owen Hargreaves",
+"1981-01-20"
+],
+[
+"Joe Cole",
+"1981-11-08"
+],
+[
+"Kieron Dyer",
+"1978-12-29"
+],
+[
+"Emile Heskey",
+"1978-01-11"
+],
+[
+"Ian Walker",
+"1971-10-31"
+],
+[
+"Darius Vassell",
+"1980-06-13"
+]
+],
+"2004|France": [
+[
+"Mickaël Landreau",
+"1979-05-14"
+],
+[
+"Jean-Alain Boumsong",
+"1979-12-14"
+],
+[
+"Bixente Lizarazu",
+"1969-12-09"
+],
+[
+"Patrick Vieira",
+"1976-06-23"
+],
+[
+"William Gallas",
+"1977-08-17"
+],
+[
+"Claude Makélélé",
+"1973-02-18"
+],
+[
+"Robert Pires",
+"1973-10-29"
+],
+[
+"Marcel Desailly",
+"1968-09-07"
+],
+[
+"Louis Saha",
+"1978-08-08"
+],
+[
+"Zinedine Zidane",
+"1972-06-23"
+],
+[
+"Sylvain Wiltord",
+"1974-05-10"
+],
+[
+"Thierry Henry",
+"1977-08-17"
+],
+[
+"Mikaël Silvestre",
+"1977-08-09"
+],
+[
+"Jérôme Rothen",
+"1978-03-31"
+],
+[
+"Lilian Thuram",
+"1972-01-01"
+],
+[
+"Fabien Barthez",
+"1971-06-28"
+],
+[
+"Olivier Dacourt",
+"1974-09-25"
+],
+[
+"Benoît Pedretti",
+"1980-11-12"
+],
+[
+"Willy Sagnol",
+"1977-03-18"
+],
+[
+"David Trezeguet",
+"1977-10-15"
+],
+[
+"Steve Marlet",
+"1974-01-10"
+],
+[
+"Sidney Govou",
+"1979-07-27"
+],
+[
+"Grégory Coupet",
+"1972-12-31"
+]
+],
+"2004|Switzerland": [
+[
+"Jörg Stiel",
+"1968-03-03"
+],
+[
+"Bernt Haas",
+"1978-04-08"
+],
+[
+"Bruno Berner",
+"1977-11-21"
+],
+[
+"Stéphane Henchoz",
+"1974-09-07"
+],
+[
+"Murat Yakin",
+"1974-09-15"
+],
+[
+"Johann Vogel",
+"1977-03-08"
+],
+[
+"Ricardo Cabanas",
+"1979-01-17"
+],
+[
+"Raphaël Wicky",
+"1977-04-26"
+],
+[
+"Alexander Frei",
+"1979-07-15"
+],
+[
+"Hakan Yakin",
+"1977-02-22"
+],
+[
+"Stéphane Chapuisat",
+"1969-06-28"
+],
+[
+"Pascal Zuberbühler",
+"1971-01-08"
+],
+[
+"Marco Zwyssig",
+"1971-10-24"
+],
+[
+"Ludovic Magnin",
+"1979-04-20"
+],
+[
+"Daniel Gygax",
+"1981-08-28"
+],
+[
+"Fabio Celestini",
+"1975-10-31"
+],
+[
+"Christoph Spycher",
+"1978-03-30"
+],
+[
+"Benjamin Huggel",
+"1977-07-07"
+],
+[
+"Tranquillo Barnetta",
+"1985-05-22"
+],
+[
+"Patrick Müller",
+"1976-12-17"
+],
+[
+"Milaim Rama",
+"1976-02-29"
+],
+[
+"Johan Vonlanthen",
+"1986-02-01"
+],
+[
+"Sébastien Roth",
+"1978-04-01"
+]
+],
+"2004|Bulgaria": [
+[
+"Zdravko Zdravkov",
+"1970-10-04"
+],
+[
+"Vladimir Ivanov",
+"1973-02-06"
+],
+[
+"Rosen Kirilov",
+"1973-01-04"
+],
+[
+"Ivaylo Petkov",
+"1975-12-07"
+],
+[
+"Zlatomir Zagorčić",
+"1971-06-15"
+],
+[
+"Kiril Kotev",
+"1982-04-08"
+],
+[
+"Daniel Borimirov",
+"1970-01-15"
+],
+[
+"Milen Petkov",
+"1974-01-12"
+],
+[
+"Dimitar Berbatov",
+"1981-01-30"
+],
+[
+"Velizar Dimitrov",
+"1979-04-13"
+],
+[
+"Zdravko Lazarov",
+"1976-02-20"
+],
+[
+"Stoyan Kolev",
+"1976-02-03"
+],
+[
+"Georgi Peev",
+"1979-03-11"
+],
+[
+"Georgi Chilikov",
+"1978-08-23"
+],
+[
+"Marian Hristov",
+"1973-07-29"
+],
+[
+"Vladimir Manchev",
+"1977-10-06"
+],
+[
+"Martin Petrov",
+"1979-01-15"
+],
+[
+"Predrag Pažin",
+"1973-03-14"
+],
+[
+"Stiliyan Petrov",
+"1979-07-05"
+],
+[
+"Valeri Bojinov",
+"1986-02-15"
+],
+[
+"Zoran Janković",
+"1974-02-08"
+],
+[
+"Ilian Stoyanov",
+"1977-01-20"
+],
+[
+"Dimitar Ivankov",
+"1975-10-30"
+]
+],
+"2004|Denmark": [
+[
+"Thomas Sørensen",
+"1976-06-12"
+],
+[
+"Kasper Bøgelund",
+"1980-10-08"
+],
+[
+"René Henriksen",
+"1969-08-27"
+],
+[
+"Martin Laursen",
+"1977-07-26"
+],
+[
+"Niclas Jensen",
+"1974-08-17"
+],
+[
+"Thomas Helveg",
+"1971-06-24"
+],
+[
+"Thomas Gravesen",
+"1976-03-11"
+],
+[
+"Jesper Grønkjær",
+"1977-08-12"
+],
+[
+"Jon Dahl Tomasson",
+"1976-08-29"
+],
+[
+"Martin Jørgensen",
+"1975-10-06"
+],
+[
+"Ebbe Sand",
+"1972-07-19"
+],
+[
+"Thomas Kahlenberg",
+"1983-03-20"
+],
+[
+"Per Krøldrup",
+"1979-07-31"
+],
+[
+"Claus Jensen",
+"1977-04-29"
+],
+[
+"Daniel Jensen",
+"1979-06-25"
+],
+[
+"Peter Skov-Jensen",
+"1971-06-09"
+],
+[
+"Christian Poulsen",
+"1980-02-28"
+],
+[
+"Brian Priske",
+"1977-05-14"
+],
+[
+"Dennis Rommedahl",
+"1978-07-22"
+],
+[
+"Kenneth Perez",
+"1974-08-29"
+],
+[
+"Peter Madsen",
+"1978-04-26"
+],
+[
+"Stephan Andersen",
+"1981-11-26"
+],
+[
+"Peter Løvenkrands",
+"1980-01-29"
+]
+],
+"2004|Italy": [
+[
+"Gianluigi Buffon",
+"1978-01-28"
+],
+[
+"Christian Panucci",
+"1973-04-12"
+],
+[
+"Massimo Oddo",
+"1976-06-14"
+],
+[
+"Cristiano Zanetti",
+"1977-04-14"
+],
+[
+"Fabio Cannavaro",
+"1973-09-13"
+],
+[
+"Matteo Ferrari",
+"1979-12-05"
+],
+[
+"Alessandro Del Piero",
+"1974-11-09"
+],
+[
+"Gennaro Gattuso",
+"1978-01-09"
+],
+[
+"Christian Vieri",
+"1973-07-12"
+],
+[
+"Francesco Totti",
+"1976-09-27"
+],
+[
+"Bernardo Corradi",
+"1976-03-30"
+],
+[
+"Francesco Toldo",
+"1971-12-02"
+],
+[
+"Alessandro Nesta",
+"1976-03-19"
+],
+[
+"Stefano Fiore",
+"1975-04-17"
+],
+[
+"Giuseppe Favalli",
+"1972-01-08"
+],
+[
+"Mauro Camoranesi",
+"1976-10-04"
+],
+[
+"Marco Di Vaio",
+"1976-07-15"
+],
+[
+"Antonio Cassano",
+"1982-07-12"
+],
+[
+"Gianluca Zambrotta",
+"1977-02-19"
+],
+[
+"Simone Perrotta",
+"1977-09-17"
+],
+[
+"Andrea Pirlo",
+"1979-05-19"
+],
+[
+"Angelo Peruzzi",
+"1970-02-16"
+],
+[
+"Marco Materazzi",
+"1973-08-19"
+]
+],
+"2004|Sweden": [
+[
+"Andreas Isaksson",
+"1981-10-03"
+],
+[
+"Teddy Lučić",
+"1973-04-15"
+],
+[
+"Olof Mellberg",
+"1977-09-03"
+],
+[
+"Johan Mjällby",
+"1971-02-09"
+],
+[
+"Erik Edman",
+"1978-11-11"
+],
+[
+"Tobias Linderoth",
+"1979-04-21"
+],
+[
+"Mikael Nilsson",
+"1978-06-24"
+],
+[
+"Anders Svensson",
+"1976-07-17"
+],
+[
+"Freddie Ljungberg",
+"1977-04-16"
+],
+[
+"Zlatan Ibrahimović",
+"1981-10-03"
+],
+[
+"Henrik Larsson",
+"1971-09-20"
+],
+[
+"Magnus Hedman",
+"1973-03-19"
+],
+[
+"Petter Hansson",
+"1976-12-14"
+],
+[
+"Alexander Östlund",
+"1978-11-02"
+],
+[
+"Andreas Jakobsson",
+"1972-10-06"
+],
+[
+"Kim Källström",
+"1982-08-24"
+],
+[
+"Anders Andersson",
+"1974-03-15"
+],
+[
+"Mattias Jonson",
+"1974-01-16"
+],
+[
+"Pontus Farnerud",
+"1980-06-04"
+],
+[
+"Marcus Allbäck",
+"1973-07-05"
+],
+[
+"Christian Wilhelmsson",
+"1979-12-08"
+],
+[
+"Erik Wahlstedt",
+"1976-04-16"
+],
+[
+"Magnus Kihlstedt",
+"1972-02-29"
+]
+],
+"2004|Czech Republic": [
+[
+"Petr Čech",
+"1982-05-20"
+],
+[
+"Zdeněk Grygera",
+"1980-05-14"
+],
+[
+"Pavel Mareš",
+"1976-01-18"
+],
+[
+"Tomáš Galásek",
+"1973-01-15"
+],
+[
+"René Bolf",
+"1974-02-25"
+],
+[
+"Marek Jankulovski",
+"1977-05-09"
+],
+[
+"Vladimír Šmicer",
+"1973-05-24"
+],
+[
+"Karel Poborský",
+"1972-03-30"
+],
+[
+"Jan Koller",
+"1973-03-30"
+],
+[
+"Tomáš Rosický",
+"1980-10-04"
+],
+[
+"Pavel Nedvěd",
+"1972-08-30"
+],
+[
+"Vratislav Lokvenc",
+"1973-09-27"
+],
+[
+"Martin Jiránek",
+"1979-05-25"
+],
+[
+"Štěpán Vachoušek",
+"1979-07-26"
+],
+[
+"Milan Baroš",
+"1981-10-28"
+],
+[
+"Jaromír Blažek",
+"1972-12-29"
+],
+[
+"Tomáš Hübschman",
+"1981-09-04"
+],
+[
+"Marek Heinz",
+"1977-08-04"
+],
+[
+"Roman Týce",
+"1977-05-07"
+],
+[
+"Jaroslav Plašil",
+"1982-01-05"
+],
+[
+"Tomáš Ujfaluši",
+"1978-03-24"
+],
+[
+"David Rozehnal",
+"1980-07-05"
+],
+[
+"Antonín Kinský",
+"1975-05-31"
+]
+],
+"2004|Germany": [
+[
+"Oliver Kahn",
+"1969-06-15"
+],
+[
+"Andreas Hinkel",
+"1982-03-26"
+],
+[
+"Arne Friedrich",
+"1979-05-29"
+],
+[
+"Christian Wörns",
+"1972-05-10"
+],
+[
+"Jens Nowotny",
+"1974-01-11"
+],
+[
+"Frank Baumann",
+"1975-10-29"
+],
+[
+"Bastian Schweinsteiger",
+"1984-08-01"
+],
+[
+"Dietmar Hamann",
+"1973-08-27"
+],
+[
+"Fredi Bobic",
+"1971-10-30"
+],
+[
+"Kevin Kurányi",
+"1982-03-02"
+],
+[
+"Miroslav Klose",
+"1978-06-09"
+],
+[
+"Jens Lehmann",
+"1969-11-10"
+],
+[
+"Michael Ballack",
+"1976-09-26"
+],
+[
+"Thomas Brdarić",
+"1975-01-23"
+],
+[
+"Sebastian Kehl",
+"1980-02-13"
+],
+[
+"Jens Jeremies",
+"1974-03-05"
+],
+[
+"Christian Ziege",
+"1972-02-01"
+],
+[
+"Fabian Ernst",
+"1979-05-30"
+],
+[
+"Bernd Schneider",
+"1973-11-17"
+],
+[
+"Lukas Podolski",
+"1985-06-04"
+],
+[
+"Philipp Lahm",
+"1983-11-11"
+],
+[
+"Torsten Frings",
+"1976-11-22"
+],
+[
+"Timo Hildebrand",
+"1979-04-05"
+]
+],
+"2004|Latvia": [
+[
+"Aleksandrs Koliņko",
+"1975-06-18"
+],
+[
+"Igors Stepanovs",
+"1976-01-21"
+],
+[
+"Vitālijs Astafjevs",
+"1971-04-03"
+],
+[
+"Mihails Zemļinskis",
+"1969-12-21"
+],
+[
+"Juris Laizāns",
+"1979-01-06"
+],
+[
+"Oļegs Blagonadeždins",
+"1973-05-16"
+],
+[
+"Aleksandrs Isakovs",
+"1973-09-16"
+],
+[
+"Imants Bleidelis",
+"1975-08-16"
+],
+[
+"Māris Verpakovskis",
+"1979-10-15"
+],
+[
+"Andrejs Rubins",
+"1978-11-26"
+],
+[
+"Andrejs Prohorenkovs",
+"1977-02-05"
+],
+[
+"Andrejs Piedels",
+"1970-09-17"
+],
+[
+"Jurģis Pučinskis",
+"1973-03-01"
+],
+[
+"Valentīns Lobaņovs",
+"1971-10-23"
+],
+[
+"Māris Smirnovs",
+"1976-06-02"
+],
+[
+"Dzintars Zirnis",
+"1977-04-25"
+],
+[
+"Marians Pahars",
+"1976-08-05"
+],
+[
+"Igors Korabļovs",
+"1974-11-23"
+],
+[
+"Andrejs Štolcers",
+"1974-08-07"
+],
+[
+"Andrejs Pavlovs",
+"1979-02-22"
+],
+[
+"Mihails Miholaps",
+"1974-08-24"
+],
+[
+"Artūrs Zakreševskis",
+"1971-08-07"
+],
+[
+"Vīts Rimkus",
+"1973-06-21"
+]
+],
+"2004|Netherlands": [
+[
+"Edwin van der Sar",
+"1970-10-29"
+],
+[
+"Michael Reiziger",
+"1973-05-03"
+],
+[
+"Jaap Stam",
+"1972-07-17"
+],
+[
+"Wilfred Bouma",
+"1978-06-15"
+],
+[
+"Giovanni van Bronckhorst",
+"1975-02-05"
+],
+[
+"Phillip Cocu",
+"1970-10-29"
+],
+[
+"Andy van der Meyde",
+"1979-09-30"
+],
+[
+"Edgar Davids",
+"1973-03-13"
+],
+[
+"Patrick Kluivert",
+"1976-07-01"
+],
+[
+"Ruud van Nistelrooy",
+"1976-07-01"
+],
+[
+"Rafael van der Vaart",
+"1983-02-11"
+],
+[
+"Roy Makaay",
+"1975-03-09"
+],
+[
+"Sander Westerveld",
+"1974-10-23"
+],
+[
+"Wesley Sneijder",
+"1984-06-09"
+],
+[
+"Frank de Boer",
+"1970-05-15"
+],
+[
+"Marc Overmars",
+"1973-03-29"
+],
+[
+"Pierre van Hooijdonk",
+"1969-11-29"
+],
+[
+"John Heitinga",
+"1983-11-15"
+],
+[
+"Arjen Robben",
+"1984-01-23"
+],
+[
+"Clarence Seedorf",
+"1976-04-01"
+],
+[
+"Paul Bosvelt",
+"1970-03-26"
+],
+[
+"Boudewijn Zenden",
+"1976-08-15"
+],
+[
+"Ronald Waterreus",
+"1970-08-25"
+]
+],
+"2008|Czech Republic": [
+[
+"Petr Čech",
+"1982-05-20"
+],
+[
+"Zdeněk Grygera",
+"1980-05-14"
+],
+[
+"Jan Polák",
+"1981-03-14"
+],
+[
+"Tomáš Galásek",
+"1973-01-15"
+],
+[
+"Radoslav Kováč",
+"1979-11-27"
+],
+[
+"Marek Jankulovski",
+"1977-05-09"
+],
+[
+"Libor Sionko",
+"1977-02-01"
+],
+[
+"Martin Fenin",
+"1987-04-16"
+],
+[
+"Jan Koller",
+"1973-03-30"
+],
+[
+"Václav Svěrkoš",
+"1983-11-01"
+],
+[
+"Stanislav Vlček",
+"1976-02-26"
+],
+[
+"Zdeněk Pospěch",
+"1978-12-14"
+],
+[
+"Michal Kadlec",
+"1984-12-13"
+],
+[
+"David Jarolím",
+"1979-05-17"
+],
+[
+"Milan Baroš",
+"1981-10-28"
+],
+[
+"Jaromír Blažek",
+"1972-12-29"
+],
+[
+"Marek Matějovský",
+"1981-12-20"
+],
+[
+"Tomáš Sivok",
+"1983-09-15"
+],
+[
+"Rudolf Skácel",
+"1979-07-17"
+],
+[
+"Jaroslav Plašil",
+"1982-01-05"
+],
+[
+"Tomáš Ujfaluši",
+"1978-03-24"
+],
+[
+"David Rozehnal",
+"1980-07-05"
+],
+[
+"Daniel Zítka",
+"1975-06-20"
+]
+],
+"2008|Portugal": [
+[
+"Ricardo",
+"1976-02-11"
+],
+[
+"Paulo Ferreira",
+"1979-01-18"
+],
+[
+"Bruno Alves",
+"1981-11-27"
+],
+[
+"José Bosingwa",
+"1982-08-24"
+],
+[
+"Fernando Meira",
+"1978-06-05"
+],
+[
+"Raul Meireles",
+"1983-03-17"
+],
+[
+"Cristiano Ronaldo",
+"1985-02-05"
+],
+[
+"Petit",
+"1976-09-25"
+],
+[
+"Hugo Almeida",
+"1984-05-23"
+],
+[
+"João Moutinho",
+"1986-09-09"
+],
+[
+"Simão",
+"1979-10-31"
+],
+[
+"Nuno",
+"1974-01-25"
+],
+[
+"Miguel",
+"1980-01-04"
+],
+[
+"Jorge Ribeiro",
+"1981-11-09"
+],
+[
+"Pepe",
+"1983-02-26"
+],
+[
+"Ricardo Carvalho",
+"1978-05-18"
+],
+[
+"Ricardo Quaresma",
+"1983-09-26"
+],
+[
+"Miguel Veloso",
+"1986-05-11"
+],
+[
+"Nani",
+"1986-11-17"
+],
+[
+"Deco",
+"1977-08-27"
+],
+[
+"Nuno Gomes",
+"1976-07-05"
+],
+[
+"Rui Patrício",
+"1988-02-15"
+],
+[
+"Hélder Postiga",
+"1982-08-02"
+]
+],
+"2008|Switzerland": [
+[
+"Diego Benaglio",
+"1983-09-08"
+],
+[
+"Johan Djourou",
+"1987-01-21"
+],
+[
+"Ludovic Magnin",
+"1979-04-20"
+],
+[
+"Philippe Senderos",
+"1985-02-14"
+],
+[
+"Stephan Lichtsteiner",
+"1984-01-16"
+],
+[
+"Benjamin Huggel",
+"1977-07-07"
+],
+[
+"Ricardo Cabanas",
+"1979-04-29"
+],
+[
+"Gökhan Inler",
+"1984-06-27"
+],
+[
+"Alexander Frei",
+"1979-07-15"
+],
+[
+"Hakan Yakin",
+"1977-02-22"
+],
+[
+"Marco Streller",
+"1981-06-26"
+],
+[
+"Eren Derdiyok",
+"1988-06-12"
+],
+[
+"Stéphane Grichting",
+"1979-03-30"
+],
+[
+"Daniel Gygax",
+"1981-08-28"
+],
+[
+"Gélson Fernandes",
+"1986-09-02"
+],
+[
+"Tranquillo Barnetta",
+"1985-05-22"
+],
+[
+"Christoph Spycher",
+"1978-03-30"
+],
+[
+"Pascal Zuberbühler",
+"1971-01-08"
+],
+[
+"Valon Behrami",
+"1985-04-19"
+],
+[
+"Patrick Müller",
+"1976-12-17"
+],
+[
+"Eldin Jakupović",
+"1984-10-02"
+],
+[
+"Johan Vonlanthen",
+"1986-02-01"
+],
+[
+"Philipp Degen",
+"1983-02-15"
+]
+],
+"2008|Turkey": [
+[
+"Rüştü Reçber",
+"1973-05-10"
+],
+[
+"Servet Çetin",
+"1981-03-17"
+],
+[
+"Hakan Balta",
+"1983-03-23"
+],
+[
+"Gökhan Zan",
+"1981-09-07"
+],
+[
+"Emre Belözoğlu",
+"1980-09-07"
+],
+[
+"Mehmet Topal",
+"1986-03-03"
+],
+[
+"Mehmet Aurélio",
+"1977-12-15"
+],
+[
+"Nihat Kahveci",
+"1979-11-23"
+],
+[
+"Semih Şentürk",
+"1983-04-29"
+],
+[
+"Gökdeniz Karadeniz",
+"1980-01-11"
+],
+[
+"Tümer Metin",
+"1974-10-14"
+],
+[
+"Tolga Zengin",
+"1983-10-10"
+],
+[
+"Emre Güngör",
+"1984-08-01"
+],
+[
+"Arda Turan",
+"1987-01-30"
+],
+[
+"Emre Aşık",
+"1973-12-13"
+],
+[
+"Uğur Boral",
+"1982-04-14"
+],
+[
+"Tuncay Şanlı",
+"1982-01-16"
+],
+[
+"Colin Kazim-Richards",
+"1986-08-26"
+],
+[
+"Ayhan Akman",
+"1977-02-23"
+],
+[
+"Sabri Sarıoğlu",
+"1984-07-26"
+],
+[
+"Mevlüt Erdinç",
+"1987-02-25"
+],
+[
+"Hamit Altıntop",
+"1982-12-08"
+],
+[
+"Volkan Demirel",
+"1981-10-27"
+]
+],
+"2008|Austria": [
+[
+"Alex Manninger",
+"1977-06-04"
+],
+[
+"Joachim Standfest",
+"1980-05-30"
+],
+[
+"Martin Stranzl",
+"1980-06-16"
+],
+[
+"Emanuel Pogatetz",
+"1983-01-16"
+],
+[
+"Christian Fuchs",
+"1986-04-07"
+],
+[
+"René Aufhauser",
+"1976-06-21"
+],
+[
+"Ivica Vastić",
+"1969-09-29"
+],
+[
+"Christoph Leitgeb",
+"1985-04-14"
+],
+[
+"Roland Linz",
+"1981-08-09"
+],
+[
+"Andreas Ivanschitz",
+"1983-10-15"
+],
+[
+"Ümit Korkmaz",
+"1985-09-17"
+],
+[
+"Ronald Gërçaliu",
+"1986-02-12"
+],
+[
+"Markus Katzer",
+"1979-12-11"
+],
+[
+"György Garics",
+"1984-03-08"
+],
+[
+"Sebastian Prödl",
+"1987-06-21"
+],
+[
+"Jürgen Patocka",
+"1977-07-30"
+],
+[
+"Martin Hiden",
+"1973-03-11"
+],
+[
+"Roman Kienast",
+"1984-03-29"
+],
+[
+"Jürgen Säumel",
+"1984-09-08"
+],
+[
+"Martin Harnik",
+"1987-06-10"
+],
+[
+"Jürgen Macho",
+"1977-08-24"
+],
+[
+"Erwin Hoffer",
+"1987-04-14"
+],
+[
+"Ramazan Özcan",
+"1984-06-28"
+]
+],
+"2008|Croatia": [
+[
+"Stipe Pletikosa",
+"1979-01-08"
+],
+[
+"Dario Šimić",
+"1975-11-12"
+],
+[
+"Josip Šimunić",
+"1978-02-18"
+],
+[
+"Robert Kovač",
+"1974-04-06"
+],
+[
+"Vedran Ćorluka",
+"1986-02-05"
+],
+[
+"Hrvoje Vejić",
+"1977-06-08"
+],
+[
+"Ivan Rakitić",
+"1988-03-10"
+],
+[
+"Ognjen Vukojević",
+"1983-12-20"
+],
+[
+"Nikola Kalinić",
+"1988-01-05"
+],
+[
+"Niko Kovač",
+"1971-10-15"
+],
+[
+"Darijo Srna",
+"1982-05-01"
+],
+[
+"Mario Galinović",
+"1976-11-15"
+],
+[
+"Nikola Pokrivač",
+"1985-11-26"
+],
+[
+"Luka Modrić",
+"1985-09-09"
+],
+[
+"Dario Knežević",
+"1982-04-20"
+],
+[
+"Jerko Leko",
+"1980-04-09"
+],
+[
+"Ivan Klasnić",
+"1980-01-29"
+],
+[
+"Ivica Olić",
+"1979-09-14"
+],
+[
+"Niko Kranjčar",
+"1984-08-13"
+],
+[
+"Igor Budan",
+"1980-04-22"
+],
+[
+"Mladen Petrić",
+"1981-01-01"
+],
+[
+"Danijel Pranjić",
+"1981-12-02"
+],
+[
+"Vedran Runje",
+"1976-02-10"
+]
+],
+"2008|Germany": [
+[
+"Jens Lehmann",
+"1969-11-10"
+],
+[
+"Marcell Jansen",
+"1985-11-04"
+],
+[
+"Arne Friedrich",
+"1979-05-29"
+],
+[
+"Clemens Fritz",
+"1980-12-07"
+],
+[
+"Heiko Westermann",
+"1983-08-14"
+],
+[
+"Simon Rolfes",
+"1982-01-21"
+],
+[
+"Bastian Schweinsteiger",
+"1984-08-01"
+],
+[
+"Torsten Frings",
+"1976-11-22"
+],
+[
+"Mario Gómez",
+"1985-07-10"
+],
+[
+"Oliver Neuville",
+"1973-05-01"
+],
+[
+"Miroslav Klose",
+"1978-06-09"
+],
+[
+"Robert Enke",
+"1977-08-24"
+],
+[
+"Michael Ballack",
+"1976-09-26"
+],
+[
+"Piotr Trochowski",
+"1984-03-22"
+],
+[
+"Thomas Hitzlsperger",
+"1982-04-05"
+],
+[
+"Philipp Lahm",
+"1983-11-11"
+],
+[
+"Per Mertesacker",
+"1984-09-29"
+],
+[
+"Tim Borowski",
+"1980-05-02"
+],
+[
+"David Odonkor",
+"1984-02-21"
+],
+[
+"Lukas Podolski",
+"1985-06-04"
+],
+[
+"Christoph Metzelder",
+"1980-11-05"
+],
+[
+"Kevin Kurányi",
+"1982-03-02"
+],
+[
+"René Adler",
+"1985-01-15"
+]
+],
+"2008|Poland": [
+[
+"Artur Boruc",
+"1980-02-20"
+],
+[
+"Mariusz Jop",
+"1978-08-03"
+],
+[
+"Jakub Wawrzyniak",
+"1983-07-07"
+],
+[
+"Paweł Golański",
+"1982-10-12"
+],
+[
+"Dariusz Dudka",
+"1983-12-09"
+],
+[
+"Jacek Bąk",
+"1973-03-24"
+],
+[
+"Ebi Smolarek",
+"1981-01-09"
+],
+[
+"Jacek Krzynówek",
+"1976-05-15"
+],
+[
+"Maciej Żurawski",
+"1976-09-12"
+],
+[
+"Łukasz Garguła",
+"1981-02-25"
+],
+[
+"Marek Saganowski",
+"1978-10-31"
+],
+[
+"Wojciech Kowalewski",
+"1977-05-11"
+],
+[
+"Marcin Wasilewski",
+"1980-06-09"
+],
+[
+"Michał Żewłakow",
+"1976-04-22"
+],
+[
+"Michał Pazdan",
+"1987-09-21"
+],
+[
+"Łukasz Piszczek",
+"1985-06-03"
+],
+[
+"Wojciech Łobodziński",
+"1982-10-20"
+],
+[
+"Mariusz Lewandowski",
+"1979-05-18"
+],
+[
+"Rafał Murawski",
+"1981-10-09"
+],
+[
+"Roger Guerreiro",
+"1982-05-25"
+],
+[
+"Tomasz Zahorski",
+"1984-11-22"
+],
+[
+"Łukasz Fabiański",
+"1985-04-18"
+],
+[
+"Adam Kokoszka",
+"1986-10-06"
+]
+],
+"2008|France": [
+[
+"Steve Mandanda",
+"1985-03-28"
+],
+[
+"Jean-Alain Boumsong",
+"1979-12-14"
+],
+[
+"Eric Abidal",
+"1979-09-11"
+],
+[
+"Patrick Vieira",
+"1976-06-23"
+],
+[
+"William Gallas",
+"1977-08-17"
+],
+[
+"Claude Makélélé",
+"1973-02-18"
+],
+[
+"Florent Malouda",
+"1980-06-13"
+],
+[
+"Nicolas Anelka",
+"1979-03-14"
+],
+[
+"Karim Benzema",
+"1987-12-19"
+],
+[
+"Sidney Govou",
+"1979-07-27"
+],
+[
+"Samir Nasri",
+"1987-06-20"
+],
+[
+"Thierry Henry",
+"1977-08-17"
+],
+[
+"Patrice Evra",
+"1981-05-15"
+],
+[
+"François Clerc",
+"1983-04-18"
+],
+[
+"Lilian Thuram",
+"1972-01-01"
+],
+[
+"Sébastien Frey",
+"1980-03-18"
+],
+[
+"Sébastien Squillaci",
+"1980-08-11"
+],
+[
+"Bafétimbi Gomis",
+"1985-08-06"
+],
+[
+"Willy Sagnol",
+"1977-03-18"
+],
+[
+"Jérémy Toulalan",
+"1983-09-10"
+],
+[
+"Lassana Diarra",
+"1985-03-10"
+],
+[
+"Franck Ribéry",
+"1983-04-07"
+],
+[
+"Grégory Coupet",
+"1972-12-31"
+]
+],
+"2008|Italy": [
+[
+"Gianluigi Buffon",
+"1978-01-28"
+],
+[
+"Christian Panucci",
+"1973-04-12"
+],
+[
+"Fabio Grosso",
+"1977-11-28"
+],
+[
+"Giorgio Chiellini",
+"1984-08-14"
+],
+[
+"Alessandro Gamberini",
+"1981-08-27"
+],
+[
+"Andrea Barzagli",
+"1981-05-08"
+],
+[
+"Alessandro Del Piero",
+"1974-11-09"
+],
+[
+"Gennaro Gattuso",
+"1978-01-09"
+],
+[
+"Luca Toni",
+"1977-05-26"
+],
+[
+"Daniele De Rossi",
+"1983-07-24"
+],
+[
+"Antonio Di Natale",
+"1977-10-13"
+],
+[
+"Marco Borriello",
+"1982-06-18"
+],
+[
+"Massimo Ambrosini",
+"1977-05-29"
+],
+[
+"Marco Amelia",
+"1982-04-02"
+],
+[
+"Fabio Quagliarella",
+"1983-01-31"
+],
+[
+"Mauro Camoranesi",
+"1976-10-04"
+],
+[
+"Morgan De Sanctis",
+"1977-03-26"
+],
+[
+"Antonio Cassano",
+"1982-07-12"
+],
+[
+"Gianluca Zambrotta",
+"1977-02-19"
+],
+[
+"Simone Perrotta",
+"1977-09-17"
+],
+[
+"Andrea Pirlo",
+"1979-05-19"
+],
+[
+"Alberto Aquilani",
+"1984-07-07"
+],
+[
+"Marco Materazzi",
+"1973-08-19"
+]
+],
+"2008|Netherlands": [
+[
+"Edwin van der Sar",
+"1970-10-29"
+],
+[
+"André Ooijer",
+"1974-07-11"
+],
+[
+"John Heitinga",
+"1983-11-15"
+],
+[
+"Joris Mathijsen",
+"1980-04-05"
+],
+[
+"Giovanni van Bronckhorst",
+"1975-02-05"
+],
+[
+"Demy de Zeeuw",
+"1983-05-26"
+],
+[
+"Robin van Persie",
+"1983-08-06"
+],
+[
+"Orlando Engelaar",
+"1979-08-24"
+],
+[
+"Ruud van Nistelrooy",
+"1976-07-01"
+],
+[
+"Wesley Sneijder",
+"1984-06-09"
+],
+[
+"Arjen Robben",
+"1984-01-23"
+],
+[
+"Mario Melchiot",
+"1976-11-04"
+],
+[
+"Henk Timmer",
+"1971-12-03"
+],
+[
+"Wilfred Bouma",
+"1978-06-15"
+],
+[
+"Tim de Cler",
+"1978-11-08"
+],
+[
+"Maarten Stekelenburg",
+"1982-09-22"
+],
+[
+"Nigel de Jong",
+"1984-11-30"
+],
+[
+"Dirk Kuyt",
+"1980-07-22"
+],
+[
+"Klaas-Jan Huntelaar",
+"1983-08-12"
+],
+[
+"Ibrahim Afellay",
+"1986-04-02"
+],
+[
+"Khalid Boulahrouz",
+"1981-12-28"
+],
+[
+"Jan Vennegoor of Hesselink",
+"1978-11-07"
+],
+[
+"Rafael van der Vaart",
+"1983-02-11"
+]
+],
+"2008|Romania": [
+[
+"Bogdan Lobonț",
+"1978-01-18"
+],
+[
+"Cosmin Contra",
+"1975-12-15"
+],
+[
+"Răzvan Raț",
+"1981-05-26"
+],
+[
+"Gabriel Tamaș",
+"1983-11-09"
+],
+[
+"Cristian Chivu",
+"1980-10-26"
+],
+[
+"Mirel Rădoi",
+"1981-03-22"
+],
+[
+"Florentin Petre",
+"1976-01-15"
+],
+[
+"Paul Codrea",
+"1981-04-04"
+],
+[
+"Ciprian Marica",
+"1985-10-02"
+],
+[
+"Adrian Mutu",
+"1979-01-08"
+],
+[
+"Răzvan Cociș",
+"1983-02-19"
+],
+[
+"Marius Popa",
+"1978-07-31"
+],
+[
+"Cristian Săpunaru",
+"1984-04-05"
+],
+[
+"Sorin Ghionea",
+"1979-05-11"
+],
+[
+"Dorin Goian",
+"1980-12-12"
+],
+[
+"Bănel Nicoliță",
+"1985-01-07"
+],
+[
+"Cosmin Moți",
+"1984-12-03"
+],
+[
+"Marius Niculae",
+"1981-05-16"
+],
+[
+"Adrian Cristea",
+"1983-11-30"
+],
+[
+"Nicolae Dică",
+"1980-05-09"
+],
+[
+"Daniel Niculae",
+"1982-10-06"
+],
+[
+"Ștefan Radu",
+"1986-10-22"
+],
+[
+"Eduard Stăncioiu",
+"1981-03-03"
+]
+],
+"2008|Greece": [
+[
+"Antonios Nikopolidis",
+"1971-01-14"
+],
+[
+"Giourkas Seitaridis",
+"1981-06-04"
+],
+[
+"Christos Patsatzoglou",
+"1979-03-19"
+],
+[
+"Nikos Spiropoulos",
+"1983-10-10"
+],
+[
+"Traianos Dellas",
+"1976-01-31"
+],
+[
+"Angelos Basinas",
+"1976-01-03"
+],
+[
+"Georgios Samaras",
+"1985-02-21"
+],
+[
+"Stelios Giannakopoulos",
+"1974-07-12"
+],
+[
+"Angelos Charisteas",
+"1980-02-09"
+],
+[
+"Giorgos Karagounis",
+"1977-03-06"
+],
+[
+"Loukas Vyntra",
+"1981-02-05"
+],
+[
+"Konstantinos Chalkias",
+"1974-05-30"
+],
+[
+"Alexandros Tzorvas",
+"1982-08-12"
+],
+[
+"Dimitris Salpingidis",
+"1981-08-18"
+],
+[
+"Vasilis Torosidis",
+"1985-06-10"
+],
+[
+"Sotirios Kyrgiakos",
+"1979-07-23"
+],
+[
+"Theofanis Gekas",
+"1980-05-23"
+],
+[
+"Yannis Goumas",
+"1975-05-24"
+],
+[
+"Paraskevas Antzas",
+"1976-08-18"
+],
+[
+"Ioannis Amanatidis",
+"1981-12-03"
+],
+[
+"Kostas Katsouranis",
+"1979-06-21"
+],
+[
+"Alexandros Tziolis",
+"1985-02-13"
+],
+[
+"Nikos Liberopoulos",
+"1975-08-04"
+]
+],
+"2008|Russia": [
+[
+"Igor Akinfeev",
+"1986-04-08"
+],
+[
+"Vasili Berezutski",
+"1982-06-20"
+],
+[
+"Renat Yanbayev",
+"1984-04-07"
+],
+[
+"Sergei Ignashevich",
+"1979-07-14"
+],
+[
+"Aleksei Berezutski",
+"1982-06-20"
+],
+[
+"Roman Adamov",
+"1982-06-21"
+],
+[
+"Dmitri Torbinski",
+"1984-04-28"
+],
+[
+"Denis Kolodin",
+"1982-01-11"
+],
+[
+"Ivan Saenko",
+"1983-10-17"
+],
+[
+"Andrey Arshavin",
+"1981-05-29"
+],
+[
+"Sergei Semak",
+"1976-02-27"
+],
+[
+"Vladimir Gabulov",
+"1983-10-19"
+],
+[
+"Oleg Ivanov",
+"1986-08-04"
+],
+[
+"Roman Shirokov",
+"1981-07-06"
+],
+[
+"Diniyar Bilyaletdinov",
+"1985-02-27"
+],
+[
+"Vyacheslav Malafeev",
+"1979-03-04"
+],
+[
+"Konstantin Zyryanov",
+"1977-10-05"
+],
+[
+"Yuri Zhirkov",
+"1983-08-20"
+],
+[
+"Roman Pavlyuchenko",
+"1981-12-15"
+],
+[
+"Igor Semshov",
+"1978-04-06"
+],
+[
+"Dmitri Sychev",
+"1983-10-26"
+],
+[
+"Aleksandr Anyukov",
+"1982-09-28"
+],
+[
+"Vladimir Bystrov",
+"1984-01-31"
+]
+],
+"2008|Spain": [
+[
+"Iker Casillas",
+"1981-05-20"
+],
+[
+"Raúl Albiol",
+"1985-09-04"
+],
+[
+"Fernando Navarro",
+"1982-06-25"
+],
+[
+"Carlos Marchena",
+"1979-07-31"
+],
+[
+"Carles Puyol",
+"1978-04-13"
+],
+[
+"Andrés Iniesta",
+"1984-05-11"
+],
+[
+"David Villa",
+"1981-12-03"
+],
+[
+"Xavi",
+"1980-01-25"
+],
+[
+"Fernando Torres",
+"1984-03-20"
+],
+[
+"Cesc Fàbregas",
+"1987-05-04"
+],
+[
+"Joan Capdevila",
+"1978-02-03"
+],
+[
+"Santi Cazorla",
+"1984-12-13"
+],
+[
+"Andrés Palop",
+"1973-10-22"
+],
+[
+"Xabi Alonso",
+"1981-11-25"
+],
+[
+"Sergio Ramos",
+"1986-03-30"
+],
+[
+"Sergio García",
+"1983-06-09"
+],
+[
+"Daniel Güiza",
+"1980-08-17"
+],
+[
+"Álvaro Arbeloa",
+"1983-01-17"
+],
+[
+"Marcos Senna",
+"1976-07-17"
+],
+[
+"Juanito",
+"1976-07-23"
+],
+[
+"David Silva",
+"1986-01-08"
+],
+[
+"Rubén de la Red",
+"1985-06-05"
+],
+[
+"Pepe Reina",
+"1982-08-31"
+]
+],
+"2008|Sweden": [
+[
+"Andreas Isaksson",
+"1981-10-03"
+],
+[
+"Mikael Nilsson",
+"1978-06-24"
+],
+[
+"Olof Mellberg",
+"1977-09-03"
+],
+[
+"Petter Hansson",
+"1976-12-14"
+],
+[
+"Fredrik Stoor",
+"1984-02-28"
+],
+[
+"Tobias Linderoth",
+"1979-04-21"
+],
+[
+"Niclas Alexandersson",
+"1971-12-29"
+],
+[
+"Anders Svensson",
+"1976-07-17"
+],
+[
+"Freddie Ljungberg",
+"1977-04-16"
+],
+[
+"Zlatan Ibrahimović",
+"1981-10-03"
+],
+[
+"Johan Elmander",
+"1981-05-27"
+],
+[
+"Rami Shaaban",
+"1975-06-30"
+],
+[
+"Johan Wiland",
+"1981-01-24"
+],
+[
+"Daniel Majstorović",
+"1977-04-05"
+],
+[
+"Andreas Granqvist",
+"1985-04-16"
+],
+[
+"Kim Källström",
+"1982-08-24"
+],
+[
+"Henrik Larsson",
+"1971-09-20"
+],
+[
+"Sebastian Larsson",
+"1985-06-06"
+],
+[
+"Daniel Andersson",
+"1977-08-28"
+],
+[
+"Marcus Allbäck",
+"1973-07-05"
+],
+[
+"Christian Wilhelmsson",
+"1979-12-08"
+],
+[
+"Markus Rosenberg",
+"1982-09-27"
+],
+[
+"Mikael Dorsin",
+"1981-10-06"
+]
+],
+"2012|Poland": [
+[
+"Wojciech Szczęsny",
+"1990-04-18"
+],
+[
+"Sebastian Boenisch",
+"1987-02-01"
+],
+[
+"Grzegorz Wojtkowiak",
+"1984-01-26"
+],
+[
+"Marcin Kamiński",
+"1992-01-15"
+],
+[
+"Dariusz Dudka",
+"1983-12-09"
+],
+[
+"Adam Matuszczyk",
+"1989-02-14"
+],
+[
+"Eugen Polanski",
+"1986-03-17"
+],
+[
+"Maciej Rybus",
+"1989-08-19"
+],
+[
+"Robert Lewandowski",
+"1988-08-21"
+],
+[
+"Ludovic Obraniak",
+"1984-11-10"
+],
+[
+"Rafał Murawski",
+"1981-10-09"
+],
+[
+"Grzegorz Sandomierski",
+"1989-09-05"
+],
+[
+"Marcin Wasilewski",
+"1980-06-09"
+],
+[
+"Jakub Wawrzyniak",
+"1983-07-07"
+],
+[
+"Damien Perquis",
+"1984-10-04"
+],
+[
+"Jakub Błaszczykowski",
+"1985-12-14"
+],
+[
+"Artur Sobiech",
+"1990-06-12"
+],
+[
+"Adrian Mierzejewski",
+"1986-11-04"
+],
+[
+"Rafał Wolski",
+"1992-11-10"
+],
+[
+"Łukasz Piszczek",
+"1985-06-03"
+],
+[
+"Kamil Grosicki",
+"1988-06-08"
+],
+[
+"Przemysław Tytoń",
+"1987-01-04"
+],
+[
+"Paweł Brożek",
+"1983-04-21"
+]
+],
+"2012|Greece": [
+[
+"Kostas Chalkias",
+"1974-05-30"
+],
+[
+"Giannis Maniatis",
+"1986-10-12"
+],
+[
+"Georgios Tzavellas",
+"1987-11-26"
+],
+[
+"Stelios Malezas",
+"1985-03-11"
+],
+[
+"Kyriakos Papadopoulos",
+"1992-02-23"
+],
+[
+"Grigoris Makos",
+"1987-01-18"
+],
+[
+"Georgios Samaras",
+"1985-02-21"
+],
+[
+"Avraam Papadopoulos",
+"1984-12-03"
+],
+[
+"Nikos Liberopoulos",
+"1975-08-04"
+],
+[
+"Giorgos Karagounis",
+"1977-03-06"
+],
+[
+"Kostas Mitroglou",
+"1988-03-12"
+],
+[
+"Alexandros Tzorvas",
+"1982-08-12"
+],
+[
+"Michalis Sifakis",
+"1984-09-09"
+],
+[
+"Dimitris Salpingidis",
+"1981-08-18"
+],
+[
+"Vasilis Torosidis",
+"1985-06-10"
+],
+[
+"Georgios Fotakis",
+"1981-10-29"
+],
+[
+"Theofanis Gekas",
+"1980-05-23"
+],
+[
+"Sotiris Ninis",
+"1990-04-03"
+],
+[
+"Sokratis Papastathopoulos",
+"1988-06-09"
+],
+[
+"José Holebas",
+"1984-06-27"
+],
+[
+"Kostas Katsouranis",
+"1979-06-21"
+],
+[
+"Kostas Fortounis",
+"1992-10-16"
+],
+[
+"Giannis Fetfatzidis",
+"1990-12-21"
+]
+],
+"2012|Russia": [
+[
+"Igor Akinfeev",
+"1986-04-08"
+],
+[
+"Aleksandr Anyukov",
+"1982-09-28"
+],
+[
+"Roman Sharonov",
+"1976-09-08"
+],
+[
+"Sergei Ignashevich",
+"1979-07-14"
+],
+[
+"Yuri Zhirkov",
+"1983-08-20"
+],
+[
+"Roman Shirokov",
+"1981-07-06"
+],
+[
+"Igor Denisov",
+"1984-05-17"
+],
+[
+"Konstantin Zyryanov",
+"1977-10-05"
+],
+[
+"Marat Izmailov",
+"1982-09-21"
+],
+[
+"Andrey Arshavin",
+"1981-05-29"
+],
+[
+"Aleksandr Kerzhakov",
+"1982-11-27"
+],
+[
+"Aleksei Berezutski",
+"1982-06-20"
+],
+[
+"Anton Shunin",
+"1987-01-27"
+],
+[
+"Roman Pavlyuchenko",
+"1981-12-15"
+],
+[
+"Dmitri Kombarov",
+"1987-01-22"
+],
+[
+"Vyacheslav Malafeev",
+"1979-03-04"
+],
+[
+"Alan Dzagoev",
+"1990-06-17"
+],
+[
+"Aleksandr Kokorin",
+"1991-03-19"
+],
+[
+"Vladimir Granat",
+"1987-05-22"
+],
+[
+"Pavel Pogrebnyak",
+"1983-11-08"
+],
+[
+"Kirill Nababkin",
+"1986-09-08"
+],
+[
+"Denis Glushakov",
+"1987-01-27"
+],
+[
+"Igor Semshov",
+"1978-04-06"
+]
+],
+"2012|Czech Republic": [
+[
+"Petr Čech",
+"1982-05-20"
+],
+[
+"Theodor Gebre Selassie",
+"1986-12-24"
+],
+[
+"Michal Kadlec",
+"1984-12-13"
+],
+[
+"Marek Suchý",
+"1988-03-29"
+],
+[
+"Roman Hubník",
+"1984-06-06"
+],
+[
+"Tomáš Sivok",
+"1983-09-15"
+],
+[
+"Tomáš Necid",
+"1989-08-13"
+],
+[
+"David Limberský",
+"1983-10-06"
+],
+[
+"Jan Rezek",
+"1982-05-05"
+],
+[
+"Tomáš Rosický",
+"1980-10-04"
+],
+[
+"Milan Petržela",
+"1983-06-19"
+],
+[
+"František Rajtoral",
+"1986-03-12"
+],
+[
+"Jaroslav Plašil",
+"1982-01-05"
+],
+[
+"Václav Pilař",
+"1988-10-13"
+],
+[
+"Milan Baroš",
+"1981-10-28"
+],
+[
+"Jan Laštůvka",
+"1982-07-07"
+],
+[
+"Tomáš Hübschman",
+"1981-09-04"
+],
+[
+"Daniel Kolář",
+"1985-10-27"
+],
+[
+"Petr Jiráček",
+"1986-03-02"
+],
+[
+"Tomáš Pekhart",
+"1989-05-26"
+],
+[
+"David Lafata",
+"1981-09-18"
+],
+[
+"Vladimír Darida",
+"1990-08-08"
+],
+[
+"Jaroslav Drobný",
+"1979-10-18"
+]
+],
+"2012|Netherlands": [
+[
+"Maarten Stekelenburg",
+"1982-09-22"
+],
+[
+"Gregory van der Wiel",
+"1988-02-03"
+],
+[
+"John Heitinga",
+"1983-11-15"
+],
+[
+"Joris Mathijsen",
+"1980-04-05"
+],
+[
+"Wilfred Bouma",
+"1978-06-15"
+],
+[
+"Mark van Bommel",
+"1977-04-22"
+],
+[
+"Dirk Kuyt",
+"1980-07-22"
+],
+[
+"Nigel de Jong",
+"1984-11-30"
+],
+[
+"Klaas-Jan Huntelaar",
+"1983-08-12"
+],
+[
+"Wesley Sneijder",
+"1984-06-09"
+],
+[
+"Arjen Robben",
+"1984-01-23"
+],
+[
+"Michel Vorm",
+"1983-10-20"
+],
+[
+"Ron Vlaar",
+"1985-02-16"
+],
+[
+"Stijn Schaars",
+"1984-01-11"
+],
+[
+"Jetro Willems",
+"1994-03-30"
+],
+[
+"Robin van Persie",
+"1983-08-06"
+],
+[
+"Kevin Strootman",
+"1990-02-13"
+],
+[
+"Luuk de Jong",
+"1990-08-27"
+],
+[
+"Luciano Narsingh",
+"1990-09-13"
+],
+[
+"Ibrahim Afellay",
+"1986-04-02"
+],
+[
+"Khalid Boulahrouz",
+"1981-12-28"
+],
+[
+"Tim Krul",
+"1988-04-03"
+],
+[
+"Rafael van der Vaart",
+"1983-02-11"
+]
+],
+"2012|Denmark": [
+[
+"Stephan Andersen",
+"1981-11-26"
+],
+[
+"Christian Poulsen",
+"1980-02-28"
+],
+[
+"Simon Kjær",
+"1989-03-26"
+],
+[
+"Daniel Agger",
+"1984-12-12"
+],
+[
+"Simon Poulsen",
+"1984-10-07"
+],
+[
+"Lars Jacobsen",
+"1979-09-20"
+],
+[
+"William Kvist",
+"1985-02-24"
+],
+[
+"Christian Eriksen",
+"1992-02-14"
+],
+[
+"Michael Krohn-Dehli",
+"1983-06-06"
+],
+[
+"Dennis Rommedahl",
+"1978-07-22"
+],
+[
+"Nicklas Bendtner",
+"1988-01-16"
+],
+[
+"Andreas Bjelland",
+"1988-07-11"
+],
+[
+"Jores Okore",
+"1992-08-11"
+],
+[
+"Lasse Schöne",
+"1986-05-27"
+],
+[
+"Michael Silberbauer",
+"1981-07-07"
+],
+[
+"Anders Lindegaard",
+"1984-04-13"
+],
+[
+"Nicklas Pedersen",
+"1987-10-10"
+],
+[
+"Daniel Wass",
+"1989-05-31"
+],
+[
+"Jakob Poulsen",
+"1983-07-07"
+],
+[
+"Thomas Kahlenberg",
+"1983-03-20"
+],
+[
+"Niki Zimling",
+"1985-04-19"
+],
+[
+"Kasper Schmeichel",
+"1986-11-05"
+],
+[
+"Tobias Mikkelsen",
+"1986-09-18"
+]
+],
+"2012|Germany": [
+[
+"Manuel Neuer",
+"1986-03-27"
+],
+[
+"İlkay Gündoğan",
+"1990-10-24"
+],
+[
+"Marcel Schmelzer",
+"1988-01-22"
+],
+[
+"Benedikt Höwedes",
+"1988-02-29"
+],
+[
+"Mats Hummels",
+"1988-12-16"
+],
+[
+"Sami Khedira",
+"1987-04-04"
+],
+[
+"Bastian Schweinsteiger",
+"1984-08-01"
+],
+[
+"Mesut Özil",
+"1988-10-15"
+],
+[
+"André Schürrle",
+"1990-11-06"
+],
+[
+"Lukas Podolski",
+"1985-06-04"
+],
+[
+"Miroslav Klose",
+"1978-06-09"
+],
+[
+"Tim Wiese",
+"1981-12-17"
+],
+[
+"Thomas Müller",
+"1989-09-13"
+],
+[
+"Holger Badstuber",
+"1989-03-13"
+],
+[
+"Lars Bender",
+"1989-04-27"
+],
+[
+"Philipp Lahm",
+"1983-11-11"
+],
+[
+"Per Mertesacker",
+"1984-09-29"
+],
+[
+"Toni Kroos",
+"1990-01-04"
+],
+[
+"Mario Götze",
+"1992-06-03"
+],
+[
+"Jérôme Boateng",
+"1988-09-03"
+],
+[
+"Marco Reus",
+"1989-05-31"
+],
+[
+"Ron-Robert Zieler",
+"1989-02-12"
+],
+[
+"Mario Gómez",
+"1985-07-10"
+]
+],
+"2012|Portugal": [
+[
+"Eduardo",
+"1982-09-19"
+],
+[
+"Bruno Alves",
+"1981-11-27"
+],
+[
+"Pepe",
+"1983-02-26"
+],
+[
+"Miguel Veloso",
+"1986-05-11"
+],
+[
+"Fábio Coentrão",
+"1988-03-11"
+],
+[
+"Custódio",
+"1983-05-24"
+],
+[
+"Cristiano Ronaldo",
+"1985-02-05"
+],
+[
+"João Moutinho",
+"1986-09-08"
+],
+[
+"Hugo Almeida",
+"1984-05-23"
+],
+[
+"Ricardo Quaresma",
+"1983-09-26"
+],
+[
+"Nélson Oliveira",
+"1991-08-08"
+],
+[
+"Rui Patrício",
+"1988-02-15"
+],
+[
+"Ricardo Costa",
+"1981-05-16"
+],
+[
+"Rolando",
+"1985-08-31"
+],
+[
+"Rúben Micael",
+"1986-08-19"
+],
+[
+"Raul Meireles",
+"1983-03-17"
+],
+[
+"Nani",
+"1986-11-17"
+],
+[
+"Silvestre Varela",
+"1985-02-02"
+],
+[
+"Miguel Lopes",
+"1986-12-19"
+],
+[
+"Hugo Viana",
+"1983-01-15"
+],
+[
+"João Pereira",
+"1984-02-25"
+],
+[
+"Beto",
+"1982-05-01"
+],
+[
+"Hélder Postiga",
+"1982-08-02"
+]
+],
+"2012|Spain": [
+[
+"Iker Casillas",
+"1981-05-20"
+],
+[
+"Raúl Albiol",
+"1985-09-04"
+],
+[
+"Gerard Piqué",
+"1987-02-02"
+],
+[
+"Javi Martínez",
+"1988-09-02"
+],
+[
+"Juanfran",
+"1985-01-09"
+],
+[
+"Andrés Iniesta",
+"1984-05-11"
+],
+[
+"Pedro",
+"1987-07-28"
+],
+[
+"Xavi",
+"1980-01-25"
+],
+[
+"Fernando Torres",
+"1984-03-20"
+],
+[
+"Cesc Fàbregas",
+"1987-05-04"
+],
+[
+"Álvaro Negredo",
+"1985-08-20"
+],
+[
+"Víctor Valdés",
+"1982-01-14"
+],
+[
+"Juan Mata",
+"1988-04-28"
+],
+[
+"Xabi Alonso",
+"1981-11-25"
+],
+[
+"Sergio Ramos",
+"1986-03-30"
+],
+[
+"Sergio Busquets",
+"1988-07-16"
+],
+[
+"Álvaro Arbeloa",
+"1983-01-17"
+],
+[
+"Jordi Alba",
+"1989-03-21"
+],
+[
+"Fernando Llorente",
+"1985-02-26"
+],
+[
+"Santi Cazorla",
+"1984-12-13"
+],
+[
+"David Silva",
+"1986-01-08"
+],
+[
+"Jesús Navas",
+"1985-11-21"
+],
+[
+"Pepe Reina",
+"1982-08-31"
+]
+],
+"2012|Italy": [
+[
+"Gianluigi Buffon",
+"1978-01-28"
+],
+[
+"Christian Maggio",
+"1982-02-11"
+],
+[
+"Giorgio Chiellini",
+"1984-08-14"
+],
+[
+"Angelo Ogbonna",
+"1988-05-23"
+],
+[
+"Thiago Motta",
+"1982-08-28"
+],
+[
+"Federico Balzaretti",
+"1981-12-06"
+],
+[
+"Ignazio Abate",
+"1986-11-12"
+],
+[
+"Claudio Marchisio",
+"1986-01-19"
+],
+[
+"Mario Balotelli",
+"1990-08-12"
+],
+[
+"Antonio Cassano",
+"1982-07-12"
+],
+[
+"Antonio Di Natale",
+"1977-10-13"
+],
+[
+"Salvatore Sirigu",
+"1987-01-12"
+],
+[
+"Emanuele Giaccherini",
+"1985-05-05"
+],
+[
+"Morgan De Sanctis",
+"1977-03-26"
+],
+[
+"Andrea Barzagli",
+"1981-05-08"
+],
+[
+"Daniele De Rossi",
+"1983-07-24"
+],
+[
+"Fabio Borini",
+"1991-03-29"
+],
+[
+"Riccardo Montolivo",
+"1985-01-18"
+],
+[
+"Leonardo Bonucci",
+"1987-05-01"
+],
+[
+"Sebastian Giovinco",
+"1987-01-26"
+],
+[
+"Andrea Pirlo",
+"1979-05-19"
+],
+[
+"Alessandro Diamanti",
+"1983-05-02"
+],
+[
+"Antonio Nocerino",
+"1985-04-09"
+]
+],
+"2012|Republic of Ireland": [
+[
+"Shay Given",
+"1976-04-20"
+],
+[
+"Sean St Ledger",
+"1984-12-28"
+],
+[
+"Stephen Ward",
+"1985-08-20"
+],
+[
+"John O'Shea",
+"1981-04-30"
+],
+[
+"Richard Dunne",
+"1979-09-21"
+],
+[
+"Glenn Whelan",
+"1984-01-13"
+],
+[
+"Aiden McGeady",
+"1986-04-04"
+],
+[
+"Keith Andrews",
+"1980-09-13"
+],
+[
+"Kevin Doyle",
+"1983-09-18"
+],
+[
+"Robbie Keane",
+"1980-07-08"
+],
+[
+"Damien Duff",
+"1979-03-02"
+],
+[
+"Stephen Kelly",
+"1983-09-06"
+],
+[
+"Paul McShane",
+"1986-01-06"
+],
+[
+"Jonathan Walters",
+"1983-09-20"
+],
+[
+"Darron Gibson",
+"1987-10-25"
+],
+[
+"Keiren Westwood",
+"1984-10-23"
+],
+[
+"Stephen Hunt",
+"1981-08-01"
+],
+[
+"Darren O'Dea",
+"1987-02-04"
+],
+[
+"Shane Long",
+"1987-01-22"
+],
+[
+"Simon Cox",
+"1987-04-28"
+],
+[
+"Paul Green",
+"1983-04-10"
+],
+[
+"James McClean",
+"1989-04-22"
+],
+[
+"David Forde",
+"1979-12-20"
+]
+],
+"2012|Croatia": [
+[
+"Stipe Pletikosa",
+"1979-01-08"
+],
+[
+"Ivan Strinić",
+"1987-07-17"
+],
+[
+"Josip Šimunić",
+"1978-02-18"
+],
+[
+"Jurica Buljat",
+"1986-09-12"
+],
+[
+"Vedran Ćorluka",
+"1986-02-05"
+],
+[
+"Danijel Pranjić",
+"1981-12-02"
+],
+[
+"Ivan Rakitić",
+"1988-03-10"
+],
+[
+"Ognjen Vukojević",
+"1983-12-20"
+],
+[
+"Nikica Jelavić",
+"1985-08-27"
+],
+[
+"Luka Modrić",
+"1985-09-09"
+],
+[
+"Darijo Srna",
+"1982-05-01"
+],
+[
+"Ivan Kelava",
+"1988-02-20"
+],
+[
+"Gordon Schildenfeld",
+"1985-03-18"
+],
+[
+"Milan Badelj",
+"1989-02-25"
+],
+[
+"Šime Vrsaljko",
+"1992-01-10"
+],
+[
+"Tomislav Dujmović",
+"1981-02-26"
+],
+[
+"Mario Mandžukić",
+"1986-05-21"
+],
+[
+"Nikola Kalinić",
+"1988-01-05"
+],
+[
+"Niko Kranjčar",
+"1984-08-13"
+],
+[
+"Ivan Perišić",
+"1989-02-02"
+],
+[
+"Domagoj Vida",
+"1989-04-29"
+],
+[
+"Eduardo",
+"1983-02-25"
+],
+[
+"Danijel Subašić",
+"1984-10-27"
+]
+],
+"2012|Ukraine": [
+[
+"Maksym Koval",
+"1992-12-09"
+],
+[
+"Yevhen Selin",
+"1988-05-09"
+],
+[
+"Yevhen Khacheridi",
+"1987-07-28"
+],
+[
+"Anatoliy Tymoshchuk",
+"1979-03-30"
+],
+[
+"Oleksandr Kucher",
+"1982-10-22"
+],
+[
+"Denys Harmash",
+"1990-04-19"
+],
+[
+"Andriy Shevchenko",
+"1976-09-29"
+],
+[
+"Oleksandr Aliyev",
+"1985-02-03"
+],
+[
+"Oleh Husiev",
+"1983-04-25"
+],
+[
+"Andriy Voronin",
+"1979-07-21"
+],
+[
+"Andriy Yarmolenko",
+"1989-10-23"
+],
+[
+"Andriy Pyatov",
+"1984-06-28"
+],
+[
+"Vyacheslav Shevchuk",
+"1979-05-13"
+],
+[
+"Ruslan Rotan",
+"1981-10-29"
+],
+[
+"Artem Milevskyi",
+"1985-01-12"
+],
+[
+"Yevhen Seleznyov",
+"1985-07-20"
+],
+[
+"Taras Mykhalyk",
+"1983-10-28"
+],
+[
+"Serhiy Nazarenko",
+"1980-02-16"
+],
+[
+"Yevhen Konoplyanka",
+"1989-09-29"
+],
+[
+"Yaroslav Rakitskyi",
+"1989-08-03"
+],
+[
+"Bohdan Butko",
+"1991-01-13"
+],
+[
+"Marko Dević",
+"1983-10-27"
+],
+[
+"Oleksandr Horyainov",
+"1975-06-29"
+]
+],
+"2012|Sweden": [
+[
+"Andreas Isaksson",
+"1981-10-03"
+],
+[
+"Mikael Lustig",
+"1986-12-13"
+],
+[
+"Olof Mellberg",
+"1977-09-03"
+],
+[
+"Andreas Granqvist",
+"1985-04-16"
+],
+[
+"Martin Olsson",
+"1988-05-17"
+],
+[
+"Rasmus Elm",
+"1988-03-17"
+],
+[
+"Sebastian Larsson",
+"1985-06-06"
+],
+[
+"Anders Svensson",
+"1976-07-17"
+],
+[
+"Kim Källström",
+"1982-08-24"
+],
+[
+"Zlatan Ibrahimović",
+"1981-10-03"
+],
+[
+"Johan Elmander",
+"1981-05-27"
+],
+[
+"Johan Wiland",
+"1981-01-24"
+],
+[
+"Jonas Olsson",
+"1983-03-10"
+],
+[
+"Tobias Hysén",
+"1982-03-09"
+],
+[
+"Mikael Antonsson",
+"1981-05-31"
+],
+[
+"Pontus Wernbloom",
+"1986-06-25"
+],
+[
+"Behrang Safari",
+"1985-02-09"
+],
+[
+"Samuel Holmén",
+"1984-06-28"
+],
+[
+"Emir Bajrami",
+"1988-03-07"
+],
+[
+"Ola Toivonen",
+"1986-07-03"
+],
+[
+"Christian Wilhelmsson",
+"1979-12-08"
+],
+[
+"Markus Rosenberg",
+"1982-09-27"
+],
+[
+"Pär Hansson",
+"1986-06-22"
+]
+],
+"2012|England": [
+[
+"Joe Hart",
+"1987-04-19"
+],
+[
+"Glen Johnson",
+"1984-08-23"
+],
+[
+"Ashley Cole",
+"1980-12-20"
+],
+[
+"Steven Gerrard",
+"1980-05-30"
+],
+[
+"Martin Kelly",
+"1990-04-27"
+],
+[
+"John Terry",
+"1980-12-07"
+],
+[
+"Theo Walcott",
+"1989-03-16"
+],
+[
+"Jordan Henderson",
+"1990-06-17"
+],
+[
+"Andy Carroll",
+"1989-01-06"
+],
+[
+"Wayne Rooney",
+"1985-10-24"
+],
+[
+"Ashley Young",
+"1985-07-09"
+],
+[
+"Leighton Baines",
+"1984-12-11"
+],
+[
+"Robert Green",
+"1980-01-18"
+],
+[
+"Phil Jones",
+"1992-02-21"
+],
+[
+"Joleon Lescott",
+"1982-08-16"
+],
+[
+"James Milner",
+"1986-01-04"
+],
+[
+"Scott Parker",
+"1980-10-13"
+],
+[
+"Phil Jagielka",
+"1982-08-17"
+],
+[
+"Stewart Downing",
+"1984-07-22"
+],
+[
+"Alex Oxlade-Chamberlain",
+"1993-08-15"
+],
+[
+"Jermain Defoe",
+"1982-10-07"
+],
+[
+"Danny Welbeck",
+"1990-11-26"
+],
+[
+"Jack Butland",
+"1993-03-10"
+]
+],
+"2012|France": [
+[
+"Hugo Lloris",
+"1986-12-26"
+],
+[
+"Mathieu Debuchy",
+"1985-07-28"
+],
+[
+"Patrice Evra",
+"1981-05-15"
+],
+[
+"Adil Rami",
+"1985-12-27"
+],
+[
+"Philippe Mexès",
+"1982-03-30"
+],
+[
+"Yohan Cabaye",
+"1986-01-14"
+],
+[
+"Franck Ribéry",
+"1983-04-07"
+],
+[
+"Mathieu Valbuena",
+"1984-09-28"
+],
+[
+"Olivier Giroud",
+"1986-09-30"
+],
+[
+"Karim Benzema",
+"1987-12-19"
+],
+[
+"Samir Nasri",
+"1987-06-27"
+],
+[
+"Blaise Matuidi",
+"1987-04-09"
+],
+[
+"Anthony Réveillère",
+"1979-11-10"
+],
+[
+"Jérémy Ménez",
+"1987-05-07"
+],
+[
+"Florent Malouda",
+"1980-06-13"
+],
+[
+"Steve Mandanda",
+"1985-03-28"
+],
+[
+"Yann M'Vila",
+"1990-06-29"
+],
+[
+"Alou Diarra",
+"1981-07-15"
+],
+[
+"Marvin Martin",
+"1988-01-10"
+],
+[
+"Hatem Ben Arfa",
+"1987-03-07"
+],
+[
+"Laurent Koscielny",
+"1985-09-10"
+],
+[
+"Gaël Clichy",
+"1985-07-26"
+],
+[
+"Cédric Carrasso",
+"1981-12-30"
+]
+],
+"2016|France": [
+[
+"Hugo Lloris",
+"1986-12-26"
+],
+[
+"Christophe Jallet",
+"1983-10-31"
+],
+[
+"Patrice Evra",
+"1981-05-15"
+],
+[
+"Adil Rami",
+"1985-12-27"
+],
+[
+"N'Golo Kanté",
+"1991-03-29"
+],
+[
+"Yohan Cabaye",
+"1986-01-14"
+],
+[
+"Antoine Griezmann",
+"1991-03-21"
+],
+[
+"Dimitri Payet",
+"1987-03-29"
+],
+[
+"Olivier Giroud",
+"1986-09-30"
+],
+[
+"André-Pierre Gignac",
+"1985-12-05"
+],
+[
+"Anthony Martial",
+"1995-12-05"
+],
+[
+"Morgan Schneiderlin",
+"1989-11-08"
+],
+[
+"Eliaquim Mangala",
+"1991-02-13"
+],
+[
+"Blaise Matuidi",
+"1987-04-09"
+],
+[
+"Paul Pogba",
+"1993-03-15"
+],
+[
+"Steve Mandanda",
+"1985-03-28"
+],
+[
+"Lucas Digne",
+"1993-07-20"
+],
+[
+"Moussa Sissoko",
+"1989-08-16"
+],
+[
+"Bacary Sagna",
+"1983-02-14"
+],
+[
+"Kingsley Coman",
+"1996-06-13"
+],
+[
+"Laurent Koscielny",
+"1985-09-10"
+],
+[
+"Samuel Umtiti",
+"1993-11-14"
+],
+[
+"Benoît Costil",
+"1987-07-03"
+]
+],
+"2016|Romania": [
+[
+"Costel Pantilimon",
+"1987-02-01"
+],
+[
+"Alexandru Mățel",
+"1989-10-17"
+],
+[
+"Răzvan Raț",
+"1981-05-26"
+],
+[
+"Cosmin Moți",
+"1984-12-03"
+],
+[
+"Ovidiu Hoban",
+"1982-12-27"
+],
+[
+"Vlad Chiricheș",
+"1989-11-14"
+],
+[
+"Alexandru Chipciu",
+"1989-05-18"
+],
+[
+"Mihai Pintilii",
+"1984-11-09"
+],
+[
+"Denis Alibec",
+"1991-01-05"
+],
+[
+"Nicolae Stanciu",
+"1993-05-07"
+],
+[
+"Gabriel Torje",
+"1989-11-22"
+],
+[
+"Ciprian Tătărușanu",
+"1986-02-09"
+],
+[
+"Claudiu Keșerü",
+"1986-12-02"
+],
+[
+"Florin Andone",
+"1993-04-11"
+],
+[
+"Valerică Găman",
+"1989-02-25"
+],
+[
+"Steliano Filip",
+"1994-05-15"
+],
+[
+"Lucian Sânmărtean",
+"1980-03-13"
+],
+[
+"Andrei Prepeliță",
+"1985-12-08"
+],
+[
+"Bogdan Stancu",
+"1987-06-28"
+],
+[
+"Adrian Popa",
+"1988-07-24"
+],
+[
+"Dragoș Grigore",
+"1986-09-07"
+],
+[
+"Cristian Săpunaru",
+"1984-04-05"
+],
+[
+"Silviu Lung Jr.",
+"1989-06-04"
+]
+],
+"2016|Albania": [
+[
+"Etrit Berisha",
+"1989-03-10"
+],
+[
+"Andi Lila",
+"1986-02-12"
+],
+[
+"Ermir Lenjani",
+"1989-08-05"
+],
+[
+"Elseid Hysaj",
+"1994-02-02"
+],
+[
+"Lorik Cana",
+"1983-06-27"
+],
+[
+"Frédéric Veseli",
+"1992-11-20"
+],
+[
+"Ansi Agolli",
+"1982-11-11"
+],
+[
+"Migjen Basha",
+"1987-01-05"
+],
+[
+"Ledian Memushaj",
+"1986-12-07"
+],
+[
+"Armando Sadiku",
+"1991-05-27"
+],
+[
+"Shkëlzen Gashi",
+"1988-07-15"
+],
+[
+"Orges Shehi",
+"1977-09-25"
+],
+[
+"Burim Kukeli",
+"1984-01-16"
+],
+[
+"Taulant Xhaka",
+"1991-03-28"
+],
+[
+"Mërgim Mavraj",
+"1986-06-09"
+],
+[
+"Sokol Cikalleshi",
+"1990-07-27"
+],
+[
+"Naser Aliji",
+"1993-12-27"
+],
+[
+"Arlind Ajeti",
+"1993-09-25"
+],
+[
+"Bekim Balaj",
+"1991-01-11"
+],
+[
+"Ergys Kaçe",
+"1993-07-08"
+],
+[
+"Odise Roshi",
+"1991-05-21"
+],
+[
+"Amir Abrashi",
+"1990-03-27"
+],
+[
+"Alban Hoxha",
+"1987-11-23"
+]
+],
+"2016|Switzerland": [
+[
+"Yann Sommer",
+"1988-12-07"
+],
+[
+"Stephan Lichtsteiner",
+"1984-01-16"
+],
+[
+"François Moubandje",
+"1990-06-21"
+],
+[
+"Nico Elvedi",
+"1996-09-30"
+],
+[
+"Steve von Bergen",
+"1983-06-10"
+],
+[
+"Michael Lang",
+"1991-02-08"
+],
+[
+"Breel Embolo",
+"1997-02-14"
+],
+[
+"Fabian Frei",
+"1989-01-08"
+],
+[
+"Haris Seferovic",
+"1992-02-22"
+],
+[
+"Granit Xhaka",
+"1992-09-27"
+],
+[
+"Valon Behrami",
+"1985-04-19"
+],
+[
+"Marwin Hitz",
+"1987-09-18"
+],
+[
+"Ricardo Rodriguez",
+"1992-08-25"
+],
+[
+"Denis Zakaria",
+"1996-11-20"
+],
+[
+"Blerim Džemaili",
+"1986-04-12"
+],
+[
+"Gelson Fernandes",
+"1986-09-02"
+],
+[
+"Shani Tarashaj",
+"1995-02-07"
+],
+[
+"Admir Mehmedi",
+"1991-03-16"
+],
+[
+"Eren Derdiyok",
+"1988-06-12"
+],
+[
+"Johan Djourou",
+"1987-01-18"
+],
+[
+"Roman Bürki",
+"1990-11-14"
+],
+[
+"Fabian Schär",
+"1991-12-20"
+],
+[
+"Xherdan Shaqiri",
+"1991-10-10"
+]
+],
+"2016|England": [
+[
+"Joe Hart",
+"1987-04-19"
+],
+[
+"Kyle Walker",
+"1990-05-28"
+],
+[
+"Danny Rose",
+"1990-07-02"
+],
+[
+"James Milner",
+"1986-01-04"
+],
+[
+"Gary Cahill",
+"1985-12-19"
+],
+[
+"Chris Smalling",
+"1989-11-22"
+],
+[
+"Raheem Sterling",
+"1994-12-08"
+],
+[
+"Adam Lallana",
+"1988-05-10"
+],
+[
+"Harry Kane",
+"1993-07-28"
+],
+[
+"Wayne Rooney",
+"1985-10-24"
+],
+[
+"Jamie Vardy",
+"1987-01-11"
+],
+[
+"Nathaniel Clyne",
+"1991-04-05"
+],
+[
+"Fraser Forster",
+"1988-03-17"
+],
+[
+"Jordan Henderson",
+"1990-06-17"
+],
+[
+"Daniel Sturridge",
+"1989-09-01"
+],
+[
+"John Stones",
+"1994-05-28"
+],
+[
+"Eric Dier",
+"1994-01-15"
+],
+[
+"Jack Wilshere",
+"1992-01-01"
+],
+[
+"Ross Barkley",
+"1993-12-05"
+],
+[
+"Dele Alli",
+"1996-04-11"
+],
+[
+"Ryan Bertrand",
+"1989-08-05"
+],
+[
+"Marcus Rashford",
+"1997-10-31"
+],
+[
+"Tom Heaton",
+"1986-04-15"
+]
+],
+"2016|Russia": [
+[
+"Igor Akinfeev",
+"1986-04-08"
+],
+[
+"Roman Shishkin",
+"1987-01-27"
+],
+[
+"Igor Smolnikov",
+"1988-08-08"
+],
+[
+"Sergei Ignashevich",
+"1979-07-14"
+],
+[
+"Roman Neustädter",
+"1988-02-18"
+],
+[
+"Aleksei Berezutski",
+"1982-06-20"
+],
+[
+"Artur Yusupov",
+"1989-09-01"
+],
+[
+"Denis Glushakov",
+"1987-01-27"
+],
+[
+"Aleksandr Kokorin",
+"1991-03-19"
+],
+[
+"Fyodor Smolov",
+"1990-02-05"
+],
+[
+"Pavel Mamayev",
+"1988-09-17"
+],
+[
+"Yuri Lodygin",
+"1990-05-26"
+],
+[
+"Aleksandr Golovin",
+"1996-05-30"
+],
+[
+"Vasili Berezutski",
+"1982-06-20"
+],
+[
+"Roman Shirokov",
+"1981-07-06"
+],
+[
+"Guilherme Marinato",
+"1985-12-12"
+],
+[
+"Oleg Shatov",
+"1990-06-29"
+],
+[
+"Oleg Ivanov",
+"1986-08-04"
+],
+[
+"Aleksandr Samedov",
+"1984-07-19"
+],
+[
+"Dmitri Torbinski",
+"1984-04-28"
+],
+[
+"Georgi Shchennikov",
+"1991-04-27"
+],
+[
+"Artem Dzyuba",
+"1988-08-22"
+],
+[
+"Dmitri Kombarov",
+"1987-01-22"
+]
+],
+"2016|Wales": [
+[
+"Wayne Hennessey",
+"1987-01-24"
+],
+[
+"Chris Gunter",
+"1989-07-21"
+],
+[
+"Neil Taylor",
+"1989-02-07"
+],
+[
+"Ben Davies",
+"1993-04-24"
+],
+[
+"James Chester",
+"1989-01-23"
+],
+[
+"Ashley Williams",
+"1984-08-23"
+],
+[
+"Joe Allen",
+"1990-03-14"
+],
+[
+"Andy King",
+"1988-10-29"
+],
+[
+"Hal Robson-Kanu",
+"1989-05-21"
+],
+[
+"Aaron Ramsey",
+"1990-12-26"
+],
+[
+"Gareth Bale",
+"1989-07-16"
+],
+[
+"Owain Fôn Williams",
+"1987-03-17"
+],
+[
+"George Williams",
+"1995-09-07"
+],
+[
+"David Edwards",
+"1986-02-03"
+],
+[
+"Jazz Richards",
+"1991-04-12"
+],
+[
+"Joe Ledley",
+"1987-01-23"
+],
+[
+"David Cotterill",
+"1987-12-04"
+],
+[
+"Sam Vokes",
+"1989-10-21"
+],
+[
+"James Collins",
+"1983-08-23"
+],
+[
+"Jonny Williams",
+"1993-10-09"
+],
+[
+"Danny Ward",
+"1993-06-22"
+],
+[
+"David Vaughan",
+"1983-02-18"
+],
+[
+"Simon Church",
+"1988-12-10"
+]
+],
+"2016|Slovakia": [
+[
+"Ján Mucha",
+"1982-12-05"
+],
+[
+"Peter Pekarík",
+"1986-10-30"
+],
+[
+"Martin Škrtel",
+"1984-12-15"
+],
+[
+"Ján Ďurica",
+"1981-12-10"
+],
+[
+"Norbert Gyömbér",
+"1992-07-03"
+],
+[
+"Ján Greguš",
+"1991-01-29"
+],
+[
+"Vladimír Weiss",
+"1989-11-30"
+],
+[
+"Ondrej Duda",
+"1994-12-05"
+],
+[
+"Stanislav Šesták",
+"1982-12-16"
+],
+[
+"Miroslav Stoch",
+"1989-10-19"
+],
+[
+"Adam Nemec",
+"1985-09-02"
+],
+[
+"Ján Novota",
+"1983-11-29"
+],
+[
+"Patrik Hrošovský",
+"1992-04-22"
+],
+[
+"Milan Škriniar",
+"1995-02-11"
+],
+[
+"Tomáš Hubočan",
+"1985-09-17"
+],
+[
+"Kornel Saláta",
+"1985-01-24"
+],
+[
+"Marek Hamšík",
+"1987-07-27"
+],
+[
+"Dušan Švento",
+"1985-08-01"
+],
+[
+"Juraj Kucka",
+"1987-02-26"
+],
+[
+"Róbert Mak",
+"1991-03-08"
+],
+[
+"Michal Ďuriš",
+"1988-06-01"
+],
+[
+"Viktor Pečovský",
+"1983-05-24"
+],
+[
+"Matúš Kozáčik",
+"1983-12-27"
+]
+],
+"2016|Germany": [
+[
+"Manuel Neuer",
+"1986-03-27"
+],
+[
+"Shkodran Mustafi",
+"1992-04-17"
+],
+[
+"Jonas Hector",
+"1990-05-27"
+],
+[
+"Benedikt Höwedes",
+"1988-02-29"
+],
+[
+"Mats Hummels",
+"1988-12-16"
+],
+[
+"Sami Khedira",
+"1987-04-04"
+],
+[
+"Bastian Schweinsteiger",
+"1984-08-01"
+],
+[
+"Mesut Özil",
+"1988-10-15"
+],
+[
+"André Schürrle",
+"1990-11-06"
+],
+[
+"Lukas Podolski",
+"1985-06-04"
+],
+[
+"Julian Draxler",
+"1993-09-20"
+],
+[
+"Bernd Leno",
+"1992-03-04"
+],
+[
+"Thomas Müller",
+"1989-09-13"
+],
+[
+"Emre Can",
+"1994-01-12"
+],
+[
+"Julian Weigl",
+"1995-09-08"
+],
+[
+"Jonathan Tah",
+"1996-02-11"
+],
+[
+"Jérôme Boateng",
+"1988-09-03"
+],
+[
+"Toni Kroos",
+"1990-01-04"
+],
+[
+"Mario Götze",
+"1992-06-03"
+],
+[
+"Leroy Sané",
+"1996-01-11"
+],
+[
+"Joshua Kimmich",
+"1995-02-08"
+],
+[
+"Marc-André ter Stegen",
+"1992-04-30"
+],
+[
+"Mario Gómez",
+"1985-07-10"
+]
+],
+"2016|Ukraine": [
+[
+"Denys Boyko",
+"1988-01-29"
+],
+[
+"Bohdan Butko",
+"1991-01-13"
+],
+[
+"Yevhen Khacheridi",
+"1987-07-28"
+],
+[
+"Anatoliy Tymoshchuk",
+"1979-03-30"
+],
+[
+"Oleksandr Kucher",
+"1982-10-22"
+],
+[
+"Taras Stepanenko",
+"1989-08-08"
+],
+[
+"Andriy Yarmolenko",
+"1989-10-23"
+],
+[
+"Roman Zozulya",
+"1989-11-17"
+],
+[
+"Viktor Kovalenko",
+"1996-02-14"
+],
+[
+"Yevhen Konoplyanka",
+"1989-09-29"
+],
+[
+"Yevhen Seleznyov",
+"1985-07-20"
+],
+[
+"Andriy Pyatov",
+"1984-06-28"
+],
+[
+"Vyacheslav Shevchuk",
+"1979-05-13"
+],
+[
+"Ruslan Rotan",
+"1981-10-29"
+],
+[
+"Pylyp Budkivskyi",
+"1992-03-10"
+],
+[
+"Serhiy Sydorchuk",
+"1991-05-02"
+],
+[
+"Artem Fedetskyi",
+"1985-04-26"
+],
+[
+"Serhiy Rybalka",
+"1990-04-01"
+],
+[
+"Denys Harmash",
+"1990-04-19"
+],
+[
+"Yaroslav Rakitskiy",
+"1989-08-03"
+],
+[
+"Oleksandr Zinchenko",
+"1996-12-15"
+],
+[
+"Oleksandr Karavayev",
+"1992-06-02"
+],
+[
+"Mykyta Shevchenko",
+"1993-01-26"
+]
+],
+"2016|Poland": [
+[
+"Wojciech Szczęsny",
+"1990-04-18"
+],
+[
+"Michał Pazdan",
+"1987-09-21"
+],
+[
+"Artur Jędrzejczyk",
+"1987-11-04"
+],
+[
+"Thiago Cionek",
+"1986-04-21"
+],
+[
+"Krzysztof Mączyński",
+"1987-05-23"
+],
+[
+"Tomasz Jodłowiec",
+"1985-09-08"
+],
+[
+"Arkadiusz Milik",
+"1994-02-28"
+],
+[
+"Karol Linetty",
+"1995-02-02"
+],
+[
+"Robert Lewandowski",
+"1988-08-21"
+],
+[
+"Grzegorz Krychowiak",
+"1990-01-29"
+],
+[
+"Kamil Grosicki",
+"1988-06-08"
+],
+[
+"Artur Boruc",
+"1980-02-20"
+],
+[
+"Mariusz Stępiński",
+"1995-05-12"
+],
+[
+"Jakub Wawrzyniak",
+"1983-07-07"
+],
+[
+"Kamil Glik",
+"1988-02-03"
+],
+[
+"Jakub Błaszczykowski",
+"1985-12-14"
+],
+[
+"Sławomir Peszko",
+"1985-02-19"
+],
+[
+"Bartosz Salamon",
+"1991-05-01"
+],
+[
+"Piotr Zieliński",
+"1994-05-20"
+],
+[
+"Łukasz Piszczek",
+"1985-06-03"
+],
+[
+"Bartosz Kapustka",
+"1996-12-23"
+],
+[
+"Łukasz Fabiański",
+"1985-04-18"
+],
+[
+"Filip Starzyński",
+"1991-05-27"
+]
+],
+"2016|Northern Ireland": [
+[
+"Michael McGovern",
+"1984-07-12"
+],
+[
+"Conor McLaughlin",
+"1991-07-26"
+],
+[
+"Shane Ferguson",
+"1991-07-12"
+],
+[
+"Gareth McAuley",
+"1979-12-05"
+],
+[
+"Jonny Evans",
+"1988-01-03"
+],
+[
+"Chris Baird",
+"1982-02-25"
+],
+[
+"Niall McGinn",
+"1987-07-20"
+],
+[
+"Steven Davis",
+"1985-01-01"
+],
+[
+"Will Grigg",
+"1991-07-03"
+],
+[
+"Kyle Lafferty",
+"1987-09-16"
+],
+[
+"Conor Washington",
+"1992-05-18"
+],
+[
+"Roy Carroll",
+"1977-09-30"
+],
+[
+"Corry Evans",
+"1990-07-30"
+],
+[
+"Stuart Dallas",
+"1991-04-19"
+],
+[
+"Luke McCullough",
+"1994-02-15"
+],
+[
+"Oliver Norwood",
+"1991-04-12"
+],
+[
+"Paddy McNair",
+"1995-04-27"
+],
+[
+"Aaron Hughes",
+"1979-11-08"
+],
+[
+"Jamie Ward",
+"1986-05-12"
+],
+[
+"Craig Cathcart",
+"1989-02-06"
+],
+[
+"Josh Magennis",
+"1990-08-15"
+],
+[
+"Lee Hodson",
+"1991-10-02"
+],
+[
+"Alan Mannus",
+"1982-05-19"
+]
+],
+"2016|Spain": [
+[
+"Iker Casillas",
+"1981-05-20"
+],
+[
+"César Azpilicueta",
+"1989-08-28"
+],
+[
+"Gerard Piqué",
+"1987-02-02"
+],
+[
+"Marc Bartra",
+"1991-01-15"
+],
+[
+"Sergio Busquets",
+"1988-07-16"
+],
+[
+"Andrés Iniesta",
+"1984-05-11"
+],
+[
+"Álvaro Morata",
+"1992-10-23"
+],
+[
+"Koke",
+"1992-01-08"
+],
+[
+"Lucas Vázquez",
+"1991-07-01"
+],
+[
+"Cesc Fàbregas",
+"1987-05-04"
+],
+[
+"Pedro",
+"1987-07-28"
+],
+[
+"Héctor Bellerín",
+"1995-03-19"
+],
+[
+"David de Gea",
+"1990-11-07"
+],
+[
+"Thiago",
+"1991-04-11"
+],
+[
+"Sergio Ramos",
+"1986-03-30"
+],
+[
+"Juanfran",
+"1985-01-09"
+],
+[
+"Mikel San José",
+"1989-05-30"
+],
+[
+"Jordi Alba",
+"1989-03-21"
+],
+[
+"Bruno Soriano",
+"1984-06-12"
+],
+[
+"Aritz Aduriz",
+"1981-02-11"
+],
+[
+"David Silva",
+"1986-01-08"
+],
+[
+"Nolito",
+"1986-10-15"
+],
+[
+"Sergio Rico",
+"1993-09-01"
+]
+],
+"2016|Czech Republic": [
+[
+"Petr Čech",
+"1982-05-20"
+],
+[
+"Pavel Kadeřábek",
+"1992-04-25"
+],
+[
+"Michal Kadlec",
+"1984-12-13"
+],
+[
+"Theodor Gebre Selassie",
+"1986-12-24"
+],
+[
+"Roman Hubník",
+"1984-06-06"
+],
+[
+"Tomáš Sivok",
+"1983-09-15"
+],
+[
+"Tomáš Necid",
+"1989-08-13"
+],
+[
+"David Limberský",
+"1983-10-06"
+],
+[
+"Bořek Dočkal",
+"1988-09-30"
+],
+[
+"Tomáš Rosický",
+"1980-10-04"
+],
+[
+"Daniel Pudil",
+"1985-09-27"
+],
+[
+"Milan Škoda",
+"1986-01-16"
+],
+[
+"Jaroslav Plašil",
+"1982-01-05"
+],
+[
+"Daniel Kolář",
+"1985-10-27"
+],
+[
+"David Pavelka",
+"1991-05-18"
+],
+[
+"Tomáš Vaclík",
+"1989-03-29"
+],
+[
+"Marek Suchý",
+"1988-03-29"
+],
+[
+"Josef Šural",
+"1990-05-30"
+],
+[
+"Ladislav Krejčí",
+"1992-07-05"
+],
+[
+"Jiří Skalák",
+"1992-03-12"
+],
+[
+"David Lafata",
+"1981-09-18"
+],
+[
+"Vladimír Darida",
+"1990-08-08"
+],
+[
+"Tomáš Koubek",
+"1992-08-26"
+]
+],
+"2016|Turkey": [
+[
+"Volkan Babacan",
+"1988-08-12"
+],
+[
+"Semih Kaya",
+"1991-02-24"
+],
+[
+"Hakan Balta",
+"1983-03-23"
+],
+[
+"Ahmet Yılmaz Çalık",
+"1994-02-26"
+],
+[
+"Nuri Şahin",
+"1988-09-05"
+],
+[
+"Hakan Çalhanoğlu",
+"1994-02-08"
+],
+[
+"Gökhan Gönül",
+"1985-01-04"
+],
+[
+"Selçuk İnan",
+"1985-02-10"
+],
+[
+"Cenk Tosun",
+"1991-06-07"
+],
+[
+"Arda Turan",
+"1987-01-30"
+],
+[
+"Olcay Şahan",
+"1987-05-26"
+],
+[
+"Onur Kıvrak",
+"1988-01-01"
+],
+[
+"İsmail Köybaşı",
+"1989-07-10"
+],
+[
+"Oğuzhan Özyakup",
+"1992-09-23"
+],
+[
+"Mehmet Topal",
+"1986-03-03"
+],
+[
+"Ozan Tufan",
+"1995-03-23"
+],
+[
+"Burak Yılmaz",
+"1985-07-15"
+],
+[
+"Caner Erkin",
+"1988-10-04"
+],
+[
+"Yunus Mallı",
+"1992-02-24"
+],
+[
+"Volkan Şen",
+"1987-07-07"
+],
+[
+"Emre Mor",
+"1997-07-24"
+],
+[
+"Şener Özbayraklı",
+"1990-01-23"
+],
+[
+"Harun Tekin",
+"1989-06-17"
+]
+],
+"2016|Croatia": [
+[
+"Ivan Vargić",
+"1987-03-15"
+],
+[
+"Šime Vrsaljko",
+"1992-01-10"
+],
+[
+"Ivan Strinić",
+"1987-07-17"
+],
+[
+"Ivan Perišić",
+"1989-02-02"
+],
+[
+"Vedran Ćorluka",
+"1986-02-05"
+],
+[
+"Tin Jedvaj",
+"1995-11-28"
+],
+[
+"Ivan Rakitić",
+"1988-03-10"
+],
+[
+"Mateo Kovačić",
+"1994-05-06"
+],
+[
+"Andrej Kramarić",
+"1991-06-19"
+],
+[
+"Luka Modrić",
+"1985-09-09"
+],
+[
+"Darijo Srna",
+"1982-05-01"
+],
+[
+"Lovre Kalinić",
+"1990-04-03"
+],
+[
+"Gordon Schildenfeld",
+"1985-03-18"
+],
+[
+"Marcelo Brozović",
+"1992-11-16"
+],
+[
+"Marko Rog",
+"1995-07-19"
+],
+[
+"Nikola Kalinić",
+"1988-01-05"
+],
+[
+"Mario Mandžukić",
+"1986-05-21"
+],
+[
+"Ante Ćorić",
+"1997-04-14"
+],
+[
+"Milan Badelj",
+"1989-02-25"
+],
+[
+"Marko Pjaca",
+"1995-05-06"
+],
+[
+"Domagoj Vida",
+"1989-04-29"
+],
+[
+"Duje Čop",
+"1990-02-01"
+],
+[
+"Danijel Subašić",
+"1984-10-27"
+]
+],
+"2016|Belgium": [
+[
+"Thibaut Courtois",
+"1992-05-11"
+],
+[
+"Toby Alderweireld",
+"1989-03-02"
+],
+[
+"Thomas Vermaelen",
+"1985-11-14"
+],
+[
+"Radja Nainggolan",
+"1988-05-04"
+],
+[
+"Jan Vertonghen",
+"1987-04-24"
+],
+[
+"Axel Witsel",
+"1989-01-12"
+],
+[
+"Kevin De Bruyne",
+"1991-06-28"
+],
+[
+"Marouane Fellaini",
+"1987-11-22"
+],
+[
+"Romelu Lukaku",
+"1993-05-13"
+],
+[
+"Eden Hazard",
+"1991-01-07"
+],
+[
+"Yannick Carrasco",
+"1993-09-04"
+],
+[
+"Simon Mignolet",
+"1988-03-06"
+],
+[
+"Jean-François Gillet",
+"1979-05-31"
+],
+[
+"Dries Mertens",
+"1987-05-06"
+],
+[
+"Jason Denayer",
+"1995-06-28"
+],
+[
+"Thomas Meunier",
+"1991-09-12"
+],
+[
+"Divock Origi",
+"1995-04-18"
+],
+[
+"Christian Kabasele",
+"1991-02-24"
+],
+[
+"Mousa Dembélé",
+"1987-07-16"
+],
+[
+"Christian Benteke",
+"1990-12-03"
+],
+[
+"Jordan Lukaku",
+"1994-07-25"
+],
+[
+"Michy Batshuayi",
+"1993-10-02"
+],
+[
+"Laurent Ciman",
+"1985-08-05"
+]
+],
+"2016|Italy": [
+[
+"Gianluigi Buffon",
+"1978-01-28"
+],
+[
+"Mattia De Sciglio",
+"1992-10-20"
+],
+[
+"Giorgio Chiellini",
+"1984-08-14"
+],
+[
+"Matteo Darmian",
+"1989-12-02"
+],
+[
+"Angelo Ogbonna",
+"1988-05-23"
+],
+[
+"Antonio Candreva",
+"1987-02-28"
+],
+[
+"Simone Zaza",
+"1991-06-25"
+],
+[
+"Alessandro Florenzi",
+"1991-03-11"
+],
+[
+"Graziano Pellè",
+"1985-07-15"
+],
+[
+"Thiago Motta",
+"1982-08-28"
+],
+[
+"Ciro Immobile",
+"1990-02-20"
+],
+[
+"Salvatore Sirigu",
+"1987-01-12"
+],
+[
+"Federico Marchetti",
+"1983-02-07"
+],
+[
+"Stefano Sturaro",
+"1993-03-09"
+],
+[
+"Andrea Barzagli",
+"1981-05-08"
+],
+[
+"Daniele De Rossi",
+"1983-07-24"
+],
+[
+"Éder",
+"1986-11-15"
+],
+[
+"Marco Parolo",
+"1985-01-25"
+],
+[
+"Leonardo Bonucci",
+"1987-05-01"
+],
+[
+"Lorenzo Insigne",
+"1991-06-04"
+],
+[
+"Federico Bernardeschi",
+"1994-02-16"
+],
+[
+"Stephan El Shaarawy",
+"1992-10-27"
+],
+[
+"Emanuele Giaccherini",
+"1985-05-05"
+]
+],
+"2016|Republic of Ireland": [
+[
+"Keiren Westwood",
+"1984-10-23"
+],
+[
+"Séamus Coleman",
+"1988-10-11"
+],
+[
+"Ciaran Clark",
+"1989-09-26"
+],
+[
+"John O'Shea",
+"1981-04-30"
+],
+[
+"Richard Keogh",
+"1986-08-11"
+],
+[
+"Glenn Whelan",
+"1984-01-13"
+],
+[
+"Aiden McGeady",
+"1986-04-04"
+],
+[
+"James McCarthy",
+"1990-11-12"
+],
+[
+"Shane Long",
+"1987-01-22"
+],
+[
+"Robbie Keane",
+"1980-07-08"
+],
+[
+"James McClean",
+"1989-04-22"
+],
+[
+"Shane Duffy",
+"1992-01-01"
+],
+[
+"Jeff Hendrick",
+"1992-01-31"
+],
+[
+"Jonathan Walters",
+"1983-09-20"
+],
+[
+"Cyrus Christie",
+"1992-09-30"
+],
+[
+"Shay Given",
+"1976-04-20"
+],
+[
+"Stephen Ward",
+"1985-08-20"
+],
+[
+"David Meyler",
+"1989-05-29"
+],
+[
+"Robbie Brady",
+"1992-01-14"
+],
+[
+"Wes Hoolahan",
+"1982-05-20"
+],
+[
+"Daryl Murphy",
+"1983-03-15"
+],
+[
+"Stephen Quinn",
+"1986-04-04"
+],
+[
+"Darren Randolph",
+"1987-05-12"
+]
+],
+"2016|Sweden": [
+[
+"Andreas Isaksson",
+"1981-10-03"
+],
+[
+"Mikael Lustig",
+"1986-12-13"
+],
+[
+"Erik Johansson",
+"1988-12-30"
+],
+[
+"Andreas Granqvist",
+"1985-04-16"
+],
+[
+"Martin Olsson",
+"1988-05-17"
+],
+[
+"Emil Forsberg",
+"1991-10-23"
+],
+[
+"Sebastian Larsson",
+"1985-06-06"
+],
+[
+"Albin Ekdal",
+"1989-07-28"
+],
+[
+"Kim Källström",
+"1982-08-24"
+],
+[
+"Zlatan Ibrahimović",
+"1981-10-03"
+],
+[
+"Marcus Berg",
+"1986-08-17"
+],
+[
+"Robin Olsen",
+"1990-01-08"
+],
+[
+"Pontus Jansson",
+"1991-02-13"
+],
+[
+"Victor Lindelöf",
+"1994-07-17"
+],
+[
+"Oscar Hiljemark",
+"1992-06-28"
+],
+[
+"Pontus Wernbloom",
+"1986-06-25"
+],
+[
+"Ludwig Augustinsson",
+"1994-04-21"
+],
+[
+"Oscar Lewicki",
+"1992-07-14"
+],
+[
+"Emir Kujović",
+"1988-06-22"
+],
+[
+"John Guidetti",
+"1992-04-15"
+],
+[
+"Jimmy Durmaz",
+"1989-03-22"
+],
+[
+"Erkan Zengin",
+"1985-08-05"
+],
+[
+"Patrik Carlgren",
+"1992-01-08"
+]
+],
+"2016|Portugal": [
+[
+"Rui Patrício",
+"1988-02-15"
+],
+[
+"Bruno Alves",
+"1981-11-27"
+],
+[
+"Pepe",
+"1983-02-26"
+],
+[
+"José Fonte",
+"1983-12-22"
+],
+[
+"Raphaël Guerreiro",
+"1993-12-22"
+],
+[
+"Ricardo Carvalho",
+"1978-05-18"
+],
+[
+"Cristiano Ronaldo",
+"1985-02-05"
+],
+[
+"João Moutinho",
+"1986-09-08"
+],
+[
+"Eder",
+"1987-12-22"
+],
+[
+"João Mário",
+"1993-01-19"
+],
+[
+"Vieirinha",
+"1986-01-24"
+],
+[
+"Anthony Lopes",
+"1990-10-01"
+],
+[
+"Danilo",
+"1991-09-09"
+],
+[
+"William Carvalho",
+"1992-04-07"
+],
+[
+"André Gomes",
+"1993-07-30"
+],
+[
+"Renato Sanches",
+"1997-08-18"
+],
+[
+"Nani",
+"1986-11-17"
+],
+[
+"Rafa Silva",
+"1993-05-17"
+],
+[
+"Eliseu",
+"1983-10-01"
+],
+[
+"Ricardo Quaresma",
+"1983-09-26"
+],
+[
+"Cédric",
+"1991-08-31"
+],
+[
+"Eduardo",
+"1982-09-19"
+],
+[
+"Adrien Silva",
+"1989-03-15"
+]
+],
+"2016|Iceland": [
+[
+"Hannes Þór Halldórsson",
+"1984-04-27"
+],
+[
+"Birkir Már Sævarsson",
+"1984-11-11"
+],
+[
+"Haukur Heiðar Hauksson",
+"1991-09-01"
+],
+[
+"Hjörtur Hermannsson",
+"1995-02-08"
+],
+[
+"Sverrir Ingi Ingason",
+"1993-08-05"
+],
+[
+"Ragnar Sigurðsson",
+"1986-06-19"
+],
+[
+"Jóhann Berg Guðmundsson",
+"1990-10-27"
+],
+[
+"Birkir Bjarnason",
+"1988-05-27"
+],
+[
+"Kolbeinn Sigþórsson",
+"1990-03-14"
+],
+[
+"Gylfi Sigurðsson",
+"1989-09-08"
+],
+[
+"Alfreð Finnbogason",
+"1989-02-01"
+],
+[
+"Ögmundur Kristinsson",
+"1989-06-19"
+],
+[
+"Ingvar Jónsson",
+"1989-10-18"
+],
+[
+"Kári Árnason",
+"1982-10-13"
+],
+[
+"Jón Daði Böðvarsson",
+"1992-05-25"
+],
+[
+"Rúnar Már Sigurjónsson",
+"1990-06-18"
+],
+[
+"Aron Gunnarsson",
+"1989-04-22"
+],
+[
+"Theódór Elmar Bjarnason",
+"1987-03-04"
+],
+[
+"Hörður Björgvin Magnússon",
+"1993-02-11"
+],
+[
+"Emil Hallfreðsson",
+"1984-06-29"
+],
+[
+"Arnór Ingvi Traustason",
+"1993-04-30"
+],
+[
+"Eiður Guðjohnsen",
+"1978-09-15"
+],
+[
+"Ari Freyr Skúlason",
+"1987-05-14"
+]
+],
+"2016|Austria": [
+[
+"Robert Almer",
+"1984-03-20"
+],
+[
+"György Garics",
+"1984-03-08"
+],
+[
+"Aleksandar Dragović",
+"1991-03-06"
+],
+[
+"Martin Hinteregger",
+"1992-09-07"
+],
+[
+"Christian Fuchs",
+"1986-04-07"
+],
+[
+"Stefan Ilsanker",
+"1989-05-18"
+],
+[
+"Marko Arnautović",
+"1989-04-19"
+],
+[
+"David Alaba",
+"1992-06-24"
+],
+[
+"Rubin Okotie",
+"1987-06-06"
+],
+[
+"Zlatko Junuzović",
+"1987-09-26"
+],
+[
+"Martin Harnik",
+"1987-06-10"
+],
+[
+"Heinz Lindner",
+"1990-07-17"
+],
+[
+"Markus Suttner",
+"1987-04-16"
+],
+[
+"Julian Baumgartlinger",
+"1988-01-02"
+],
+[
+"Sebastian Prödl",
+"1987-06-21"
+],
+[
+"Kevin Wimmer",
+"1992-11-15"
+],
+[
+"Florian Klein",
+"1986-11-17"
+],
+[
+"Alessandro Schöpf",
+"1994-02-07"
+],
+[
+"Lukas Hinterseer",
+"1991-03-28"
+],
+[
+"Marcel Sabitzer",
+"1994-03-17"
+],
+[
+"Marc Janko",
+"1983-06-25"
+],
+[
+"Jakob Jantscher",
+"1989-01-08"
+],
+[
+"Ramazan Özcan",
+"1984-06-28"
+]
+],
+"2016|Hungary": [
+[
+"Gábor Király",
+"1976-04-01"
+],
+[
+"Ádám Lang",
+"1993-01-17"
+],
+[
+"Mihály Korhut",
+"1988-12-01"
+],
+[
+"Tamás Kádár",
+"1990-03-14"
+],
+[
+"Attila Fiola",
+"1990-02-17"
+],
+[
+"Ákos Elek",
+"1988-07-21"
+],
+[
+"Balázs Dzsudzsák",
+"1986-12-23"
+],
+[
+"Ádám Nagy",
+"1995-06-17"
+],
+[
+"Ádám Szalai",
+"1987-12-09"
+],
+[
+"Zoltán Gera",
+"1979-04-22"
+],
+[
+"Krisztián Németh",
+"1989-01-05"
+],
+[
+"Dénes Dibusz",
+"1990-11-16"
+],
+[
+"Dániel Böde",
+"1986-10-24"
+],
+[
+"Gergő Lovrencsics",
+"1988-09-01"
+],
+[
+"László Kleinheisler",
+"1994-04-08"
+],
+[
+"Ádám Pintér",
+"1988-06-12"
+],
+[
+"Nemanja Nikolić",
+"1987-12-31"
+],
+[
+"Zoltán Stieber",
+"1988-10-16"
+],
+[
+"Tamás Priskin",
+"1986-09-27"
+],
+[
+"Richárd Guzmics",
+"1987-04-16"
+],
+[
+"Barnabás Bese",
+"1994-05-06"
+],
+[
+"Péter Gulácsi",
+"1990-05-06"
+],
+[
+"Roland Juhász",
+"1983-07-01"
+]
+],
+"2020|Italy": [
+[
+"Salvatore Sirigu",
+"1987-01-12"
+],
+[
+"Giovanni Di Lorenzo",
+"1993-08-04"
+],
+[
+"Giorgio Chiellini",
+"1984-08-14"
+],
+[
+"Leonardo Spinazzola",
+"1993-03-25"
+],
+[
+"Manuel Locatelli",
+"1998-01-08"
+],
+[
+"Marco Verratti",
+"1992-11-05"
+],
+[
+"Gaetano Castrovilli",
+"1997-02-17"
+],
+[
+"Jorginho",
+"1991-12-20"
+],
+[
+"Andrea Belotti",
+"1993-12-20"
+],
+[
+"Lorenzo Insigne",
+"1991-06-04"
+],
+[
+"Domenico Berardi",
+"1994-08-01"
+],
+[
+"Matteo Pessina",
+"1997-04-21"
+],
+[
+"Emerson Palmieri",
+"1994-08-03"
+],
+[
+"Federico Chiesa",
+"1997-10-25"
+],
+[
+"Francesco Acerbi",
+"1988-02-10"
+],
+[
+"Bryan Cristante",
+"1995-03-03"
+],
+[
+"Ciro Immobile",
+"1990-02-20"
+],
+[
+"Nicolò Barella",
+"1997-02-07"
+],
+[
+"Leonardo Bonucci",
+"1987-05-01"
+],
+[
+"Federico Bernardeschi",
+"1994-02-16"
+],
+[
+"Gianluigi Donnarumma",
+"1999-02-25"
+],
+[
+"Giacomo Raspadori",
+"2000-02-18"
+],
+[
+"Alessandro Bastoni",
+"1999-04-13"
+],
+[
+"Alessandro Florenzi",
+"1991-03-11"
+],
+[
+"Rafael Tolói",
+"1990-10-10"
+],
+[
+"Alex Meret",
+"1997-03-22"
+]
+],
+"2020|Switzerland": [
+[
+"Yann Sommer",
+"1988-12-17"
+],
+[
+"Kevin Mbabu",
+"1995-04-19"
+],
+[
+"Silvan Widmer",
+"1993-03-05"
+],
+[
+"Nico Elvedi",
+"1996-09-30"
+],
+[
+"Manuel Akanji",
+"1995-07-19"
+],
+[
+"Denis Zakaria",
+"1996-11-20"
+],
+[
+"Breel Embolo",
+"1997-02-14"
+],
+[
+"Remo Freuler",
+"1992-04-15"
+],
+[
+"Haris Seferovic",
+"1992-02-22"
+],
+[
+"Granit Xhaka",
+"1992-09-27"
+],
+[
+"Rubén Vargas",
+"1998-08-05"
+],
+[
+"Yvon Mvogo",
+"1994-06-06"
+],
+[
+"Ricardo Rodriguez",
+"1992-08-25"
+],
+[
+"Steven Zuber",
+"1991-08-17"
+],
+[
+"Djibril Sow",
+"1997-02-06"
+],
+[
+"Christian Fassnacht",
+"1993-11-11"
+],
+[
+"Loris Benito",
+"1992-01-07"
+],
+[
+"Admir Mehmedi",
+"1991-03-16"
+],
+[
+"Mario Gavranović",
+"1989-11-24"
+],
+[
+"Edimilson Fernandes",
+"1996-04-15"
+],
+[
+"Jonas Omlin",
+"1994-01-10"
+],
+[
+"Gregor Kobel",
+"1997-12-06"
+],
+[
+"Fabian Schär",
+"1991-12-20"
+],
+[
+"Xherdan Shaqiri",
+"1991-10-10"
+],
+[
+"Bećir Omeragić",
+"2002-01-20"
+],
+[
+"Eray Cömert",
+"1998-02-04"
+],
+[
+"Jordan Lotomba",
+"1998-09-29"
+]
+],
+"2020|Turkey": [
+[
+"Mert Günok",
+"1989-03-01"
+],
+[
+"Zeki Çelik",
+"1997-02-17"
+],
+[
+"Merih Demiral",
+"1998-03-05"
+],
+[
+"Çağlar Söyüncü",
+"1996-05-23"
+],
+[
+"Okay Yokuşlu",
+"1994-03-09"
+],
+[
+"Ozan Tufan",
+"1995-03-23"
+],
+[
+"Cengiz Ünder",
+"1997-07-14"
+],
+[
+"Dorukhan Toköz",
+"1996-05-21"
+],
+[
+"Kenan Karaman",
+"1994-03-05"
+],
+[
+"Hakan Çalhanoğlu",
+"1994-02-08"
+],
+[
+"Yusuf Yazıcı",
+"1997-01-29"
+],
+[
+"Altay Bayındır",
+"1998-04-14"
+],
+[
+"Umut Meraş",
+"1995-12-20"
+],
+[
+"Taylan Antalyalı",
+"1995-01-08"
+],
+[
+"Ozan Kabak",
+"2000-03-25"
+],
+[
+"Enes Ünal",
+"1997-05-10"
+],
+[
+"Burak Yılmaz",
+"1985-07-15"
+],
+[
+"Rıdvan Yılmaz",
+"2001-05-21"
+],
+[
+"Orkun Kökçü",
+"2000-12-29"
+],
+[
+"Abdülkadir Ömür",
+"1999-06-25"
+],
+[
+"İrfan Kahveci",
+"1995-07-15"
+],
+[
+"Kaan Ayhan",
+"1994-11-10"
+],
+[
+"Uğurcan Çakır",
+"1996-04-05"
+],
+[
+"Kerem Aktürkoğlu",
+"1998-10-21"
+],
+[
+"Mert Müldür",
+"1999-04-03"
+],
+[
+"Halil Dervişoğlu",
+"1999-12-08"
+]
+],
+"2020|Wales": [
+[
+"Wayne Hennessey",
+"1987-01-24"
+],
+[
+"Chris Gunter",
+"1989-07-21"
+],
+[
+"Neco Williams",
+"2001-04-13"
+],
+[
+"Ben Davies",
+"1993-04-24"
+],
+[
+"Tom Lockyer",
+"1994-12-03"
+],
+[
+"Joe Rodon",
+"1997-10-22"
+],
+[
+"Joe Allen",
+"1990-03-14"
+],
+[
+"Harry Wilson",
+"1997-03-22"
+],
+[
+"Tyler Roberts",
+"1999-01-12"
+],
+[
+"Aaron Ramsey",
+"1990-12-26"
+],
+[
+"Gareth Bale",
+"1989-07-16"
+],
+[
+"Danny Ward",
+"1993-06-22"
+],
+[
+"Kieffer Moore",
+"1992-08-08"
+],
+[
+"Connor Roberts",
+"1995-09-23"
+],
+[
+"Ethan Ampadu",
+"2000-09-14"
+],
+[
+"Joe Morrell",
+"1997-01-03"
+],
+[
+"Rhys Norrington-Davies",
+"1999-04-22"
+],
+[
+"Jonny Williams",
+"1993-10-09"
+],
+[
+"David Brooks",
+"1997-07-08"
+],
+[
+"Daniel James",
+"1997-11-10"
+],
+[
+"Adam Davies",
+"1992-07-17"
+],
+[
+"Chris Mepham",
+"1997-11-05"
+],
+[
+"Dylan Levitt",
+"2000-11-17"
+],
+[
+"Ben Cabango",
+"2000-05-30"
+],
+[
+"Rubin Colwill",
+"2002-04-27"
+],
+[
+"Matthew Smith",
+"1999-11-22"
+]
+],
+"2020|Belgium": [
+[
+"Thibaut Courtois",
+"1992-05-11"
+],
+[
+"Toby Alderweireld",
+"1989-03-02"
+],
+[
+"Thomas Vermaelen",
+"1985-11-14"
+],
+[
+"Dedryck Boyata",
+"1990-11-28"
+],
+[
+"Jan Vertonghen",
+"1987-04-24"
+],
+[
+"Axel Witsel",
+"1989-01-12"
+],
+[
+"Kevin De Bruyne",
+"1991-06-28"
+],
+[
+"Youri Tielemans",
+"1997-05-07"
+],
+[
+"Romelu Lukaku",
+"1993-05-13"
+],
+[
+"Eden Hazard",
+"1991-01-07"
+],
+[
+"Yannick Carrasco",
+"1993-09-04"
+],
+[
+"Simon Mignolet",
+"1988-03-06"
+],
+[
+"Thomas Kaminski",
+"1992-10-23"
+],
+[
+"Matz Sels",
+"1992-02-26"
+],
+[
+"Dries Mertens",
+"1987-05-06"
+],
+[
+"Thomas Meunier",
+"1991-09-12"
+],
+[
+"Thorgan Hazard",
+"1993-03-29"
+],
+[
+"Hans Vanaken",
+"1992-08-24"
+],
+[
+"Jason Denayer",
+"1995-06-28"
+],
+[
+"Leander Dendoncker",
+"1995-04-15"
+],
+[
+"Christian Benteke",
+"1990-12-03"
+],
+[
+"Timothy Castagne",
+"1995-12-05"
+],
+[
+"Nacer Chadli",
+"1989-08-02"
+],
+[
+"Michy Batshuayi",
+"1993-10-02"
+],
+[
+"Leandro Trossard",
+"1994-12-04"
+],
+[
+"Jérémy Doku",
+"2002-05-27"
+],
+[
+"Dennis Praet",
+"1994-05-14"
+]
+],
+"2020|Denmark": [
+[
+"Kasper Schmeichel",
+"1986-11-05"
+],
+[
+"Joachim Andersen",
+"1996-05-31"
+],
+[
+"Jannik Vestergaard",
+"1992-08-03"
+],
+[
+"Simon Kjær",
+"1989-03-26"
+],
+[
+"Joakim Mæhle",
+"1997-05-20"
+],
+[
+"Andreas Christensen",
+"1996-04-10"
+],
+[
+"Robert Skov",
+"1996-05-20"
+],
+[
+"Thomas Delaney",
+"1991-09-03"
+],
+[
+"Martin Braithwaite",
+"1991-06-05"
+],
+[
+"Christian Eriksen",
+"1992-02-14"
+],
+[
+"Andreas Skov Olsen",
+"1999-12-29"
+],
+[
+"Kasper Dolberg",
+"1997-10-06"
+],
+[
+"Mathias Jørgensen",
+"1990-04-23"
+],
+[
+"Mikkel Damsgaard",
+"2000-07-03"
+],
+[
+"Christian Nørgaard",
+"1994-03-10"
+],
+[
+"Jonas Lössl",
+"1989-02-01"
+],
+[
+"Jens Stryger Larsen",
+"1991-02-21"
+],
+[
+"Daniel Wass",
+"1989-05-31"
+],
+[
+"Jonas Wind",
+"1999-02-07"
+],
+[
+"Yussuf Poulsen",
+"1994-06-15"
+],
+[
+"Andreas Cornelius",
+"1993-03-16"
+],
+[
+"Frederik Rønnow",
+"1992-08-04"
+],
+[
+"Pierre-Emile Højbjerg",
+"1995-08-05"
+],
+[
+"Mathias Jensen",
+"1996-01-01"
+],
+[
+"Anders Christiansen",
+"1990-06-08"
+],
+[
+"Nicolai Boilesen",
+"1992-02-16"
+]
+],
+"2020|Finland": [
+[
+"Lukas Hradecky",
+"1989-11-24"
+],
+[
+"Paulus Arajuuri",
+"1988-06-15"
+],
+[
+"Daniel O'Shaughnessy",
+"1994-09-14"
+],
+[
+"Joona Toivio",
+"1988-03-10"
+],
+[
+"Leo Väisänen",
+"1997-07-23"
+],
+[
+"Glen Kamara",
+"1995-10-28"
+],
+[
+"Robert Taylor",
+"1994-10-21"
+],
+[
+"Robin Lod",
+"1993-04-17"
+],
+[
+"Fredrik Jensen",
+"1997-09-09"
+],
+[
+"Teemu Pukki",
+"1990-03-29"
+],
+[
+"Rasmus Schüller",
+"1991-06-18"
+],
+[
+"Jesse Joronen",
+"1993-03-21"
+],
+[
+"Pyry Soiri",
+"1994-09-22"
+],
+[
+"Tim Sparv",
+"1987-02-20"
+],
+[
+"Niko Hämäläinen",
+"1997-03-05"
+],
+[
+"Thomas Lam",
+"1993-12-18"
+],
+[
+"Nikolai Alho",
+"1993-03-12"
+],
+[
+"Jere Uronen",
+"1994-07-13"
+],
+[
+"Joni Kauko",
+"1990-07-12"
+],
+[
+"Joel Pohjanpalo",
+"1994-09-13"
+],
+[
+"Lassi Lappalainen",
+"1998-08-24"
+],
+[
+"Jukka Raitala",
+"1988-09-15"
+],
+[
+"Anssi Jaakkola",
+"1987-03-13"
+],
+[
+"Onni Valakari",
+"1999-08-18"
+],
+[
+"Robert Ivanov",
+"1994-09-19"
+],
+[
+"Marcus Forss",
+"1999-06-18"
+]
+],
+"2020|Russia": [
+[
+"Anton Shunin",
+"1987-01-27"
+],
+[
+"Mário Fernandes",
+"1990-09-19"
+],
+[
+"Igor Diveyev",
+"1999-09-27"
+],
+[
+"Vyacheslav Karavayev",
+"1995-05-20"
+],
+[
+"Andrei Semyonov",
+"1989-03-24"
+],
+[
+"Denis Cheryshev",
+"1990-12-26"
+],
+[
+"Magomed Ozdoyev",
+"1992-11-05"
+],
+[
+"Dmitri Barinov",
+"1996-09-11"
+],
+[
+"Aleksandr Sobolev",
+"1997-03-07"
+],
+[
+"Anton Zabolotny",
+"1991-06-13"
+],
+[
+"Roman Zobnin",
+"1994-02-11"
+],
+[
+"Yury Dyupin",
+"1988-03-17"
+],
+[
+"Fyodor Kudryashov",
+"1987-04-05"
+],
+[
+"Georgi Dzhikiya",
+"1993-11-21"
+],
+[
+"Aleksei Miranchuk",
+"1995-10-17"
+],
+[
+"Matvei Safonov",
+"1999-02-25"
+],
+[
+"Aleksandr Golovin",
+"1996-05-30"
+],
+[
+"Yuri Zhirkov",
+"1983-08-20"
+],
+[
+"Rifat Zhemaletdinov",
+"1996-09-20"
+],
+[
+"Aleksei Ionov",
+"1989-02-18"
+],
+[
+"Daniil Fomin",
+"1997-03-02"
+],
+[
+"Artem Dzyuba",
+"1988-08-22"
+],
+[
+"Daler Kuzyayev",
+"1993-01-15"
+],
+[
+"Roman Yevgenyev",
+"1999-02-23"
+],
+[
+"Denis Makarov",
+"1998-02-18"
+],
+[
+"Maksim Mukhin",
+"2001-11-04"
+]
+],
+"2020|Austria": [
+[
+"Alexander Schlager",
+"1996-02-01"
+],
+[
+"Andreas Ulmer",
+"1985-10-30"
+],
+[
+"Aleksandar Dragović",
+"1991-03-06"
+],
+[
+"Martin Hinteregger",
+"1992-09-07"
+],
+[
+"Stefan Posch",
+"1997-05-14"
+],
+[
+"Stefan Ilsanker",
+"1989-05-18"
+],
+[
+"Marko Arnautović",
+"1989-04-19"
+],
+[
+"David Alaba",
+"1992-06-24"
+],
+[
+"Marcel Sabitzer",
+"1994-03-17"
+],
+[
+"Florian Grillitsch",
+"1995-08-07"
+],
+[
+"Michael Gregoritsch",
+"1994-04-18"
+],
+[
+"Pavao Pervan",
+"1987-11-13"
+],
+[
+"Daniel Bachmann",
+"1994-07-09"
+],
+[
+"Julian Baumgartlinger",
+"1988-01-02"
+],
+[
+"Philipp Lienhart",
+"1996-07-11"
+],
+[
+"Christopher Trimmel",
+"1987-02-24"
+],
+[
+"Louis Schaub",
+"1994-12-29"
+],
+[
+"Alessandro Schöpf",
+"1994-02-07"
+],
+[
+"Christoph Baumgartner",
+"1999-08-01"
+],
+[
+"Karim Onisiwo",
+"1992-03-17"
+],
+[
+"Stefan Lainer",
+"1992-08-27"
+],
+[
+"Valentino Lazaro",
+"1996-03-24"
+],
+[
+"Xaver Schlager",
+"1997-09-28"
+],
+[
+"Konrad Laimer",
+"1997-05-27"
+],
+[
+"Saša Kalajdžić",
+"1997-07-07"
+],
+[
+"Marco Friedl",
+"1998-03-16"
+]
+],
+"2020|Netherlands": [
+[
+"Maarten Stekelenburg",
+"1982-09-22"
+],
+[
+"Joël Veltman",
+"1992-01-15"
+],
+[
+"Matthijs de Ligt",
+"1999-08-12"
+],
+[
+"Nathan Aké",
+"1995-02-18"
+],
+[
+"Owen Wijndal",
+"1999-11-28"
+],
+[
+"Stefan de Vrij",
+"1992-02-05"
+],
+[
+"Steven Berghuis",
+"1991-12-19"
+],
+[
+"Georginio Wijnaldum",
+"1990-11-11"
+],
+[
+"Luuk de Jong",
+"1990-08-27"
+],
+[
+"Memphis Depay",
+"1994-02-13"
+],
+[
+"Quincy Promes",
+"1992-01-04"
+],
+[
+"Patrick van Aanholt",
+"1990-08-29"
+],
+[
+"Tim Krul",
+"1988-04-03"
+],
+[
+"Davy Klaassen",
+"1993-02-21"
+],
+[
+"Marten de Roon",
+"1991-03-29"
+],
+[
+"Ryan Gravenberch",
+"2002-05-16"
+],
+[
+"Daley Blind",
+"1990-03-09"
+],
+[
+"Donyell Malen",
+"1999-01-19"
+],
+[
+"Wout Weghorst",
+"1992-08-07"
+],
+[
+"Frenkie de Jong",
+"1997-05-12"
+],
+[
+"Denzel Dumfries",
+"1996-04-18"
+],
+[
+"Marco Bizot",
+"1991-03-10"
+],
+[
+"Teun Koopmeiners",
+"1998-02-28"
+],
+[
+"Jurriën Timber",
+"2001-06-17"
+],
+[
+"Cody Gakpo",
+"1999-05-07"
+]
+],
+"2020|North Macedonia": [
+[
+"Stole Dimitrievski",
+"1993-12-25"
+],
+[
+"Egzon Bejtulai",
+"1994-01-07"
+],
+[
+"Gjoko Zajkov",
+"1995-02-10"
+],
+[
+"Kire Ristevski",
+"1990-10-22"
+],
+[
+"Arijan Ademi",
+"1991-05-29"
+],
+[
+"Visar Musliu",
+"1994-11-13"
+],
+[
+"Ivan Trichkovski",
+"1987-04-18"
+],
+[
+"Ezgjan Alioski",
+"1992-02-12"
+],
+[
+"Aleksandar Trajkovski",
+"1992-09-05"
+],
+[
+"Goran Pandev",
+"1983-07-27"
+],
+[
+"Ferhan Hasani",
+"1990-06-18"
+],
+[
+"Risto Jankov",
+"1998-09-05"
+],
+[
+"Stefan Ristovski",
+"1992-02-12"
+],
+[
+"Darko Velkovski",
+"1995-06-21"
+],
+[
+"Tihomir Kostadinov",
+"1996-03-04"
+],
+[
+"Boban Nikolov",
+"1994-07-28"
+],
+[
+"Enis Bardhi",
+"1995-07-02"
+],
+[
+"Vlatko Stojanovski",
+"1997-04-23"
+],
+[
+"Krste Velkoski",
+"1988-02-20"
+],
+[
+"Stefan Spirovski",
+"1990-08-23"
+],
+[
+"Eljif Elmas",
+"1999-09-24"
+],
+[
+"Damjan Shishkovski",
+"1995-03-18"
+],
+[
+"Marjan Radeski",
+"1995-02-10"
+],
+[
+"Daniel Avramovski",
+"1995-02-20"
+],
+[
+"Darko Churlinov",
+"2000-07-11"
+],
+[
+"Milan Ristovski",
+"1998-04-08"
+]
+],
+"2020|Ukraine": [
+[
+"Heorhiy Bushchan",
+"1994-05-31"
+],
+[
+"Eduard Sobol",
+"1995-04-20"
+],
+[
+"Heorhiy Sudakov",
+"2002-09-01"
+],
+[
+"Serhiy Kryvtsov",
+"1991-03-15"
+],
+[
+"Serhiy Sydorchuk",
+"1991-05-02"
+],
+[
+"Taras Stepanenko",
+"1989-08-08"
+],
+[
+"Andriy Yarmolenko",
+"1989-10-23"
+],
+[
+"Ruslan Malinovskyi",
+"1993-05-04"
+],
+[
+"Roman Yaremchuk",
+"1995-11-27"
+],
+[
+"Mykola Shaparenko",
+"1998-10-04"
+],
+[
+"Marlos",
+"1988-06-07"
+],
+[
+"Andriy Pyatov",
+"1984-06-28"
+],
+[
+"Illya Zabarnyi",
+"2002-09-01"
+],
+[
+"Yevhenii Makarenko",
+"1991-05-21"
+],
+[
+"Viktor Tsyhankov",
+"1997-11-15"
+],
+[
+"Vitaliy Mykolenko",
+"1999-05-29"
+],
+[
+"Oleksandr Zinchenko",
+"1996-12-15"
+],
+[
+"Roman Bezus",
+"1990-09-26"
+],
+[
+"Artem Besedin",
+"1996-03-31"
+],
+[
+"Oleksandr Zubkov",
+"1996-08-03"
+],
+[
+"Oleksandr Karavayev",
+"1992-06-02"
+],
+[
+"Mykola Matviyenko",
+"1996-05-02"
+],
+[
+"Anatoliy Trubin",
+"2001-08-01"
+],
+[
+"Oleksandr Tymchyk",
+"1997-01-20"
+],
+[
+"Denys Popov",
+"1999-02-17"
+],
+[
+"Artem Dovbyk",
+"1997-06-21"
+]
+],
+"2020|Croatia": [
+[
+"Dominik Livaković",
+"1995-01-09"
+],
+[
+"Šime Vrsaljko",
+"1992-01-10"
+],
+[
+"Borna Barišić",
+"1992-11-10"
+],
+[
+"Ivan Perišić",
+"1989-02-02"
+],
+[
+"Duje Ćaleta-Car",
+"1996-09-17"
+],
+[
+"Dejan Lovren",
+"1989-07-05"
+],
+[
+"Josip Brekalo",
+"1998-06-23"
+],
+[
+"Mateo Kovačić",
+"1994-05-06"
+],
+[
+"Andrej Kramarić",
+"1991-06-19"
+],
+[
+"Luka Modrić",
+"1985-09-09"
+],
+[
+"Marcelo Brozović",
+"1992-11-16"
+],
+[
+"Lovre Kalinić",
+"1990-04-03"
+],
+[
+"Nikola Vlašić",
+"1997-10-04"
+],
+[
+"Ante Budimir",
+"1991-07-22"
+],
+[
+"Mario Pašalić",
+"1995-02-09"
+],
+[
+"Mile Škorić",
+"1991-06-19"
+],
+[
+"Ante Rebić",
+"1993-09-21"
+],
+[
+"Mislav Oršić",
+"1992-12-29"
+],
+[
+"Milan Badelj",
+"1989-02-25"
+],
+[
+"Bruno Petković",
+"1994-09-16"
+],
+[
+"Domagoj Vida",
+"1989-04-29"
+],
+[
+"Josip Juranović",
+"1995-08-16"
+],
+[
+"Simon Sluga",
+"1993-03-17"
+],
+[
+"Domagoj Bradarić",
+"1999-12-10"
+],
+[
+"Joško Gvardiol",
+"2002-01-23"
+],
+[
+"Luka Ivanušec",
+"1998-11-26"
+]
+],
+"2020|Czech Republic": [
+[
+"Tomáš Vaclík",
+"1989-03-29"
+],
+[
+"Pavel Kadeřábek",
+"1992-04-25"
+],
+[
+"Ondřej Čelůstka",
+"1989-06-18"
+],
+[
+"Jakub Brabec",
+"1992-08-06"
+],
+[
+"Vladimír Coufal",
+"1992-08-22"
+],
+[
+"Tomáš Kalas",
+"1993-05-15"
+],
+[
+"Antonín Barák",
+"1994-12-03"
+],
+[
+"Vladimír Darida",
+"1990-08-08"
+],
+[
+"Tomáš Holeš",
+"1993-03-31"
+],
+[
+"Patrik Schick",
+"1996-01-24"
+],
+[
+"Michael Krmenčík",
+"1993-03-15"
+],
+[
+"Lukáš Masopust",
+"1993-02-12"
+],
+[
+"Petr Ševčík",
+"1994-05-04"
+],
+[
+"Jakub Jankto",
+"1996-01-19"
+],
+[
+"Tomáš Souček",
+"1995-02-27"
+],
+[
+"Aleš Mandous",
+"1992-04-21"
+],
+[
+"David Zima",
+"2000-11-08"
+],
+[
+"Jan Bořil",
+"1991-01-11"
+],
+[
+"Adam Hložek",
+"2002-07-25"
+],
+[
+"Matěj Vydra",
+"1992-05-01"
+],
+[
+"Alex Král",
+"1998-05-19"
+],
+[
+"Aleš Matějů",
+"1996-06-03"
+],
+[
+"Tomáš Koubek",
+"1992-08-26"
+],
+[
+"Tomáš Pekhart",
+"1989-05-26"
+],
+[
+"Jakub Pešek",
+"1993-06-24"
+],
+[
+"Michal Sadílek",
+"1999-05-31"
+]
+],
+"2020|England": [
+[
+"Jordan Pickford",
+"1994-03-07"
+],
+[
+"Kyle Walker",
+"1990-05-28"
+],
+[
+"Luke Shaw",
+"1995-07-12"
+],
+[
+"Declan Rice",
+"1999-01-14"
+],
+[
+"John Stones",
+"1994-05-28"
+],
+[
+"Harry Maguire",
+"1993-03-05"
+],
+[
+"Jack Grealish",
+"1995-09-10"
+],
+[
+"Jordan Henderson",
+"1990-06-17"
+],
+[
+"Harry Kane",
+"1993-07-28"
+],
+[
+"Raheem Sterling",
+"1994-12-08"
+],
+[
+"Marcus Rashford",
+"1997-10-31"
+],
+[
+"Kieran Trippier",
+"1990-09-19"
+],
+[
+"Dean Henderson",
+"1997-03-12"
+],
+[
+"Aaron Ramsdale",
+"1998-05-14"
+],
+[
+"Kalvin Phillips",
+"1995-12-02"
+],
+[
+"Tyrone Mings",
+"1993-03-13"
+],
+[
+"Conor Coady",
+"1993-02-25"
+],
+[
+"Jadon Sancho",
+"2000-03-25"
+],
+[
+"Dominic Calvert-Lewin",
+"1997-03-16"
+],
+[
+"Mason Mount",
+"1999-01-10"
+],
+[
+"Phil Foden",
+"2000-05-28"
+],
+[
+"Ben Chilwell",
+"1996-12-21"
+],
+[
+"Ben White",
+"1997-10-08"
+],
+[
+"Sam Johnstone",
+"1993-03-25"
+],
+[
+"Reece James",
+"1999-12-08"
+],
+[
+"Bukayo Saka",
+"2001-09-05"
+],
+[
+"Jude Bellingham",
+"2003-06-29"
+]
+],
+"2020|Scotland": [
+[
+"David Marshall",
+"1985-03-05"
+],
+[
+"Stephen O'Donnell",
+"1992-05-11"
+],
+[
+"Andy Robertson",
+"1994-03-11"
+],
+[
+"Scott McTominay",
+"1996-12-08"
+],
+[
+"Grant Hanley",
+"1991-11-20"
+],
+[
+"Kieran Tierney",
+"1997-06-05"
+],
+[
+"John McGinn",
+"1994-10-18"
+],
+[
+"Callum McGregor",
+"1993-06-14"
+],
+[
+"Lyndon Dykes",
+"1995-10-07"
+],
+[
+"Ché Adams",
+"1996-07-13"
+],
+[
+"Ryan Christie",
+"1995-02-22"
+],
+[
+"Craig Gordon",
+"1982-12-31"
+],
+[
+"Greg Taylor",
+"1997-11-05"
+],
+[
+"John Fleck",
+"1991-08-24"
+],
+[
+"Declan Gallagher",
+"1991-02-13"
+],
+[
+"Liam Cooper",
+"1991-08-30"
+],
+[
+"Stuart Armstrong",
+"1992-03-30"
+],
+[
+"David Turnbull",
+"1999-07-10"
+],
+[
+"Kevin Nisbet",
+"1997-03-08"
+],
+[
+"Ryan Fraser",
+"1994-02-24"
+],
+[
+"Jon McLaughlin",
+"1987-09-09"
+],
+[
+"Nathan Patterson",
+"2001-10-16"
+],
+[
+"Billy Gilmour",
+"2001-06-11"
+],
+[
+"Jack Hendry",
+"1995-05-07"
+],
+[
+"James Forrest",
+"1991-07-07"
+],
+[
+"Scott McKenna",
+"1996-11-12"
+]
+],
+"2020|Poland": [
+[
+"Wojciech Szczęsny",
+"1990-04-18"
+],
+[
+"Kamil Piątkowski",
+"2000-06-21"
+],
+[
+"Paweł Dawidowicz",
+"1995-05-20"
+],
+[
+"Tomasz Kędziora",
+"1994-06-11"
+],
+[
+"Jan Bednarek",
+"1996-04-12"
+],
+[
+"Kacper Kozłowski",
+"2003-10-16"
+],
+[
+"Karol Linetty",
+"1995-02-02"
+],
+[
+"Robert Lewandowski",
+"1988-08-21"
+],
+[
+"Grzegorz Krychowiak",
+"1990-01-29"
+],
+[
+"Karol Świderski",
+"1997-01-23"
+],
+[
+"Łukasz Skorupski",
+"1991-05-05"
+],
+[
+"Maciej Rybus",
+"1989-08-19"
+],
+[
+"Mateusz Klich",
+"1990-06-13"
+],
+[
+"Kamil Glik",
+"1988-02-03"
+],
+[
+"Jakub Moder",
+"1999-04-07"
+],
+[
+"Przemysław Płacheta",
+"1998-03-23"
+],
+[
+"Bartosz Bereszyński",
+"1992-07-12"
+],
+[
+"Przemysław Frankowski",
+"1995-04-12"
+],
+[
+"Piotr Zieliński",
+"1994-05-20"
+],
+[
+"Kamil Jóźwiak",
+"1998-04-22"
+],
+[
+"Łukasz Fabiański",
+"1985-04-18"
+],
+[
+"Dawid Kownacki",
+"1997-03-14"
+],
+[
+"Jakub Świerczok",
+"1992-12-28"
+],
+[
+"Michał Helik",
+"1995-09-09"
+],
+[
+"Tymoteusz Puchacz",
+"1999-01-23"
+]
+],
+"2020|Slovakia": [
+[
+"Martin Dúbravka",
+"1989-01-15"
+],
+[
+"Peter Pekarík",
+"1986-10-30"
+],
+[
+"Denis Vavro",
+"1996-04-10"
+],
+[
+"Martin Valjent",
+"1995-12-11"
+],
+[
+"Ľubomír Šatka",
+"1995-12-02"
+],
+[
+"Ján Greguš",
+"1991-01-29"
+],
+[
+"Vladimír Weiss",
+"1989-11-30"
+],
+[
+"Ondrej Duda",
+"1994-12-05"
+],
+[
+"Róbert Boženík",
+"1999-11-18"
+],
+[
+"Tomáš Suslov",
+"2002-06-07"
+],
+[
+"László Bénes",
+"1997-09-09"
+],
+[
+"Dušan Kuciak",
+"1985-05-21"
+],
+[
+"Patrik Hrošovský",
+"1992-04-22"
+],
+[
+"Milan Škriniar",
+"1995-02-11"
+],
+[
+"Tomáš Hubočan",
+"1985-09-17"
+],
+[
+"Dávid Hancko",
+"1997-12-13"
+],
+[
+"Marek Hamšík",
+"1987-07-27"
+],
+[
+"Lukáš Haraslín",
+"1996-05-26"
+],
+[
+"Juraj Kucka",
+"1987-02-26"
+],
+[
+"Róbert Mak",
+"1991-03-08"
+],
+[
+"Michal Ďuriš",
+"1988-06-01"
+],
+[
+"Stanislav Lobotka",
+"1994-11-25"
+],
+[
+"Marek Rodák",
+"1996-12-13"
+],
+[
+"Martin Koscelník",
+"1995-03-02"
+],
+[
+"Jakub Hromada",
+"1996-05-25"
+],
+[
+"Ivan Schranz",
+"1993-09-13"
+]
+],
+"2020|Spain": [
+[
+"David de Gea",
+"1990-11-07"
+],
+[
+"César Azpilicueta",
+"1989-08-28"
+],
+[
+"Diego Llorente",
+"1993-08-16"
+],
+[
+"Pau Torres",
+"1997-01-16"
+],
+[
+"Sergio Busquets",
+"1988-07-16"
+],
+[
+"Marcos Llorente",
+"1995-01-30"
+],
+[
+"Álvaro Morata",
+"1992-10-23"
+],
+[
+"Koke",
+"1992-01-08"
+],
+[
+"Gerard Moreno",
+"1992-04-07"
+],
+[
+"Thiago",
+"1991-04-11"
+],
+[
+"Ferran Torres",
+"2000-02-29"
+],
+[
+"Eric García",
+"2001-01-09"
+],
+[
+"Robert Sánchez",
+"1997-11-18"
+],
+[
+"José Gayà",
+"1995-05-25"
+],
+[
+"Rodri",
+"1996-06-22"
+],
+[
+"Fabián Ruiz",
+"1996-04-03"
+],
+[
+"Jordi Alba",
+"1989-03-21"
+],
+[
+"Dani Olmo",
+"1998-05-07"
+],
+[
+"Adama Traoré",
+"1996-01-25"
+],
+[
+"Mikel Oyarzabal",
+"1997-04-21"
+],
+[
+"Pablo Sarabia",
+"1992-05-11"
+],
+[
+"Unai Simón",
+"1997-06-11"
+],
+[
+"Aymeric Laporte",
+"1994-05-27"
+],
+[
+"Pedri",
+"2002-11-25"
+]
+],
+"2020|Sweden": [
+[
+"Robin Olsen",
+"1990-01-08"
+],
+[
+"Mikael Lustig",
+"1986-12-13"
+],
+[
+"Victor Lindelöf",
+"1994-07-17"
+],
+[
+"Andreas Granqvist",
+"1985-04-16"
+],
+[
+"Pierre Bengtsson",
+"1988-04-12"
+],
+[
+"Ludwig Augustinsson",
+"1994-04-21"
+],
+[
+"Sebastian Larsson",
+"1985-06-06"
+],
+[
+"Albin Ekdal",
+"1989-07-28"
+],
+[
+"Marcus Berg",
+"1986-08-17"
+],
+[
+"Emil Forsberg",
+"1991-10-23"
+],
+[
+"Alexander Isak",
+"1999-09-21"
+],
+[
+"Karl-Johan Johnsson",
+"1990-01-28"
+],
+[
+"Gustav Svensson",
+"1987-02-07"
+],
+[
+"Filip Helander",
+"1993-04-22"
+],
+[
+"Ken Sema",
+"1993-09-30"
+],
+[
+"Emil Krafth",
+"1994-08-02"
+],
+[
+"Viktor Claesson",
+"1992-01-02"
+],
+[
+"Pontus Jansson",
+"1991-02-13"
+],
+[
+"Mattias Svanberg",
+"1999-01-05"
+],
+[
+"Kristoffer Olsson",
+"1995-06-30"
+],
+[
+"Dejan Kulusevski",
+"2000-04-25"
+],
+[
+"Robin Quaison",
+"1993-10-09"
+],
+[
+"Kristoffer Nordfeldt",
+"1989-06-23"
+],
+[
+"Marcus Danielson",
+"1989-04-08"
+],
+[
+"Jordan Larsson",
+"1997-06-20"
+],
+[
+"Jens Cajuste",
+"1999-08-10"
+]
+],
+"2020|France": [
+[
+"Hugo Lloris",
+"1986-12-26"
+],
+[
+"Benjamin Pavard",
+"1996-03-28"
+],
+[
+"Presnel Kimpembe",
+"1995-08-13"
+],
+[
+"Raphaël Varane",
+"1993-04-25"
+],
+[
+"Clément Lenglet",
+"1995-06-17"
+],
+[
+"Paul Pogba",
+"1993-03-15"
+],
+[
+"Antoine Griezmann",
+"1991-03-21"
+],
+[
+"Thomas Lemar",
+"1995-11-12"
+],
+[
+"Olivier Giroud",
+"1986-09-30"
+],
+[
+"Kylian Mbappé",
+"1998-12-20"
+],
+[
+"Ousmane Dembélé",
+"1997-05-15"
+],
+[
+"Corentin Tolisso",
+"1994-08-03"
+],
+[
+"N'Golo Kanté",
+"1991-03-29"
+],
+[
+"Adrien Rabiot",
+"1995-04-03"
+],
+[
+"Kurt Zouma",
+"1994-10-27"
+],
+[
+"Steve Mandanda",
+"1985-03-28"
+],
+[
+"Moussa Sissoko",
+"1989-08-16"
+],
+[
+"Lucas Digne",
+"1993-07-20"
+],
+[
+"Karim Benzema",
+"1987-12-19"
+],
+[
+"Kingsley Coman",
+"1996-06-13"
+],
+[
+"Lucas Hernandez",
+"1996-02-14"
+],
+[
+"Wissam Ben Yedder",
+"1990-08-12"
+],
+[
+"Mike Maignan",
+"1995-07-03"
+],
+[
+"Léo Dubois",
+"1994-09-14"
+],
+[
+"Jules Koundé",
+"1998-11-12"
+],
+[
+"Marcus Thuram",
+"1997-08-06"
+]
+],
+"2020|Germany": [
+[
+"Manuel Neuer",
+"1986-03-27"
+],
+[
+"Antonio Rüdiger",
+"1993-03-03"
+],
+[
+"Marcel Halstenberg",
+"1991-09-27"
+],
+[
+"Matthias Ginter",
+"1994-01-19"
+],
+[
+"Mats Hummels",
+"1988-12-16"
+],
+[
+"Joshua Kimmich",
+"1995-02-08"
+],
+[
+"Kai Havertz",
+"1999-06-11"
+],
+[
+"Toni Kroos",
+"1990-01-04"
+],
+[
+"Kevin Volland",
+"1992-07-30"
+],
+[
+"Serge Gnabry",
+"1995-07-14"
+],
+[
+"Timo Werner",
+"1996-03-06"
+],
+[
+"Bernd Leno",
+"1992-03-04"
+],
+[
+"Jonas Hofmann",
+"1992-07-14"
+],
+[
+"Jamal Musiala",
+"2003-02-26"
+],
+[
+"Niklas Süle",
+"1995-09-03"
+],
+[
+"Lukas Klostermann",
+"1996-06-03"
+],
+[
+"Florian Neuhaus",
+"1997-03-16"
+],
+[
+"Leon Goretzka",
+"1995-02-06"
+],
+[
+"Leroy Sané",
+"1996-01-11"
+],
+[
+"Robin Gosens",
+"1994-07-05"
+],
+[
+"İlkay Gündoğan",
+"1990-10-24"
+],
+[
+"Kevin Trapp",
+"1990-07-08"
+],
+[
+"Emre Can",
+"1994-01-12"
+],
+[
+"Robin Koch",
+"1996-07-17"
+],
+[
+"Thomas Müller",
+"1989-09-13"
+],
+[
+"Christian Günter",
+"1993-02-28"
+]
+],
+"2020|Hungary": [
+[
+"Péter Gulácsi",
+"1990-05-06"
+],
+[
+"Ádám Lang",
+"1993-01-17"
+],
+[
+"Ákos Kecskés",
+"1996-01-04"
+],
+[
+"Attila Szalai",
+"1998-01-20"
+],
+[
+"Attila Fiola",
+"1990-02-17"
+],
+[
+"Willi Orbán",
+"1992-11-03"
+],
+[
+"Loïc Négo",
+"1991-01-15"
+],
+[
+"Ádám Nagy",
+"1995-06-17"
+],
+[
+"Ádám Szalai",
+"1987-12-09"
+],
+[
+"Tamás Cseri",
+"1988-01-15"
+],
+[
+"Filip Holender",
+"1994-07-27"
+],
+[
+"Dénes Dibusz",
+"1990-11-16"
+],
+[
+"András Schäfer",
+"1999-04-13"
+],
+[
+"Gergő Lovrencsics",
+"1988-09-01"
+],
+[
+"László Kleinheisler",
+"1994-04-08"
+],
+[
+"Dániel Gazdag",
+"1996-03-02"
+],
+[
+"Roland Varga",
+"1990-01-23"
+],
+[
+"Dávid Sigér",
+"1990-11-30"
+],
+[
+"Kevin Varga",
+"1996-03-30"
+],
+[
+"Roland Sallai",
+"1997-05-22"
+],
+[
+"Endre Botka",
+"1994-08-25"
+],
+[
+"Ádám Bogdán",
+"1987-09-27"
+],
+[
+"Nemanja Nikolić",
+"1987-12-31"
+],
+[
+"Szabolcs Schön",
+"2000-09-27"
+],
+[
+"János Hahn",
+"1995-03-15"
+],
+[
+"Bendegúz Bolla",
+"1999-11-22"
+]
+],
+"2020|Portugal": [
+[
+"Rui Patrício",
+"1988-02-15"
+],
+[
+"Nélson Semedo",
+"1993-11-16"
+],
+[
+"Pepe",
+"1983-02-26"
+],
+[
+"Rúben Dias",
+"1997-05-14"
+],
+[
+"Raphaël Guerreiro",
+"1993-12-22"
+],
+[
+"José Fonte",
+"1983-12-22"
+],
+[
+"Cristiano Ronaldo",
+"1985-02-05"
+],
+[
+"João Moutinho",
+"1986-09-08"
+],
+[
+"André Silva",
+"1995-11-06"
+],
+[
+"Bernardo Silva",
+"1994-08-10"
+],
+[
+"Bruno Fernandes",
+"1994-09-08"
+],
+[
+"Anthony Lopes",
+"1990-10-01"
+],
+[
+"Danilo Pereira",
+"1991-09-09"
+],
+[
+"William Carvalho",
+"1992-04-07"
+],
+[
+"Rafa Silva",
+"1993-05-17"
+],
+[
+"Renato Sanches",
+"1997-08-18"
+],
+[
+"Gonçalo Guedes",
+"1996-11-29"
+],
+[
+"Rúben Neves",
+"1997-03-13"
+],
+[
+"Pedro Gonçalves",
+"1998-06-28"
+],
+[
+"Diogo Dalot",
+"1999-03-18"
+],
+[
+"Diogo Jota",
+"1996-12-04"
+],
+[
+"Rui Silva",
+"1994-02-07"
+],
+[
+"João Félix",
+"1999-11-10"
+],
+[
+"Sérgio Oliveira",
+"1992-06-02"
+],
+[
+"Nuno Mendes",
+"2002-06-19"
+],
+[
+"João Palhinha",
+"1995-07-09"
+]
+],
+"2024|Germany": [
+[
+"Manuel Neuer",
+"1986-03-27"
+],
+[
+"Antonio Rüdiger",
+"1993-03-03"
+],
+[
+"David Raum",
+"1998-04-22"
+],
+[
+"Jonathan Tah",
+"1996-02-11"
+],
+[
+"Pascal Groß",
+"1991-06-15"
+],
+[
+"Joshua Kimmich",
+"1995-02-08"
+],
+[
+"Kai Havertz",
+"1999-06-11"
+],
+[
+"Toni Kroos",
+"1990-01-04"
+],
+[
+"Niclas Füllkrug",
+"1993-02-09"
+],
+[
+"Jamal Musiala",
+"2003-02-26"
+],
+[
+"Chris Führich",
+"1998-01-09"
+],
+[
+"Oliver Baumann",
+"1990-06-02"
+],
+[
+"Thomas Müller",
+"1989-09-13"
+],
+[
+"Maximilian Beier",
+"2002-10-17"
+],
+[
+"Nico Schlotterbeck",
+"1999-12-01"
+],
+[
+"Waldemar Anton",
+"1996-07-20"
+],
+[
+"Florian Wirtz",
+"2003-05-03"
+],
+[
+"Maximilian Mittelstädt",
+"1997-03-18"
+],
+[
+"Leroy Sané",
+"1996-01-11"
+],
+[
+"Benjamin Henrichs",
+"1997-02-23"
+],
+[
+"İlkay Gündoğan",
+"1990-10-24"
+],
+[
+"Marc-André ter Stegen",
+"1992-04-30"
+],
+[
+"Robert Andrich",
+"1994-09-22"
+],
+[
+"Robin Koch",
+"1996-07-17"
+],
+[
+"Emre Can",
+"1994-01-12"
+],
+[
+"Deniz Undav",
+"1996-07-19"
+]
+],
+"2024|Scotland": [
+[
+"Angus Gunn",
+"1996-01-22"
+],
+[
+"Anthony Ralston",
+"1998-11-16"
+],
+[
+"Andy Robertson",
+"1994-03-11"
+],
+[
+"Scott McTominay",
+"1996-12-08"
+],
+[
+"Grant Hanley",
+"1991-11-20"
+],
+[
+"Kieran Tierney",
+"1997-06-05"
+],
+[
+"John McGinn",
+"1994-10-18"
+],
+[
+"Callum McGregor",
+"1993-06-14"
+],
+[
+"Lawrence Shankland",
+"1995-08-10"
+],
+[
+"Ché Adams",
+"1996-07-13"
+],
+[
+"Ryan Christie",
+"1995-02-22"
+],
+[
+"Liam Kelly",
+"1996-01-23"
+],
+[
+"Jack Hendry",
+"1995-05-07"
+],
+[
+"Billy Gilmour",
+"2001-06-11"
+],
+[
+"Ryan Porteous",
+"1999-03-25"
+],
+[
+"Liam Cooper",
+"1991-08-30"
+],
+[
+"Stuart Armstrong",
+"1992-03-30"
+],
+[
+"Lewis Morgan",
+"1996-09-30"
+],
+[
+"Tommy Conway",
+"2002-08-06"
+],
+[
+"Ryan Jack",
+"1992-02-27"
+],
+[
+"Zander Clark",
+"1992-06-26"
+],
+[
+"Ross McCrorie",
+"1998-03-18"
+],
+[
+"Kenny McLean",
+"1992-01-08"
+],
+[
+"Greg Taylor",
+"1997-11-05"
+],
+[
+"James Forrest",
+"1991-07-07"
+],
+[
+"Scott McKenna",
+"1996-11-12"
+]
+],
+"2024|Hungary": [
+[
+"Péter Gulácsi",
+"1990-05-06"
+],
+[
+"Ádám Lang",
+"1993-01-17"
+],
+[
+"Botond Balogh",
+"2002-06-06"
+],
+[
+"Attila Szalai",
+"1998-01-20"
+],
+[
+"Attila Fiola",
+"1990-02-17"
+],
+[
+"Willi Orbán",
+"1992-11-03"
+],
+[
+"Loïc Négo",
+"1991-01-15"
+],
+[
+"Ádám Nagy",
+"1995-06-17"
+],
+[
+"Martin Ádám",
+"1994-11-06"
+],
+[
+"Dominik Szoboszlai",
+"2000-10-25"
+],
+[
+"Milos Kerkez",
+"2003-11-07"
+],
+[
+"Dénes Dibusz",
+"1990-11-16"
+],
+[
+"András Schäfer",
+"1999-04-13"
+],
+[
+"Bendegúz Bolla",
+"1999-11-22"
+],
+[
+"László Kleinheisler",
+"1994-04-08"
+],
+[
+"Dániel Gazdag",
+"1996-03-02"
+],
+[
+"Callum Styles",
+"2000-03-28"
+],
+[
+"Zsolt Nagy",
+"1993-05-25"
+],
+[
+"Barnabás Varga",
+"1994-10-25"
+],
+[
+"Roland Sallai",
+"1997-05-22"
+],
+[
+"Endre Botka",
+"1994-08-25"
+],
+[
+"Péter Szappanos",
+"1990-11-14"
+],
+[
+"Kevin Csoboth",
+"2000-06-20"
+],
+[
+"Márton Dárdai",
+"2002-02-12"
+],
+[
+"Krisztofer Horváth",
+"2002-01-08"
+],
+[
+"Mihály Kata",
+"2002-04-13"
+]
+],
+"2024|Switzerland": [
+[
+"Yann Sommer",
+"1988-12-17"
+],
+[
+"Leonidas Stergiou",
+"2002-03-03"
+],
+[
+"Silvan Widmer",
+"1993-03-05"
+],
+[
+"Nico Elvedi",
+"1996-09-30"
+],
+[
+"Manuel Akanji",
+"1995-07-19"
+],
+[
+"Denis Zakaria",
+"1996-11-20"
+],
+[
+"Breel Embolo",
+"1997-02-14"
+],
+[
+"Remo Freuler",
+"1992-04-15"
+],
+[
+"Noah Okafor",
+"2000-05-24"
+],
+[
+"Granit Xhaka",
+"1992-09-27"
+],
+[
+"Renato Steffen",
+"1991-11-03"
+],
+[
+"Yvon Mvogo",
+"1994-06-06"
+],
+[
+"Ricardo Rodriguez",
+"1992-08-25"
+],
+[
+"Steven Zuber",
+"1991-08-17"
+],
+[
+"Cédric Zesiger",
+"1998-06-24"
+],
+[
+"Vincent Sierro",
+"1995-10-08"
+],
+[
+"Rubén Vargas",
+"1998-08-05"
+],
+[
+"Kwadwo Duah",
+"1997-02-24"
+],
+[
+"Dan Ndoye",
+"2000-10-25"
+],
+[
+"Michel Aebischer",
+"1997-01-06"
+],
+[
+"Gregor Kobel",
+"1997-12-06"
+],
+[
+"Fabian Schär",
+"1991-12-20"
+],
+[
+"Xherdan Shaqiri",
+"1991-10-10"
+],
+[
+"Ardon Jashari",
+"2002-07-30"
+],
+[
+"Zeki Amdouni",
+"2000-12-04"
+],
+[
+"Fabian Rieder",
+"2002-02-16"
+]
+],
+"2024|Spain": [
+[
+"David Raya",
+"1995-09-15"
+],
+[
+"Dani Carvajal",
+"1992-01-11"
+],
+[
+"Robin Le Normand",
+"1996-11-11"
+],
+[
+"Nacho",
+"1990-01-18"
+],
+[
+"Daniel Vivian",
+"1999-07-05"
+],
+[
+"Mikel Merino",
+"1996-06-22"
+],
+[
+"Álvaro Morata",
+"1992-10-23"
+],
+[
+"Fabián Ruiz",
+"1996-04-03"
+],
+[
+"Joselu",
+"1990-03-27"
+],
+[
+"Dani Olmo",
+"1998-05-07"
+],
+[
+"Ferran Torres",
+"2000-02-29"
+],
+[
+"Álex Grimaldo",
+"1995-09-20"
+],
+[
+"Álex Remiro",
+"1995-03-24"
+],
+[
+"Aymeric Laporte",
+"1994-05-27"
+],
+[
+"Álex Baena",
+"2001-07-20"
+],
+[
+"Rodri",
+"1996-06-22"
+],
+[
+"Nico Williams",
+"2002-07-12"
+],
+[
+"Martín Zubimendi",
+"1999-02-02"
+],
+[
+"Lamine Yamal",
+"2007-07-13"
+],
+[
+"Pedri",
+"2002-11-25"
+],
+[
+"Mikel Oyarzabal",
+"1997-04-21"
+],
+[
+"Jesús Navas",
+"1985-11-21"
+],
+[
+"Unai Simón",
+"1997-06-11"
+],
+[
+"Marc Cucurella",
+"1998-07-22"
+],
+[
+"Fermín López",
+"2003-05-11"
+],
+[
+"Ayoze Pérez",
+"1993-07-29"
+]
+],
+"2024|Croatia": [
+[
+"Dominik Livaković",
+"1995-01-09"
+],
+[
+"Josip Stanišić",
+"2000-04-02"
+],
+[
+"Marin Pongračić",
+"1997-09-11"
+],
+[
+"Joško Gvardiol",
+"2002-01-23"
+],
+[
+"Martin Erlić",
+"1998-01-24"
+],
+[
+"Josip Šutalo",
+"2000-02-28"
+],
+[
+"Lovro Majer",
+"1998-01-17"
+],
+[
+"Mateo Kovačić",
+"1994-05-06"
+],
+[
+"Andrej Kramarić",
+"1991-06-19"
+],
+[
+"Luka Modrić",
+"1985-09-09"
+],
+[
+"Marcelo Brozović",
+"1992-11-16"
+],
+[
+"Nediljko Labrović",
+"1999-10-10"
+],
+[
+"Nikola Vlašić",
+"1997-10-04"
+],
+[
+"Ivan Perišić",
+"1989-02-02"
+],
+[
+"Mario Pašalić",
+"1995-02-09"
+],
+[
+"Ante Budimir",
+"1991-07-22"
+],
+[
+"Bruno Petković",
+"1994-09-16"
+],
+[
+"Luka Ivanušec",
+"1998-11-26"
+],
+[
+"Borna Sosa",
+"1998-01-21"
+],
+[
+"Marko Pjaca",
+"1995-05-06"
+],
+[
+"Domagoj Vida",
+"1989-04-29"
+],
+[
+"Josip Juranović",
+"1995-08-16"
+],
+[
+"Ivica Ivušić",
+"1995-02-01"
+],
+[
+"Marco Pašalić",
+"2000-09-14"
+],
+[
+"Luka Sučić",
+"2002-09-08"
+],
+[
+"Martin Baturina",
+"2003-02-16"
+]
+],
+"2024|Italy": [
+[
+"Gianluigi Donnarumma",
+"1999-02-25"
+],
+[
+"Giovanni Di Lorenzo",
+"1993-08-04"
+],
+[
+"Federico Dimarco",
+"1997-11-10"
+],
+[
+"Alessandro Buongiorno",
+"1999-06-06"
+],
+[
+"Riccardo Calafiori",
+"2002-05-19"
+],
+[
+"Federico Gatti",
+"1998-06-24"
+],
+[
+"Davide Frattesi",
+"1999-09-22"
+],
+[
+"Jorginho",
+"1991-12-20"
+],
+[
+"Gianluca Scamacca",
+"1999-01-01"
+],
+[
+"Lorenzo Pellegrini",
+"1996-06-19"
+],
+[
+"Giacomo Raspadori",
+"2000-02-18"
+],
+[
+"Guglielmo Vicario",
+"1996-10-07"
+],
+[
+"Matteo Darmian",
+"1989-12-02"
+],
+[
+"Federico Chiesa",
+"1997-10-25"
+],
+[
+"Raoul Bellanova",
+"2000-05-17"
+],
+[
+"Bryan Cristante",
+"1995-03-03"
+],
+[
+"Gianluca Mancini",
+"1996-04-17"
+],
+[
+"Nicolò Barella",
+"1997-02-07"
+],
+[
+"Mateo Retegui",
+"1999-04-29"
+],
+[
+"Mattia Zaccagni",
+"1995-06-16"
+],
+[
+"Nicolò Fagioli",
+"2001-02-12"
+],
+[
+"Stephan El Shaarawy",
+"1992-10-27"
+],
+[
+"Alessandro Bastoni",
+"1999-04-13"
+],
+[
+"Andrea Cambiaso",
+"2000-02-20"
+],
+[
+"Michael Folorunsho",
+"1998-02-07"
+],
+[
+"Alex Meret",
+"1997-03-22"
+]
+],
+"2024|Albania": [
+[
+"Etrit Berisha",
+"1989-03-10"
+],
+[
+"Iván Balliu",
+"1992-01-01"
+],
+[
+"Mario Mitaj",
+"2003-08-06"
+],
+[
+"Elseid Hysaj",
+"1994-02-02"
+],
+[
+"Arlind Ajeti",
+"1993-09-25"
+],
+[
+"Berat Djimsiti",
+"1993-02-19"
+],
+[
+"Rey Manaj",
+"1997-02-24"
+],
+[
+"Klaus Gjasula",
+"1989-12-14"
+],
+[
+"Jasir Asani",
+"1995-05-19"
+],
+[
+"Nedim Bajrami",
+"1999-02-28"
+],
+[
+"Armando Broja",
+"2001-09-10"
+],
+[
+"Elhan Kastrati",
+"1997-02-02"
+],
+[
+"Enea Mihaj",
+"1998-07-05"
+],
+[
+"Qazim Laçi",
+"1996-01-19"
+],
+[
+"Taulant Seferi",
+"1996-11-15"
+],
+[
+"Medon Berisha",
+"2003-10-21"
+],
+[
+"Ernest Muçi",
+"2001-03-19"
+],
+[
+"Ardian Ismajli",
+"1996-09-30"
+],
+[
+"Mirlind Daku",
+"1998-01-01"
+],
+[
+"Ylber Ramadani",
+"1996-04-12"
+],
+[
+"Kristjan Asllani",
+"2002-03-09"
+],
+[
+"Amir Abrashi",
+"1990-03-27"
+],
+[
+"Thomas Strakosha",
+"1995-03-19"
+],
+[
+"Marash Kumbulla",
+"2000-02-08"
+],
+[
+"Naser Aliji",
+"1993-12-27"
+],
+[
+"Arbër Hoxha",
+"1998-10-06"
+]
+],
+"2024|Slovenia": [
+[
+"Jan Oblak",
+"1993-01-07"
+],
+[
+"Žan Karničnik",
+"1994-09-18"
+],
+[
+"Jure Balkovec",
+"1994-09-09"
+],
+[
+"Miha Blažič",
+"1993-05-08"
+],
+[
+"Jon Gorenc Stanković",
+"1996-01-14"
+],
+[
+"Jaka Bijol",
+"1999-02-05"
+],
+[
+"Benjamin Verbič",
+"1993-11-27"
+],
+[
+"Sandi Lovrić",
+"1998-03-28"
+],
+[
+"Andraž Šporar",
+"1994-02-27"
+],
+[
+"Timi Max Elšnik",
+"1998-04-29"
+],
+[
+"Benjamin Šeško",
+"2003-05-31"
+],
+[
+"Vid Belec",
+"1990-06-06"
+],
+[
+"Erik Janža",
+"1993-06-21"
+],
+[
+"Jasmin Kurtić",
+"1989-01-10"
+],
+[
+"Tomi Horvat",
+"1999-03-24"
+],
+[
+"Igor Vekić",
+"1998-05-06"
+],
+[
+"Jan Mlakar",
+"1998-10-23"
+],
+[
+"Žan Vipotnik",
+"2002-03-18"
+],
+[
+"Žan Celar",
+"1999-03-14"
+],
+[
+"Petar Stojanović",
+"1995-10-07"
+],
+[
+"Vanja Drkušić",
+"1999-10-30"
+],
+[
+"Adam Gnezda Čerin",
+"1999-07-16"
+],
+[
+"David Brekalo",
+"1998-12-03"
+],
+[
+"Nino Žugelj",
+"2000-05-23"
+],
+[
+"Adrian Zeljković",
+"2002-08-19"
+],
+[
+"Josip Iličić",
+"1988-01-29"
+]
+],
+"2024|Denmark": [
+[
+"Kasper Schmeichel",
+"1986-11-05"
+],
+[
+"Joachim Andersen",
+"1996-05-31"
+],
+[
+"Jannik Vestergaard",
+"1992-08-03"
+],
+[
+"Simon Kjær",
+"1989-03-26"
+],
+[
+"Joakim Mæhle",
+"1997-05-20"
+],
+[
+"Andreas Christensen",
+"1996-04-10"
+],
+[
+"Mathias Jensen",
+"1996-01-01"
+],
+[
+"Thomas Delaney",
+"1991-09-03"
+],
+[
+"Rasmus Højlund",
+"2003-02-04"
+],
+[
+"Christian Eriksen",
+"1992-02-14"
+],
+[
+"Andreas Skov Olsen",
+"1999-12-29"
+],
+[
+"Kasper Dolberg",
+"1997-10-06"
+],
+[
+"Mathias Jørgensen",
+"1990-04-23"
+],
+[
+"Mikkel Damsgaard",
+"2000-07-03"
+],
+[
+"Christian Nørgaard",
+"1994-03-10"
+],
+[
+"Mads Hermansen",
+"2000-07-11"
+],
+[
+"Victor Kristiansen",
+"2002-12-16"
+],
+[
+"Alexander Bah",
+"1997-12-09"
+],
+[
+"Jonas Wind",
+"1999-02-07"
+],
+[
+"Yussuf Poulsen",
+"1994-06-15"
+],
+[
+"Morten Hjulmand",
+"1999-06-25"
+],
+[
+"Frederik Rønnow",
+"1992-08-04"
+],
+[
+"Pierre-Emile Højbjerg",
+"1995-08-05"
+],
+[
+"Anders Dreyer",
+"1998-05-02"
+],
+[
+"Rasmus Kristensen",
+"1997-07-11"
+],
+[
+"Jacob Bruun Larsen",
+"1998-09-19"
+]
+],
+"2024|Serbia": [
+[
+"Predrag Rajković",
+"1995-10-31"
+],
+[
+"Strahinja Pavlović",
+"2001-05-24"
+],
+[
+"Nemanja Stojić",
+"1998-01-15"
+],
+[
+"Nikola Milenković",
+"1997-10-12"
+],
+[
+"Nemanja Maksimović",
+"1995-01-26"
+],
+[
+"Nemanja Gudelj",
+"1991-11-16"
+],
+[
+"Dušan Vlahović",
+"2000-01-28"
+],
+[
+"Luka Jović",
+"1997-12-23"
+],
+[
+"Aleksandar Mitrović",
+"1994-09-16"
+],
+[
+"Dušan Tadić",
+"1988-11-20"
+],
+[
+"Filip Kostić",
+"1992-11-01"
+],
+[
+"Đorđe Petrović",
+"1999-10-08"
+],
+[
+"Miloš Veljković",
+"1995-09-26"
+],
+[
+"Andrija Živković",
+"1996-07-11"
+],
+[
+"Srđan Babić",
+"1996-04-22"
+],
+[
+"Srđan Mijailović",
+"1993-11-10"
+],
+[
+"Ivan Ilić",
+"2001-03-17"
+],
+[
+"Petar Ratkov",
+"2003-08-18"
+],
+[
+"Lazar Samardžić",
+"2002-02-24"
+],
+[
+"Sergej Milinković-Savić",
+"1995-02-27"
+],
+[
+"Mijat Gaćinović",
+"1995-02-08"
+],
+[
+"Saša Lukić",
+"1996-08-13"
+],
+[
+"Vanja Milinković-Savić",
+"1997-02-20"
+],
+[
+"Uroš Spajić",
+"1993-02-13"
+],
+[
+"Filip Mladenović",
+"1991-08-15"
+],
+[
+"Veljko Birmančević",
+"1998-03-05"
+]
+],
+"2024|England": [
+[
+"Jordan Pickford",
+"1994-03-07"
+],
+[
+"Kyle Walker",
+"1990-05-28"
+],
+[
+"Luke Shaw",
+"1995-07-12"
+],
+[
+"Declan Rice",
+"1999-01-14"
+],
+[
+"John Stones",
+"1994-05-28"
+],
+[
+"Marc Guéhi",
+"2000-07-13"
+],
+[
+"Bukayo Saka",
+"2001-09-05"
+],
+[
+"Trent Alexander-Arnold",
+"1998-10-07"
+],
+[
+"Harry Kane",
+"1993-07-28"
+],
+[
+"Jude Bellingham",
+"2003-06-29"
+],
+[
+"Phil Foden",
+"2000-05-28"
+],
+[
+"Kieran Trippier",
+"1990-09-19"
+],
+[
+"Aaron Ramsdale",
+"1998-05-14"
+],
+[
+"Ezri Konsa",
+"1997-10-23"
+],
+[
+"Lewis Dunk",
+"1991-11-21"
+],
+[
+"Conor Gallagher",
+"2000-02-06"
+],
+[
+"Ivan Toney",
+"1996-03-16"
+],
+[
+"Anthony Gordon",
+"2001-02-24"
+],
+[
+"Ollie Watkins",
+"1995-12-30"
+],
+[
+"Jarrod Bowen",
+"1996-12-20"
+],
+[
+"Eberechi Eze",
+"1998-06-29"
+],
+[
+"Joe Gomez",
+"1997-05-23"
+],
+[
+"Dean Henderson",
+"1997-03-12"
+],
+[
+"Cole Palmer",
+"2002-05-06"
+],
+[
+"Adam Wharton",
+"2004-02-06"
+],
+[
+"Kobbie Mainoo",
+"2005-04-19"
+]
+],
+"2024|Poland": [
+[
+"Wojciech Szczęsny",
+"1990-04-18"
+],
+[
+"Bartosz Salamon",
+"1991-05-01"
+],
+[
+"Paweł Dawidowicz",
+"1995-05-20"
+],
+[
+"Sebastian Walukiewicz",
+"2000-04-05"
+],
+[
+"Jan Bednarek",
+"1996-04-12"
+],
+[
+"Jakub Piotrowski",
+"1997-10-04"
+],
+[
+"Karol Świderski",
+"1997-01-23"
+],
+[
+"Jakub Moder",
+"1999-04-07"
+],
+[
+"Robert Lewandowski",
+"1988-08-21"
+],
+[
+"Piotr Zieliński",
+"1994-05-20"
+],
+[
+"Kamil Grosicki",
+"1988-06-08"
+],
+[
+"Łukasz Skorupski",
+"1991-05-05"
+],
+[
+"Taras Romanczuk",
+"1991-11-14"
+],
+[
+"Jakub Kiwior",
+"2000-02-15"
+],
+[
+"Tymoteusz Puchacz",
+"1999-01-23"
+],
+[
+"Adam Buksa",
+"1996-07-12"
+],
+[
+"Damian Szymański",
+"1995-06-16"
+],
+[
+"Bartosz Bereszyński",
+"1992-07-12"
+],
+[
+"Przemysław Frankowski",
+"1995-04-12"
+],
+[
+"Sebastian Szymański",
+"1999-05-10"
+],
+[
+"Nicola Zalewski",
+"2002-01-23"
+],
+[
+"Marcin Bułka",
+"1999-10-04"
+],
+[
+"Krzysztof Piątek",
+"1995-07-01"
+],
+[
+"Bartosz Slisz",
+"1999-03-29"
+],
+[
+"Michał Skóraś",
+"2000-02-15"
+],
+[
+"Kacper Urbański",
+"2004-09-07"
+]
+],
+"2024|Netherlands": [
+[
+"Bart Verbruggen",
+"2002-08-18"
+],
+[
+"Lutsharel Geertruida",
+"2000-07-18"
+],
+[
+"Matthijs de Ligt",
+"1999-08-12"
+],
+[
+"Virgil van Dijk",
+"1991-07-08"
+],
+[
+"Nathan Aké",
+"1995-02-18"
+],
+[
+"Stefan de Vrij",
+"1992-02-05"
+],
+[
+"Xavi Simons",
+"2003-04-21"
+],
+[
+"Georginio Wijnaldum",
+"1990-11-11"
+],
+[
+"Wout Weghorst",
+"1992-08-07"
+],
+[
+"Memphis Depay",
+"1994-02-13"
+],
+[
+"Cody Gakpo",
+"1999-05-07"
+],
+[
+"Jeremie Frimpong",
+"2000-12-10"
+],
+[
+"Justin Bijlow",
+"1998-01-22"
+],
+[
+"Tijjani Reijnders",
+"1998-07-29"
+],
+[
+"Micky van de Ven",
+"2001-04-19"
+],
+[
+"Joey Veerman",
+"1998-11-19"
+],
+[
+"Daley Blind",
+"1990-03-09"
+],
+[
+"Donyell Malen",
+"1999-01-19"
+],
+[
+"Brian Brobbey",
+"2002-02-01"
+],
+[
+"Ian Maatsen",
+"2002-03-10"
+],
+[
+"Joshua Zirkzee",
+"2001-05-22"
+],
+[
+"Denzel Dumfries",
+"1996-04-18"
+],
+[
+"Mark Flekken",
+"1993-06-13"
+],
+[
+"Jerdy Schouten",
+"1997-01-12"
+],
+[
+"Steven Bergwijn",
+"1997-10-08"
+],
+[
+"Ryan Gravenberch",
+"2002-05-16"
+]
+],
+"2024|Austria": [
+[
+"Heinz Lindner",
+"1990-07-17"
+],
+[
+"Maximilian Wöber",
+"1998-02-04"
+],
+[
+"Gernot Trauner",
+"1992-03-25"
+],
+[
+"Kevin Danso",
+"1998-09-19"
+],
+[
+"Stefan Posch",
+"1997-05-14"
+],
+[
+"Nicolas Seiwald",
+"2001-05-04"
+],
+[
+"Marko Arnautović",
+"1989-04-19"
+],
+[
+"Alexander Prass",
+"2001-05-26"
+],
+[
+"Marcel Sabitzer",
+"1994-03-17"
+],
+[
+"Florian Grillitsch",
+"1995-08-07"
+],
+[
+"Michael Gregoritsch",
+"1994-04-18"
+],
+[
+"Niklas Hedl",
+"2001-03-17"
+],
+[
+"Patrick Pentz",
+"1997-01-02"
+],
+[
+"Leopold Querfeld",
+"2003-12-20"
+],
+[
+"Philipp Lienhart",
+"1996-07-11"
+],
+[
+"Phillipp Mwene",
+"1994-01-29"
+],
+[
+"Florian Kainz",
+"1992-10-24"
+],
+[
+"Romano Schmid",
+"2000-01-27"
+],
+[
+"Christoph Baumgartner",
+"1999-08-01"
+],
+[
+"Konrad Laimer",
+"1997-05-27"
+],
+[
+"Flavius Daniliuc",
+"2001-04-27"
+],
+[
+"Matthias Seidl",
+"2001-01-24"
+],
+[
+"Patrick Wimmer",
+"2001-05-30"
+],
+[
+"Andreas Weimann",
+"1991-08-05"
+],
+[
+"Maximilian Entrup",
+"1997-07-25"
+],
+[
+"Marco Grüll",
+"1998-07-06"
+]
+],
+"2024|France": [
+[
+"Brice Samba",
+"1994-04-25"
+],
+[
+"Benjamin Pavard",
+"1996-03-28"
+],
+[
+"Ferland Mendy",
+"1995-06-08"
+],
+[
+"Dayot Upamecano",
+"1998-10-27"
+],
+[
+"Jules Koundé",
+"1998-11-12"
+],
+[
+"Eduardo Camavinga",
+"2002-11-10"
+],
+[
+"Antoine Griezmann",
+"1991-03-21"
+],
+[
+"Aurélien Tchouaméni",
+"2000-01-27"
+],
+[
+"Olivier Giroud",
+"1986-09-30"
+],
+[
+"Kylian Mbappé",
+"1998-12-20"
+],
+[
+"Ousmane Dembélé",
+"1997-05-15"
+],
+[
+"Randal Kolo Muani",
+"1998-12-05"
+],
+[
+"N'Golo Kanté",
+"1991-03-29"
+],
+[
+"Adrien Rabiot",
+"1995-04-03"
+],
+[
+"Marcus Thuram",
+"1997-08-06"
+],
+[
+"Mike Maignan",
+"1995-07-03"
+],
+[
+"William Saliba",
+"2001-03-24"
+],
+[
+"Warren Zaïre-Emery",
+"2006-03-08"
+],
+[
+"Youssouf Fofana",
+"1999-01-10"
+],
+[
+"Kingsley Coman",
+"1996-06-13"
+],
+[
+"Jonathan Clauss",
+"1992-09-25"
+],
+[
+"Théo Hernandez",
+"1997-10-06"
+],
+[
+"Alphonse Areola",
+"1993-02-27"
+],
+[
+"Ibrahima Konaté",
+"1999-05-25"
+],
+[
+"Bradley Barcola",
+"2002-09-02"
+]
+],
+"2024|Belgium": [
+[
+"Koen Casteels",
+"1992-06-25"
+],
+[
+"Zeno Debast",
+"2003-10-24"
+],
+[
+"Arthur Theate",
+"2000-05-25"
+],
+[
+"Wout Faes",
+"1998-04-03"
+],
+[
+"Jan Vertonghen",
+"1987-04-24"
+],
+[
+"Axel Witsel",
+"1989-01-12"
+],
+[
+"Kevin De Bruyne",
+"1991-06-28"
+],
+[
+"Youri Tielemans",
+"1997-05-07"
+],
+[
+"Leandro Trossard",
+"1994-12-04"
+],
+[
+"Romelu Lukaku",
+"1993-05-13"
+],
+[
+"Yannick Carrasco",
+"1993-09-04"
+],
+[
+"Thomas Kaminski",
+"1992-10-23"
+],
+[
+"Matz Sels",
+"1992-02-26"
+],
+[
+"Dodi Lukebakio",
+"1997-09-24"
+],
+[
+"Thomas Meunier",
+"1991-09-12"
+],
+[
+"Aster Vranckx",
+"2002-10-04"
+],
+[
+"Charles De Ketelaere",
+"2001-03-10"
+],
+[
+"Orel Mangala",
+"1998-03-18"
+],
+[
+"Johan Bakayoko",
+"2003-04-20"
+],
+[
+"Loïs Openda",
+"2000-02-16"
+],
+[
+"Timothy Castagne",
+"1995-12-05"
+],
+[
+"Jérémy Doku",
+"2002-05-27"
+],
+[
+"Arthur Vermeeren",
+"2005-02-07"
+],
+[
+"Amadou Onana",
+"2001-08-16"
+],
+[
+"Maxim De Cuyper",
+"2000-12-22"
+]
+],
+"2024|Slovakia": [
+[
+"Martin Dúbravka",
+"1989-01-15"
+],
+[
+"Peter Pekarík",
+"1986-10-30"
+],
+[
+"Denis Vavro",
+"1996-04-10"
+],
+[
+"Adam Obert",
+"2002-08-23"
+],
+[
+"Tomáš Rigo",
+"2002-07-03"
+],
+[
+"Norbert Gyömbér",
+"1992-07-03"
+],
+[
+"Tomáš Suslov",
+"2002-06-07"
+],
+[
+"Ondrej Duda",
+"1994-12-05"
+],
+[
+"Róbert Boženík",
+"1999-11-18"
+],
+[
+"Ľubomír Tupta",
+"1998-03-27"
+],
+[
+"László Bénes",
+"1997-09-09"
+],
+[
+"Marek Rodák",
+"1996-12-13"
+],
+[
+"Patrik Hrošovský",
+"1992-04-22"
+],
+[
+"Milan Škriniar",
+"1995-02-11"
+],
+[
+"Vernon De Marco",
+"1992-11-18"
+],
+[
+"Dávid Hancko",
+"1997-12-13"
+],
+[
+"Lukáš Haraslín",
+"1996-05-26"
+],
+[
+"David Strelec",
+"2001-04-04"
+],
+[
+"Juraj Kucka",
+"1987-02-26"
+],
+[
+"Dávid Ďuriš",
+"1999-03-22"
+],
+[
+"Matúš Bero",
+"1995-09-06"
+],
+[
+"Stanislav Lobotka",
+"1994-11-25"
+],
+[
+"Henrich Ravas",
+"1997-08-16"
+],
+[
+"Leo Sauer",
+"2005-12-16"
+],
+[
+"Sebastian Kóša",
+"2003-09-13"
+],
+[
+"Ivan Schranz",
+"1993-09-13"
+]
+],
+"2024|Romania": [
+[
+"Florin Niță",
+"1987-07-03"
+],
+[
+"Andrei Rațiu",
+"1998-06-20"
+],
+[
+"Radu Drăgușin",
+"2002-02-03"
+],
+[
+"Adrian Rus",
+"1996-03-18"
+],
+[
+"Ionuț Nedelcearu",
+"1996-04-25"
+],
+[
+"Marius Marin",
+"1998-08-30"
+],
+[
+"Denis Alibec",
+"1991-01-05"
+],
+[
+"Alexandru Cicâldău",
+"1997-07-08"
+],
+[
+"George Pușcaș",
+"1996-04-08"
+],
+[
+"Ianis Hagi",
+"1998-10-22"
+],
+[
+"Nicușor Bancu",
+"1992-09-18"
+],
+[
+"Horațiu Moldovan",
+"1998-01-20"
+],
+[
+"Valentin Mihăilă",
+"2000-02-02"
+],
+[
+"Darius Olaru",
+"1998-03-03"
+],
+[
+"Andrei Burcă",
+"1993-04-15"
+],
+[
+"Ștefan Târnovanu",
+"2000-05-09"
+],
+[
+"Florinel Coman",
+"1998-04-10"
+],
+[
+"Răzvan Marin",
+"1996-05-23"
+],
+[
+"Denis Drăguș",
+"1999-07-06"
+],
+[
+"Dennis Man",
+"1998-08-26"
+],
+[
+"Nicolae Stanciu",
+"1993-05-07"
+],
+[
+"Vasile Mogoș",
+"1992-10-31"
+],
+[
+"Deian Sorescu",
+"1997-08-29"
+],
+[
+"Bogdan Racovițan",
+"2000-06-06"
+],
+[
+"Daniel Bîrligea",
+"2000-04-19"
+],
+[
+"Adrian Șut",
+"1999-04-30"
+]
+],
+"2024|Ukraine": [
+[
+"Heorhiy Bushchan",
+"1994-05-31"
+],
+[
+"Yukhym Konoplya",
+"1999-08-26"
+],
+[
+"Oleksandr Svatok",
+"1994-09-27"
+],
+[
+"Maksym Talovierov",
+"2000-06-28"
+],
+[
+"Serhiy Sydorchuk",
+"1991-05-02"
+],
+[
+"Taras Stepanenko",
+"1989-08-08"
+],
+[
+"Andriy Yarmolenko",
+"1989-10-23"
+],
+[
+"Ruslan Malinovskyi",
+"1993-05-04"
+],
+[
+"Roman Yaremchuk",
+"1995-11-27"
+],
+[
+"Mykhailo Mudryk",
+"2001-01-05"
+],
+[
+"Artem Dovbyk",
+"1997-06-21"
+],
+[
+"Anatoliy Trubin",
+"2001-08-01"
+],
+[
+"Illia Zabarnyi",
+"2002-09-01"
+],
+[
+"Heorhiy Sudakov",
+"2002-09-01"
+],
+[
+"Viktor Tsyhankov",
+"1997-11-15"
+],
+[
+"Vitaliy Mykolenko",
+"1999-05-29"
+],
+[
+"Oleksandr Zinchenko",
+"1996-12-15"
+],
+[
+"Volodymyr Brazhko",
+"2002-01-23"
+],
+[
+"Mykola Shaparenko",
+"1998-10-04"
+],
+[
+"Oleksandr Zubkov",
+"1996-08-03"
+],
+[
+"Valeriy Bondar",
+"1999-02-27"
+],
+[
+"Mykola Matviyenko",
+"1996-05-02"
+],
+[
+"Andriy Lunin",
+"1999-02-11"
+],
+[
+"Oleksandr Tymchyk",
+"1997-01-20"
+],
+[
+"Vladyslav Vanat",
+"2002-01-04"
+],
+[
+"Bohdan Mykhaylichenko",
+"1997-03-21"
+]
+],
+"2024|Turkey": [
+[
+"Mert Günok",
+"1989-03-01"
+],
+[
+"Zeki Çelik",
+"1997-02-17"
+],
+[
+"Merih Demiral",
+"1998-03-05"
+],
+[
+"Samet Akaydin",
+"1994-03-13"
+],
+[
+"Okay Yokuşlu",
+"1994-03-09"
+],
+[
+"Orkun Kökçü",
+"2000-12-29"
+],
+[
+"Kerem Aktürkoğlu",
+"1998-10-21"
+],
+[
+"Arda Güler",
+"2005-02-25"
+],
+[
+"Cenk Tosun",
+"1991-06-07"
+],
+[
+"Hakan Çalhanoğlu",
+"1994-02-08"
+],
+[
+"Yusuf Yazıcı",
+"1997-01-29"
+],
+[
+"Altay Bayındır",
+"1998-04-14"
+],
+[
+"Ahmetcan Kaplan",
+"2003-01-16"
+],
+[
+"Abdülkerim Bardakcı",
+"1994-09-07"
+],
+[
+"Salih Özcan",
+"1998-01-11"
+],
+[
+"İsmail Yüksek",
+"1999-01-26"
+],
+[
+"İrfan Can Kahveci",
+"1995-07-15"
+],
+[
+"Mert Müldür",
+"1999-04-03"
+],
+[
+"Kenan Yıldız",
+"2005-05-04"
+],
+[
+"Ferdi Kadıoğlu",
+"1999-10-07"
+],
+[
+"Barış Alper Yılmaz",
+"2000-05-23"
+],
+[
+"Kaan Ayhan",
+"1994-11-10"
+],
+[
+"Uğurcan Çakır",
+"1996-04-05"
+],
+[
+"Semih Kılıçsoy",
+"2005-08-15"
+],
+[
+"Yunus Akgün",
+"2000-07-07"
+],
+[
+"Bertuğ Yıldırım",
+"2002-01-12"
+]
+],
+"2024|Georgia": [
+[
+"Giorgi Loria",
+"1986-01-27"
+],
+[
+"Otar Kakabadze",
+"1995-06-27"
+],
+[
+"Lasha Dvali",
+"1995-05-14"
+],
+[
+"Guram Kashia",
+"1987-07-04"
+],
+[
+"Solomon Kvirkvelia",
+"1992-02-06"
+],
+[
+"Giorgi Kochorashvili",
+"1999-06-29"
+],
+[
+"Khvicha Kvaratskhelia",
+"2001-02-12"
+],
+[
+"Budu Zivzivadze",
+"1994-03-10"
+],
+[
+"Zuriko Davitashvili",
+"2001-02-15"
+],
+[
+"Giorgi Chakvetadze",
+"1999-08-29"
+],
+[
+"Giorgi Kvilitaia",
+"1993-10-01"
+],
+[
+"Luka Gugeshashvili",
+"1999-04-29"
+],
+[
+"Giorgi Gocholeishvili",
+"2001-02-14"
+],
+[
+"Luka Lochoshvili",
+"1998-05-29"
+],
+[
+"Giorgi Gvelesiani",
+"1991-05-05"
+],
+[
+"Nika Kvekveskiri",
+"1992-05-29"
+],
+[
+"Otar Kiteishvili",
+"1996-03-26"
+],
+[
+"Sandro Altunashvili",
+"1997-05-19"
+],
+[
+"Levan Shengelia",
+"1995-10-27"
+],
+[
+"Anzor Mekvabishvili",
+"2001-06-05"
+],
+[
+"Giorgi Tsitaishvili",
+"2000-11-18"
+],
+[
+"Georges Mikautadze",
+"2000-10-31"
+],
+[
+"Saba Lobzhanidze",
+"1994-12-18"
+],
+[
+"Jemal Tabidze",
+"1996-03-18"
+],
+[
+"Giorgi Mamardashvili",
+"2000-09-29"
+],
+[
+"Gabriel Sigua",
+"2005-06-30"
+]
+],
+"2024|Portugal": [
+[
+"Rui Patrício",
+"1988-02-15"
+],
+[
+"Nélson Semedo",
+"1993-11-16"
+],
+[
+"Pepe",
+"1983-02-26"
+],
+[
+"Rúben Dias",
+"1997-05-14"
+],
+[
+"Diogo Dalot",
+"1999-03-18"
+],
+[
+"João Palhinha",
+"1995-07-09"
+],
+[
+"Cristiano Ronaldo",
+"1985-02-05"
+],
+[
+"Bruno Fernandes",
+"1994-09-08"
+],
+[
+"Gonçalo Ramos",
+"2001-06-20"
+],
+[
+"Bernardo Silva",
+"1994-08-10"
+],
+[
+"João Félix",
+"1999-11-10"
+],
+[
+"José Sá",
+"1993-01-17"
+],
+[
+"Danilo Pereira",
+"1991-09-09"
+],
+[
+"Gonçalo Inácio",
+"2001-08-25"
+],
+[
+"João Neves",
+"2004-09-27"
+],
+[
+"Matheus Nunes",
+"1998-08-27"
+],
+[
+"Rafael Leão",
+"1999-06-10"
+],
+[
+"Rúben Neves",
+"1997-03-13"
+],
+[
+"Nuno Mendes",
+"2002-06-19"
+],
+[
+"João Cancelo",
+"1994-05-27"
+],
+[
+"Diogo Jota",
+"1996-12-04"
+],
+[
+"Diogo Costa",
+"1999-09-19"
+],
+[
+"Vitinha",
+"2000-02-13"
+],
+[
+"António Silva",
+"2003-10-30"
+],
+[
+"Pedro Neto",
+"2000-03-09"
+],
+[
+"Francisco Conceição",
+"2002-12-14"
+]
+],
+"2024|Czech Republic": [
+[
+"Jindřich Staněk",
+"1996-04-27"
+],
+[
+"David Zima",
+"2000-11-08"
+],
+[
+"Tomáš Holeš",
+"1993-03-31"
+],
+[
+"Robin Hranáč",
+"2000-01-29"
+],
+[
+"Vladimír Coufal",
+"1992-08-22"
+],
+[
+"Martin Vitík",
+"2003-01-21"
+],
+[
+"Antonín Barák",
+"1994-12-03"
+],
+[
+"Petr Ševčík",
+"1994-05-04"
+],
+[
+"Adam Hložek",
+"2002-07-25"
+],
+[
+"Patrik Schick",
+"1996-01-24"
+],
+[
+"Jan Kuchta",
+"1997-01-08"
+],
+[
+"David Douděra",
+"1998-05-31"
+],
+[
+"Mojmír Chytil",
+"1999-04-29"
+],
+[
+"Lukáš Provod",
+"1996-10-23"
+],
+[
+"David Jurásek",
+"2000-08-07"
+],
+[
+"Matěj Kovář",
+"2000-05-17"
+],
+[
+"Václav Černý",
+"1997-10-17"
+],
+[
+"Ladislav Krejčí",
+"1999-04-20"
+],
+[
+"Tomáš Chorý",
+"1995-01-26"
+],
+[
+"Ondřej Lingr",
+"1998-10-07"
+],
+[
+"Lukáš Červ",
+"2001-04-10"
+],
+[
+"Tomáš Souček",
+"1995-02-27"
+],
+[
+"Vítězslav Jaroš",
+"2001-07-23"
+],
+[
+"Tomáš Vlček",
+"2001-02-28"
+],
+[
+"Pavel Šulc",
+"2000-12-29"
+],
+[
+"Matěj Jurásek",
+"2003-08-30"
+]
+]
+}
+}

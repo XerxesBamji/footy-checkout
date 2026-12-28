@@ -56,6 +56,8 @@ for l in STAYS.split('\n'):
     nm,z=l.split('|')
     for e in z.split(';'):
         k,a,b_=e.split(':');put(hand[nm],tid[k],(day(a+'-01'),(pd.Timestamp(b_+'-01')+pd.offsets.MonthEnd()).toordinal()))
+for i,t,(lo,hi) in WSTAY: put(i,t,(day(f'{lo}-07-01'),day(f'{hi}-06-30')) if hi>lo else (day(f'{lo}-01-01'),day(f'{lo}-12-31')))
+hand={**WHAND,**hand}
 GROUPS=collections.defaultdict(dict)
 # STARS come first, then everyone well known by the numbers: a long Premier League, Champions League or England career
 got=lambda v,c:sum(r[2] for r in v['rows'] if r[0]==c and r[2]>0)
@@ -68,10 +70,16 @@ for nm in STARS:
 
 for (y,n_),x in SQUAD.items():
     if y>=1990: GROUPS['wcy'].setdefault(str(y),set()).update(x);GROUPS['wcn'].setdefault(n_.replace('West Germany','Germany'),set()).update(x)
+for (y,n_),x in EURO.items(): GROUPS['eury'].setdefault(str(y),set()).update(x);GROUPS['eurn'].setdefault(n_,set()).update(x)
+GROUPS['eurn']={k:v for k,v in GROUPS['eurn'].items() if len(v)>=60}
+GROUPS['award']=AWARD
 for nm in STARS:
-    i=hand.get(nm) or find(nm);x=set().union(*[x for x in SQUAD.values() if i in x])-{i}
+    i=hand.get(nm) or find(nm);x=set().union(*[x for x in [*SQUAD.values(),*EURO.values()] if i in x])-{i}
     if len(x)>=40: GROUPS['wcmate'][P[i]['nm']]=x
 GROUPS['wcn']={k:v for k,v in GROUPS['wcn'].items() if len(v)>=60}
+EURWIN={1996:'Germany',2000:'France',2004:'Greece',2008:'Spain',2012:'Spain',2016:'Portugal',2020:'Italy',2024:'Spain'}
+assert all(EURO[k] for k in EURWIN.items())
+GROUPS['won']['Euros']=set().union(*[EURO[k] for k in EURWIN.items()])
 GROUPS['won']['World Cup']=set().union(*[SQUAD[k] for k in WCWIN.items()])
 
 # Managers' spells: club:from:to. Players count if they played for the club that season and were there under them.
@@ -166,6 +174,7 @@ own={hand[a[0]]:a[1:] for a in (l.split('|') for l in SELF.split('\n'))}
 CITY={'Lisboa':'Lisbon','Newcastle upon Tyne':'Newcastle'}
 CITIES={'London','Manchester','Liverpool','Birmingham','Dublin','Glasgow','Paris','Amsterdam','Madrid','São Paulo','Rio de Janeiro','Buenos Aires','Lisboa','Rotterdam','Leeds','Sheffield','Nottingham','Marseille','Barcelona','Montevideo','Lagos'}
 facts={i:(str(a).split(' - ')[-1],b_,h_ if h_==h_ else 0,z) for i,a,b_,h_,z in pr[['player_id','position','foot','height','place_of_birth']].itertuples(index=False) if i in P}
+facts.update(WFACT)
 for i,(a,b_,h_,z) in own.items(): facts[i]=(a,b_,float(h_ or 0),z)
 POS={'Goalkeeper':'goalkeepers','Centre-Back':'centre-backs','Left-Back':'left-backs','Right-Back':'right-backs','Defensive Midfield':'defensive midfielders','Attacking Midfield':'attacking midfielders','Centre-Forward':'strikers','Left Winger':'wingers','Right Winger':'wingers'}
 for i,(a,b_,h_,z) in facts.items():

@@ -13,3 +13,5 @@ R=https://raw.githubusercontent.com/martj42/international_results/master
 curl -fL $R/results.csv -o res.csv; curl -fL $R/goalscorers.csv -o gs.csv
 W=https://raw.githubusercontent.com/jfjelstul/worldcup/master/data-csv
 curl -fL $W/squads.csv -o wc_squads.csv; curl -fL $W/player_appearances.csv -o wc_apps.csv; curl -fL $W/players.csv -o wc_players.csv
+# player infoboxes from Wikipedia, for players the first source lacks
+python3 ../wiki_players.py

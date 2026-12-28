@@ -43,6 +43,8 @@ def find(name,nat=None,comp=None):
 def add(name,nat,rows,yr=0):
     new[0]-=1;P[new[0]]=dict(nm=name,nat=nat,yr=yr,rows=rows);idx[f(name)].append(new[0]);return new[0]
 exec(open(HERE/'extra.py').read())
+exec(open(HERE/'missing.py').read())
+exec(open(HERE/'worldcup.py').read())
 # tournaments
 r=pd.read_csv(D+'res.csv').drop_duplicates(['date','home_team','away_team']);s=pd.read_csv(D+'gs.csv').merge(r[['date','home_team','away_team','tournament']],on=['date','home_team','away_team'])
 s=s[s.own_goal.astype(str).str.upper()!='TRUE'];hit=miss=0
@@ -53,7 +55,6 @@ for t,c in [('FIFA World Cup','WC'),('UEFA Euro','EU')]:
         else: hit+=1
         P[i]['rows'].append([c,'',-1,int(k),-1])
 print('tournament scorers matched',hit,'added',miss)
-exec(open(HERE/'worldcup.py').read())
 exec(open(HERE/'groups.py').read())
 clubs=sorted({r[1] for v in P.values() for r in v['rows']});ci={c:i for i,c in enumerate(clubs)}
 L=[]
