@@ -95,23 +95,35 @@ o+='<clipPath id="bc"><circle r="40"/></clipPath><circle r="40" fill="#fff"/><g 
 // ---- categories
 const COMP={PL:'Premier League',CH:'Championship',L1:'League One',L2:'League Two',ENG:'English top four divisions',SP:'Scottish Premiership',LL:'La Liga',SA:'Serie A',BL:'Bundesliga',FR:'Ligue 1',NL:'Eredivisie',PT:'Primeira Liga',TOP5:'Top five leagues',CL:'Champions League',EL:'Europa League and UEFA Cup',EC:'Conference League',IN:'International',WC:'World Cup',EU:'Euros'};
 const GROUP={ENG:['PL','CH','L1','L2'],TOP5:['PL','LL','SA','BL','FR']};
-const STAT={a:'appearances',g:'goals',s:'assists',gs:'goals and assists'};
+const STAT={a:'appearances',g:'goals',s:'assists',gs:'goals and assists',y:'yellow cards',u:'appearances off the bench',k:'clean sheets',p:'penalties scored'};
 const NOCLUB=['IN','WC','EU'];
 const c=(stat,comp,club='',nat='')=>({stat,comp,club,nat});
 const short=k=>k.replace(/ (FC|AFC)$/,'').replace(/^AFC /,'');
-const title=k=>{const s=k.comp=='IN'?(k.stat=='a'?'caps':'goals'):STAT[k.stat];if(k.comp=='IN')return (k.nat||'International')+' '+s;return (k.club?short(k.club)+', ':'')+COMP[k.comp]+' '+s+(k.nat?', '+k.nat+' players':'')+(k.mate?', club teammates of '+k.mate:'')+(k.also?', players who also played for '+short(k.also):'')};
-const key=k=>[k.stat,k.comp,k.club,k.nat].join('|')+(k.mate?'|with '+k.mate:'')+(k.also?'|also '+k.also:'');
+// a category can also be narrowed to a group of players: by is the kind of group, who is which one
+const BY={mate:w=>'club teammates of '+w,also:w=>'players who also played for '+short(w),boss:w=>'players managed by '+w,won:w=>w+' winners',pos:w=>w,city:w=>'players born in '+w,many:w=>'players with '+w,cost:w=>'players who once cost '+w,first:w=>'players called '+w,init:w=>'players whose first name starts with '+w,born:w=>'players born in '+w,area:w=>w+' players',lg:w=>'players who also played in '+(['LL','SA','FR'].includes(w)?'':'the ')+COMP[w],caps:w=>'players with '+w+' or more caps'};
+const grp=k=>k.by?[k.by,k.who]:k.mate?['mate',k.mate]:k.also?['also',k.also]:null;
+const title=k=>{const b=grp(k),t=b?', '+BY[b[0]](b[1]):'';if(k.stat=='f')return (k.club?'Fee '+short(k.club)+' paid':'Biggest transfer fee')+' in € millions'+(k.nat?', '+k.nat+' players':'')+t;
+if(k.comp=='IN')return (k.nat||'International')+' '+(k.stat=='a'?'caps':'goals')+t;return (k.club?short(k.club)+', ':'')+COMP[k.comp]+' '+STAT[k.stat]+(k.era?(k.era[0]=='s'?' ':' in ')+k.era:'')+(k.nat?', '+k.nat+' players':'')+t};
+const key=k=>{const b=grp(k);return[k.stat,k.comp,k.club,k.nat].join('|')+(k.era?'|'+k.era:'')+(b?'|'+({mate:'with'}[b[0]]||b[0])+' '+b[1]:'')};
 const allowed=(s,cm)=>['WC','EU'].includes(cm)?s=='g':cm=='IN'?s=='a'||s=='g':true;
 // ---- data
-let P=[],CL=[],MATES={},pool=new Map();
-const values=k=>{const m=new Map(),cs=GROUP[k.comp]||[k.comp],ci=k.club?CL.indexOf(k.club):-1,ms=k.mate&&new Set(MATES[k.mate]),al=k.also&&CL.indexOf(k.also);
-P.forEach((p,i)=>{if((k.nat&&p.nat!=k.nat)||(ms&&!ms.has(i)))return;if(k.also){let h=0;for(let j=4;j<p.r.length;j+=5)if(p.r[j]==al)h=1;if(!h)return}let v=0,ok=0;for(let j=3;j<p.r.length;j+=5){const r=p.r;if(!cs.includes(r[j])||(k.club&&r[j+1]!=ci))continue;const x=k.stat=='a'?r[j+2]:k.stat=='g'?r[j+3]:k.stat=='s'?r[j+4]:r[j+4]<0?-1:r[j+3]+r[j+4];if(x>0){v+=x;ok=1}}if(ok)m.set(i,v)});
+let P=[],CL=[],GROUPS={},TABLES={},pool=new Map();
+const AREA={African:'Algeria,Angola,Benin,Burkina Faso,Burundi,Cameroon,Cape Verde,Central African Republic,Chad,Comoros,Congo,DR Congo,Egypt,Equatorial Guinea,Eritrea,Ethiopia,Gabon,Ghana,Guinea,Guinea-Bissau,Ivory Coast,Kenya,Liberia,Libya,Madagascar,Malawi,Mali,Mauritania,Mauritius,Morocco,Mozambique,Namibia,Niger,Nigeria,Rwanda,Senegal,Seychelles,Sierra Leone,Somalia,South Africa,South Sudan,Sudan,Sao Tome and Principe,São Tomé and Príncipe,Tanzania,The Gambia,Gambia,Togo,Tunisia,Uganda,Zambia,Zimbabwe','South American':'Argentina,Bolivia,Brazil,Chile,Colombia,Ecuador,Paraguay,Peru,Uruguay,Venezuela',Scandinavian:'Sweden,Norway,Denmark'};
+const has=(p,f)=>{for(let j=3;j<p.r.length;j+=5)if(f(p.r[j],p.r[j+1],p.r[j+2]))return true;return false};
+// the test for a group: takes a player and their position in P
+const member=(by,w)=>{if(GROUPS[by]){const s=new Set(GROUPS[by][w]);return(p,i)=>s.has(i)}
+if(by=='also'){const c=CL.indexOf(w);return p=>has(p,(m,x)=>x==c)}if(by=='lg')return p=>has(p,m=>m==w);if(by=='caps')return p=>has(p,(m,x,a)=>m=='IN'&&a>=w);
+if(by=='first'){const f=fold(w);return p=>p.t.length>1&&p.t[0]==f}if(by=='init'){const f=fold(w);return p=>p.f[0]==f}if(by=='born')return p=>p.y==w;if(by=='area'){const a=AREA[w].split(',');return p=>a.includes(p.nat)}return()=>false};
+const values=k=>{const m=new Map(),b=grp(k),inG=b&&member(...b),ok1=(p,i)=>(!k.nat||p.nat==k.nat)&&(!inG||inG(p,i)),tk=k.stat=='f'?'f|'+(k.club?'|'+k.club:''):k.stat+'|'+k.comp+(k.era?'|'+k.era:'');
+if(k.era||'yukpf'.includes(k.stat)){const t=TABLES[tk]||[];for(let j=0;j<t.length;j+=2)if(P[t[j]]&&ok1(P[t[j]],t[j]))m.set(t[j],t[j+1])}
+else{const cs=GROUP[k.comp]||[k.comp],ci=k.club?CL.indexOf(k.club):-1;
+P.forEach((p,i)=>{if(!ok1(p,i))return;let v=0,ok=0;for(let j=3;j<p.r.length;j+=5){const r=p.r;if(!cs.includes(r[j])||(k.club&&r[j+1]!=ci))continue;const x=k.stat=='a'?r[j+2]:k.stat=='g'?r[j+3]:k.stat=='s'?r[j+4]:r[j+4]<0?-1:r[j+3]+r[j+4];if(x>0){v+=x;ok=1}}if(ok)m.set(i,v)})}
 for(const[n,f]of Object.entries(D.fixes[key(k)]||{})){let i=P.findIndex(p=>p.id==n);if(i<0){i=P.length;P.push(mk([f.n,'added by you',0]));}m.set(i,f.v)}return m};
 const mk=r=>{const f=fold(r[0]);return{n:r[0],nat:r[1],y:r[2],r,f,t:f.split(' '),id:f+'|'+r[1]+'|'+r[2]}};
 // ---- saved state
 const KEY='footy-checkout-1';
-const D={set:{names:[{n:'Player 1'},{n:'Player 2'}],start:501,fin:'ten',cap:1,bogey:0,timer:0,legs:1,random:1},mine:[],fixes:{},game:null,recent:[]};
-const take=o=>{if(o&&o.set){if(!o.set.random)o.set.start=501;o.set.random=1;Object.assign(D.set,o.set);D.mine=o.mine||[];D.fixes=o.fixes||{};D.game=o.game||null;D.recent=o.recent||[]}};
+const D={set:{names:[{n:'Player 1'},{n:'Player 2'}],start:501,fin:'ten',cap:1,bogey:0,timer:0,legs:1,random:1},mine:[],fixes:{},game:null,recent:[],kinds:[]};
+const take=o=>{if(o&&o.set){if(!o.set.random)o.set.start=501;o.set.random=1;Object.assign(D.set,o.set);D.mine=o.mine||[];D.fixes=o.fixes||{};D.game=o.game||null;D.recent=o.recent||[];D.kinds=o.kinds||[]}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
 window.claude?.hot?.snapshot?.(()=>JSON.parse(JSON.stringify(D)));
 // ---- setup screen
@@ -124,21 +136,28 @@ const drawHome=()=>{$('start').disabled=!ready;$('cinfo').hidden=!!ready;$('resu
 $('names').innerHTML=D.set.names.map((p,i)=>`<div>${p.cpu?`<select id="n${i}" aria-label="Computer level" style="flex:1">${[1,2,3].map(l=>`<option value="${l}" ${p.cpu==l?'selected':''}>Computer, ${['easy','medium','hard'][l-1]}</option>`).join('')}</select>`:`<input id="n${i}" maxlength="16" value="${esc(p.n)}" aria-label="Player ${i+1} name">`}${D.set.names.length>1?`<button data-x="${i}" aria-label="Remove player ${i+1}">Remove</button>`:''}</div>`).join('');
 $('addp').hidden=D.set.names.length>5;$('addc').hidden=D.set.names.length>5||D.set.names.some(p=>p.cpu);
 $('opts').innerHTML=[['start','Start on',[[51,51],[101,101],[301,301],[501,501],[701,701]]],['fin','Finish',[['ten','0 to −10'],['zero','Exactly 0']]],['cap','Numbers over 180',[[1,'Bust'],[0,'Allowed']]],['bogey','Scores you can’t throw with three darts',[[1,'Bust'],[0,'Allowed']]],['timer','Time per turn',[[0,'None'],[15,'15 s'],[30,'30 s'],[60,'60 s']]],['legs','First to',[[1,'1 leg'],[2,'2'],[3,'3'],[5,'5']]]].map(([f,l,o])=>`<div><div class="l">${l}</div><div class="seg">${o.map(([v,t])=>`<button data-o="${f}" data-v="${v}" aria-pressed="${D.set[f]==v}">${t}</button>`).join('')}</div></div>`).join('')};
-// ---- the question: builds a fresh category from any league, club, country, famous teammate and stat, skipping the last 60 it gave
+// ---- the question: picks a kind of question, not one of the last six, then fills it in at random, skipping the last 60 it gave
 const any=a=>a[Math.random()*a.length|0],odds=o=>{let x=Math.random()*Object.values(o).reduce((a,b)=>a+b);for(const k in o)if((x-=o[k])<0)return k;return Object.keys(o)[0]};
 let tally=null;const HOME='England,Scotland,Wales,Republic of Ireland,Northern Ireland,France,Germany,Spain,Italy,Portugal,Netherlands,Belgium,Croatia,Denmark,Sweden,Norway,Poland,Turkey,Brazil,Argentina,Uruguay,Colombia,Mexico,United States,Ivory Coast,Nigeria,Ghana,Senegal,Cameroon,Morocco,Japan,South Korea,Australia'.split(',');
-const count=()=>{const t={club:{},nat:{}};for(const p of P){const seen=new Set;for(let j=3;j<p.r.length;j+=5){const m=p.r[j],n=CL[p.r[j+1]];if(n)(t.club[m]??={})[n]=(t.club[m][n]||0)+1;if(!seen.has(m)){seen.add(m);(t.nat[m]??={})[p.nat]=(t.nat[m][p.nat]||0)+1}}}return t};
-const surprise=()=>{tally??=count();const over=(o,n)=>Object.keys(o||{}).filter(k=>k&&o[k]>=n),big=k=>(tally.club.CL[k]||0)>=45;let k;
-for(let t=0;t<150;t++){const kind=odds({club:34,nat:20,mate:14,also:12,euro:8,country:7,league:5});
+const count=()=>{const t={club:{},nat:{},first:{}};for(const p of P){const seen=new Set;if(p.t.length>1&&has(p,m=>m=='PL')){const f=p.n.split(' ')[0];if(!f.includes('-'))t.first[f]=(t.first[f]||0)+1}for(let j=3;j<p.r.length;j+=5){const m=p.r[j],n=CL[p.r[j+1]];if(n)(t.club[m]??={})[n]=(t.club[m][n]||0)+1;if(!seen.has(m)){seen.add(m);(t.nat[m]??={})[p.nat]=(t.nat[m][p.nat]||0)+1}}}return t};
+const surprise=()=>{tally??=count();const over=(o,n)=>Object.keys(o||{}).filter(k=>k&&o[k]>=n),big=k=>(tally.club.CL[k]||0)>=45;let k,kind;
+// a stat to go with a group of players
+const mix=()=>{const m=odds({PL:70,LL:4,SA:4,BL:4,CL:10,IN:8});return c(odds(m=='IN'?{a:75,g:25}:{a:30,g:24,y:14,u:12,s:6,gs:8,p:6}),m)};
+const WHO={mate:0,boss:0,won:0,pos:0,city:0,many:0,cost:0,also:()=>over(tally.club.CL,60),first:()=>over(tally.first,30),init:()=>[...'ABCDEFGHIJKLMNOPRSTVWY'],born:()=>Array.from({length:32},(_,i)=>1972+i),area:()=>Object.keys(AREA),lg:()=>['PL','CH','SP','LL','SA','BL','FR','NL','PT'],caps:()=>[50,75,100]};
+for(let t=0;t<150;t++){kind=odds({club:12,nat:9,country:5,euro:4,league:4,extra:7,season:7,recent:5,fee:7,mate:9,boss:8,also:6,pos:7,first:5,init:4,born:5,city:5,area:4,lg:4,won:3,many:3,cost:3,caps:3});if(D.kinds.includes(kind))continue;
 if(kind=='club'){const m=odds({PL:40,LL:14,SA:14,BL:12,FR:8,SP:4,CH:8}),L=over(tally.club[m],60).filter(x=>['PL','CH'].includes(m)||big(x));k=c(odds({a:50,g:32,s:8,gs:10}),m,any(L)||'')}
 else if(kind=='nat'){const m=odds({PL:45,LL:12,SA:12,BL:10,FR:5,CL:12,TOP5:4});k=c(odds({a:55,g:35,gs:10}),m,'',m=='TOP5'?any(over(tally.nat.PL,30)):any(over(tally.nat[m],m=='PL'?25:40)))}
-else if(kind=='mate')k={...c(odds({a:65,g:35}),odds({PL:80,LL:6,SA:4,CL:10})),mate:any(Object.keys(MATES))};
-else if(kind=='also'){const m=odds({PL:70,LL:10,SA:10,BL:10});k={...c(odds({a:65,g:35}),m),also:any(over(tally.club.CL,60).filter(x=>!tally.club[m][x]))}}
+else if(kind in WHO){k={...mix(),by:kind,who:any(WHO[kind]?WHO[kind]():Object.keys(GROUPS[kind]))};if(k.who=='goalkeepers')k={...k,stat:odds({a:1,k:1}),comp:odds({PL:3,CL:1})};
+if((kind=='also'&&tally.club[k.comp]?.[k.who])||k.who==k.comp||(k.by=='won'&&COMP[k.comp]==k.who&&k.stat=='u'))continue}
+else if(kind=='extra')k=c(odds({y:3,u:3,k:3,p:3}),odds({PL:6,CH:2,LL:2,SA:2,BL:2,CL:2}));
+else if(kind=='season'){const y=2012+Math.random()*13|0,m=odds({PL:6,LL:2,SA:2,BL:1});k={...c(m=='PL'?any(['g','gs']):'g',m),era:y+'/'+String(y+1).slice(2)}}
+else if(kind=='recent'){const m=odds({PL:6,LL:2,SA:2,BL:1});k={...c(odds({a:4,g:4,s:2}),m,'',Math.random()<.5?any(over(tally.nat[m],25)):''),era:'since 2020'}}
+else if(kind=='fee')k=Math.random()<.6?c('f','',any(Object.keys(TABLES).filter(x=>x.startsWith('f||'))).slice(3)):{...c('f',''),...any([{nat:any(HOME)},{by:'pos',who:any(Object.keys(GROUPS.pos))},{by:'boss',who:any(Object.keys(GROUPS.boss))},{by:'area',who:any(Object.keys(AREA))},{}])};
 else if(kind=='euro')k=c(odds({a:60,g:40}),odds({CL:75,EL:25}),any(over(tally.club.CL,60)));
 else if(kind=='country')k=c(odds({a:65,g:35}),'IN','',any(HOME));
 else k=c(odds({a:40,g:35,s:12,gs:13}),odds({PL:4,LL:3,SA:3,BL:3,FR:2,SP:2,CH:2,L1:1,NL:1,PT:1,TOP5:2,CL:3,EL:2}));
-if(D.recent.includes(key(k)))continue;const v=[...values(k).values()].filter(x=>x<=180).sort((a,b)=>b-a);if(v.length>=30&&v.slice(0,30).reduce((a,b)=>a+b,0)>=500)break}
-D.recent.push(key(k));D.recent=D.recent.slice(-60);return k};
+if(D.recent.includes(key(k)))continue;const v=[...values(k).values()].filter(x=>x<=180).sort((a,b)=>b-a);if(v.length>=30&&v.slice(0,30).reduce((a,b)=>a+b,0)>=(kind=='season'?300:500))break}
+D.recent.push(key(k));D.recent=D.recent.slice(-60);D.kinds=[...D.kinds,kind].slice(-6);return k};
 $('names').oninput=e=>{const p=D.set.names[+e.target.id.slice(1)];if(p.cpu)p.cpu=+e.target.value;else p.n=e.target.value;save()};
 $('names').onclick=e=>{const i=e.target.dataset.x;if(i!=null){D.set.names.splice(i,1);drawHome();save()}};
 $('addp').onclick=()=>{D.set.names.push({n:'Player '+(D.set.names.filter(p=>!p.cpu).length+1)});drawHome();save()};
@@ -215,7 +234,7 @@ $('newcat').onclick=()=>{D.game=null;save();setHome()};
 // ---- load
 const grab=async(u,cb)=>{const r=await fetch(u);if(!r.ok)throw Error(r.status);if(!r.body)return r.json();const rd=r.body.getReader(),b=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;b.push(value);n+=value.length;cb?.(n)}return JSON.parse(await new Blob(b).text())};
 const boot=async d=>{let l=null;try{l=JSON.parse(localStorage.getItem(KEY))}catch(e){}take(d?.set?d:l);drawHome();
-try{CL=await grab('data/clubs.json');MATES=await grab('data/teammates.json');P=(await grab('data/players.json',n=>$('cinfo').textContent='Loading players, '+(n/1e6).toFixed(1)+' MB')).map(mk);ready=1;drawHome()}
+try{CL=await grab('data/clubs.json');[GROUPS,TABLES]=await Promise.all(['data/groups.json','data/stats.json'].map(u=>grab(u)));P=(await grab('data/players.json',n=>$('cinfo').textContent='Loading players, '+(n/1e6).toFixed(1)+' MB')).map(mk);ready=1;drawHome()}
 catch(e){console.error(e);$('cinfo').textContent='The player list didn’t load. Check your connection and reopen the page.'}};
 const h=window.claude?.hot;h?.ready?h.ready(boot):boot(h?.data);
 }

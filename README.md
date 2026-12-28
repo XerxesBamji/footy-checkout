@@ -15,7 +15,8 @@ It needs a web server, because the page fetches its data files.
 - `public/index.html`: the whole game (HTML, CSS and JavaScript)
 - `public/data/players.json`: one row per player: name, nationality, birth year, then repeating groups of competition, club index, appearances, goals, assists (-1 means unknown)
 - `public/data/clubs.json`: club names, looked up by index
-- `public/data/teammates.json`: for each star, their club teammates as positions in `players.json`
+- `public/data/groups.json`: groups of players used to narrow a question (teammates, managers, title winners, positions and so on), as positions in `players.json`
+- `public/data/stats.json`: extra numbers (cards, clean sheets, penalties, single seasons, transfer fees), as pairs of position and number
 - `tools/`: rebuilds the data
 
 ## Rebuild the data
@@ -24,7 +25,7 @@ It needs a web server, because the page fetches its data files.
     pip install pandas
     python3 tools/build.py
 
-Figures added by hand for older players are in `tools/extra.py`. The stars used in "club teammates of" questions are listed in `tools/teammates.py`.
+Figures added by hand for older players are in `tools/extra.py`. The stars, managers and winners used in questions are listed in `tools/groups.py`.
 
 ## Data
 

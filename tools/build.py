@@ -53,7 +53,7 @@ for t,c in [('FIFA World Cup','WC'),('UEFA Euro','EU')]:
         else: hit+=1
         P[i]['rows'].append([c,'',-1,int(k),-1])
 print('tournament scorers matched',hit,'added',miss)
-exec(open(HERE/'teammates.py').read())
+exec(open(HERE/'groups.py').read())
 clubs=sorted({r[1] for v in P.values() for r in v['rows']});ci={c:i for i,c in enumerate(clubs)}
 L=[]
 for i,v in P.items():
@@ -64,7 +64,9 @@ for i,v in P.items():
 L.sort(key=lambda t:t[0])
 J=lambda a:'[\n'+',\n'.join(json.dumps(x,allow_nan=False,ensure_ascii=False,separators=(',',':')) for x in a)+'\n]\n'
 open(OUT/'players.json','w').write(J([x[1] for x in L]));open(OUT/'clubs.json','w').write(J(clubs))
-# star -> positions in players.json
-at={x[2]:n for n,x in enumerate(L)}
-open(OUT/'teammates.json','w').write('{\n'+',\n'.join(json.dumps(k,ensure_ascii=False)+':'+json.dumps(sorted(at[j] for j in v if j in at),separators=(',',':')) for k,v in MATES.items())+'\n}\n')
+# groups and extra numbers point at positions in players.json
+at={x[2]:n for n,x in enumerate(L)};W=lambda v:json.dumps(v,ensure_ascii=False,separators=(',',':'))
+rows=lambda d:',\n'.join(W(k)+':'+W(v) for k,v in d.items())
+open(OUT/'groups.json','w').write('{\n'+',\n'.join(W(k)+':{\n'+rows({n:sorted(at[j] for j in x if j in at) for n,x in v.items()})+'}' for k,v in GROUPS.items())+'\n}\n')
+open(OUT/'stats.json','w').write('{\n'+rows({k:[y for j,x in sorted(((at[j],x) for j,x in v.items() if j in at)) for y in (j,x)] for k,v in TABLES.items()})+'\n}\n')
 print(len(L),'players',len(clubs),'clubs');import os;print(os.path.getsize(OUT/'players.json'))
