@@ -51,6 +51,8 @@ s=s[s.own_goal.astype(str).str.upper()!='TRUE'];hit=miss=0
 for t,c in [('FIFA World Cup','WC'),('UEFA Euro','EU')]:
     for (nm,te),k in s[s.tournament==t].groupby(['scorer','team']).size().items():
         i=find(nm,te)
+        if i is None: # same name under another country label, if they were in a squad for this tournament
+            z=[j for j in idx.get(f(nm),[]) if any(j in x for x in (SQUAD if c=='WC' else EURO).values())];i=z[0] if len(z)==1 else None
         if i is None: miss+=1;i=add(nm,te,[])
         else: hit+=1
         P[i]['rows'].append([c,'',-1,int(k),-1])

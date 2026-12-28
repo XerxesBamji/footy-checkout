@@ -16,6 +16,7 @@ for r_ in wp.itertuples():
         y=r_.birth_date[:4];i=add(nm,nation[r_.player_id],[],int(y) if y.isdigit() else 0);fresh+=1
     if i>0: pl(i)
     WCP[r_.player_id]=i
+    if i in WHAND.values(): P[i]['nat']=nation[r_.player_id]
     if napp.get(r_.player_id): P[i]['rows'].append(['WC','',int(napp[r_.player_id]),-1,-1])
 print('World Cup players matched',len(WCP)-fresh,'added',fresh)
 SQUAD=collections.defaultdict(set)
