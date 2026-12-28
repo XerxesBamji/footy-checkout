@@ -53,6 +53,7 @@ for t,c in [('FIFA World Cup','WC'),('UEFA Euro','EU')]:
         else: hit+=1
         P[i]['rows'].append([c,'',-1,int(k),-1])
 print('tournament scorers matched',hit,'added',miss)
+exec(open(HERE/'worldcup.py').read())
 exec(open(HERE/'groups.py').read())
 clubs=sorted({r[1] for v in P.values() for r in v['rows']});ci={c:i for i,c in enumerate(clubs)}
 L=[]
@@ -66,7 +67,9 @@ J=lambda a:'[\n'+',\n'.join(json.dumps(x,allow_nan=False,ensure_ascii=False,sepa
 open(OUT/'players.json','w').write(J([x[1] for x in L]));open(OUT/'clubs.json','w').write(J(clubs))
 # groups and extra numbers point at positions in players.json
 at={x[2]:n for n,x in enumerate(L)};W=lambda v:json.dumps(v,ensure_ascii=False,separators=(',',':'))
+# each group is sorted and stored as gaps between positions, to keep the file small
+gaps=lambda a:[y-x for x,y in zip([0]+a,a)]
 rows=lambda d:',\n'.join(W(k)+':'+W(v) for k,v in d.items())
-open(OUT/'groups.json','w').write('{\n'+',\n'.join(W(k)+':{\n'+rows({n:sorted(at[j] for j in x if j in at) for n,x in v.items()})+'}' for k,v in GROUPS.items())+'\n}\n')
+open(OUT/'groups.json','w').write('{\n'+',\n'.join(W(k)+':{\n'+rows({n:gaps(sorted(at[j] for j in x if j in at)) for n,x in v.items()})+'}' for k,v in GROUPS.items())+'\n}\n')
 open(OUT/'stats.json','w').write('{\n'+rows({k:[y for j,x in sorted(((at[j],x) for j,x in v.items() if j in at)) for y in (j,x)] for k,v in TABLES.items()})+'\n}\n')
 print(len(L),'players',len(clubs),'clubs');import os;print(os.path.getsize(OUT/'players.json'))

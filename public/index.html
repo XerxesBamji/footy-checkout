@@ -48,7 +48,7 @@ button:disabled{opacity:.5}:focus-visible{outline:3px solid #fff;outline-offset:
 <section><h2>Players</h2><div class="pl" id="names"></div><div class="row"><button id="addp">Add a player</button><button id="addc">Add the computer</button></div></section>
 <section><h2>Rules</h2><div class="opt" id="opts"></div></section>
 <p id="cinfo" class="dim">Loading players…</p><button class="go" id="start" disabled>Start</button>
-<p class="dim" style="font-size:14px">League and European numbers run to the end of 2024/25, caps to September 2025, World Cup and Euros goals to July 2026. Records before the late 1990s have gaps, and only the biggest names have been filled in. When a number is missing or wrong you can set it yourself during a game. Data: Transfermarkt via the open football-datasets project, international_results, and Wikipedia records lists.</p>
+<p class="dim" style="font-size:14px">League and European numbers run to the end of 2024/25, caps to September 2025, World Cup and Euros goals to July 2026. Records before the late 1990s have gaps, and only the biggest names have been filled in. When a number is missing or wrong you can set it yourself during a game. Data: Transfermarkt via the open football-datasets project, international_results, the Fjelstul World Cup Database (CC BY-SA 4.0), and Wikipedia records lists.</p>
 </div></main>
 
 <main id="play" hidden>
@@ -100,7 +100,7 @@ const NOCLUB=['IN','WC','EU'];
 const c=(stat,comp,club='',nat='')=>({stat,comp,club,nat});
 const short=k=>k.replace(/ (FC|AFC)$/,'').replace(/^AFC /,'');
 // a category can also be narrowed to a group of players: by is the kind of group, who is which one
-const BY={mate:w=>'club teammates of '+w,also:w=>'players who also played for '+short(w),boss:w=>'players managed by '+w,won:w=>w+' winners',pos:w=>w,city:w=>'players born in '+w,many:w=>'players with '+w,cost:w=>'players who once cost '+w,first:w=>'players called '+w,init:w=>'players whose first name starts with '+w,born:w=>'players born in '+w,area:w=>w+' players',lg:w=>'players who also played in '+(['LL','SA','FR'].includes(w)?'':'the ')+COMP[w],caps:w=>'players with '+w+' or more caps'};
+const BY={mate:w=>'club teammates of '+w,mates:w=>'club teammates of both '+w.join(' and '),share:w=>'players who played for two or more of '+w+(w.endsWith('s')?'’':'’s')+' clubs',bosses:w=>'players managed by both '+w.join(' and '),wcmate:w=>'World Cup squad-mates of '+w,wcy:w=>'players picked for the '+w+' World Cup',wcn:w=>w+' World Cup squad players',also:w=>'players who also played for '+short(w),boss:w=>'players managed by '+w,won:w=>w+' winners',pos:w=>w,city:w=>'players born in '+w,many:w=>'players with '+w,cost:w=>'players who once cost '+w,first:w=>'players called '+w,init:w=>'players whose first name starts with '+w,born:w=>'players born in '+w,area:w=>w+' players',lg:w=>'players who also played in '+(['LL','SA','FR'].includes(w)?'':'the ')+COMP[w],caps:w=>'players with '+w+' or more caps'};
 const grp=k=>k.by?[k.by,k.who]:k.mate?['mate',k.mate]:k.also?['also',k.also]:null;
 const title=k=>{const b=grp(k),t=b?', '+BY[b[0]](b[1]):'';if(k.stat=='f')return (k.club?'Fee '+short(k.club)+' paid':'Biggest transfer fee')+' in € millions'+(k.nat?', '+k.nat+' players':'')+t;
 if(k.comp=='IN')return (k.nat||'International')+' '+(k.stat=='a'?'caps':'goals')+t;return (k.club?short(k.club)+', ':'')+COMP[k.comp]+' '+STAT[k.stat]+(k.era?(k.era[0]=='s'?' ':' in ')+k.era:'')+(k.nat?', '+k.nat+' players':'')+t};
@@ -111,7 +111,9 @@ let P=[],CL=[],GROUPS={},TABLES={},pool=new Map();
 const AREA={African:'Algeria,Angola,Benin,Burkina Faso,Burundi,Cameroon,Cape Verde,Central African Republic,Chad,Comoros,Congo,DR Congo,Egypt,Equatorial Guinea,Eritrea,Ethiopia,Gabon,Ghana,Guinea,Guinea-Bissau,Ivory Coast,Kenya,Liberia,Libya,Madagascar,Malawi,Mali,Mauritania,Mauritius,Morocco,Mozambique,Namibia,Niger,Nigeria,Rwanda,Senegal,Seychelles,Sierra Leone,Somalia,South Africa,South Sudan,Sudan,Sao Tome and Principe,São Tomé and Príncipe,Tanzania,The Gambia,Gambia,Togo,Tunisia,Uganda,Zambia,Zimbabwe','South American':'Argentina,Bolivia,Brazil,Chile,Colombia,Ecuador,Paraguay,Peru,Uruguay,Venezuela',Scandinavian:'Sweden,Norway,Denmark'};
 const has=(p,f)=>{for(let j=3;j<p.r.length;j+=5)if(f(p.r[j],p.r[j+1],p.r[j+2]))return true;return false};
 // the test for a group: takes a player and their position in P
-const member=(by,w)=>{if(GROUPS[by]){const s=new Set(GROUPS[by][w]);return(p,i)=>s.has(i)}
+const member=(by,w)=>{if(by=='mates'||by=='bosses'){const[a,b]=w.map(x=>member(by.slice(0,-1).replace('bosse','boss'),x));return(p,i)=>a(p,i)&&b(p,i)}
+if(by=='share'){const s=P.find(p=>p.n==w),mine=new Set;if(s)has(s,(m,x)=>{CL[x]&&mine.add(x)});return p=>{if(p==s)return false;const o=new Set;has(p,(m,x)=>{mine.has(x)&&o.add(x)});return o.size>1}}
+if(GROUPS[by]){const s=new Set(GROUPS[by][w]);return(p,i)=>s.has(i)}
 if(by=='also'){const c=CL.indexOf(w);return p=>has(p,(m,x)=>x==c)}if(by=='lg')return p=>has(p,m=>m==w);if(by=='caps')return p=>has(p,(m,x,a)=>m=='IN'&&a>=w);
 if(by=='first'){const f=fold(w);return p=>p.t.length>1&&p.t[0]==f}if(by=='init'){const f=fold(w);return p=>p.f[0]==f}if(by=='born')return p=>p.y==w;if(by=='area'){const a=AREA[w].split(',');return p=>a.includes(p.nat)}return()=>false};
 const values=k=>{const m=new Map(),b=grp(k),inG=b&&member(...b),ok1=(p,i)=>(!k.nat||p.nat==k.nat)&&(!inG||inG(p,i)),tk=k.stat=='f'?'f|'+(k.club?'|'+k.club:''):k.stat+'|'+k.comp+(k.era?'|'+k.era:'');
@@ -143,12 +145,15 @@ const count=()=>{const t={club:{},nat:{},first:{}};for(const p of P){const seen=
 const surprise=()=>{tally??=count();const over=(o,n)=>Object.keys(o||{}).filter(k=>k&&o[k]>=n),big=k=>(tally.club.CL[k]||0)>=45;let k,kind;
 // a stat to go with a group of players
 const mix=()=>{const m=odds({PL:70,LL:4,SA:4,BL:4,CL:10,IN:8});return c(odds(m=='IN'?{a:75,g:25}:{a:30,g:24,y:14,u:12,s:6,gs:8,p:6}),m)};
-const WHO={mate:0,boss:0,won:0,pos:0,city:0,many:0,cost:0,also:()=>over(tally.club.CL,60),first:()=>over(tally.first,30),init:()=>[...'ABCDEFGHIJKLMNOPRSTVWY'],born:()=>Array.from({length:32},(_,i)=>1972+i),area:()=>Object.keys(AREA),lg:()=>['PL','CH','SP','LL','SA','BL','FR','NL','PT'],caps:()=>[50,75,100]};
-for(let t=0;t<150;t++){kind=odds({club:12,nat:9,country:5,euro:4,league:4,extra:7,season:7,recent:5,fee:7,mate:9,boss:8,also:6,pos:7,first:5,init:4,born:5,city:5,area:4,lg:4,won:3,many:3,cost:3,caps:3});if(D.kinds.includes(kind))continue;
+// two names whose groups share at least n players
+const pair=(o,n)=>{const a=Object.keys(o),x=any(a),s=new Set(o[x]),b=a.filter(y=>y!=x&&o[y].reduce((t,i)=>t+s.has(i),0)>=n);return[x,any(b.length?b:a.filter(y=>y!=x))]};
+const WHO={mate:0,wcmate:0,wcy:0,wcn:0,mates:()=>[pair(GROUPS.mate,50)],bosses:()=>[pair(GROUPS.boss,34)],share:()=>Object.keys(GROUPS.mate),boss:0,won:0,pos:0,city:0,many:0,cost:0,also:()=>over(tally.club.CL,60),first:()=>over(tally.first,30),init:()=>[...'ABCDEFGHIJKLMNOPRSTVWY'],born:()=>Array.from({length:32},(_,i)=>1972+i),area:()=>Object.keys(AREA),lg:()=>['PL','CH','SP','LL','SA','BL','FR','NL','PT'],caps:()=>[50,75,100]};
+for(let t=0;t<300;t++){kind=odds({club:12,nat:9,country:5,euro:4,league:4,extra:7,season:7,recent:5,fee:7,mate:12,mates:9,share:8,bosses:5,wcmate:4,wcy:4,wcn:4,wcapps:3,boss:8,also:6,pos:7,first:5,init:4,born:5,city:5,area:4,lg:4,won:3,many:3,cost:3,caps:3});if(D.kinds.includes(kind))continue;
 if(kind=='club'){const m=odds({PL:40,LL:14,SA:14,BL:12,FR:8,SP:4,CH:8}),L=over(tally.club[m],60).filter(x=>['PL','CH'].includes(m)||big(x));k=c(odds({a:50,g:32,s:8,gs:10}),m,any(L)||'')}
 else if(kind=='nat'){const m=odds({PL:45,LL:12,SA:12,BL:10,FR:5,CL:12,TOP5:4});k=c(odds({a:55,g:35,gs:10}),m,'',m=='TOP5'?any(over(tally.nat.PL,30)):any(over(tally.nat[m],m=='PL'?25:40)))}
-else if(kind in WHO){k={...mix(),by:kind,who:any(WHO[kind]?WHO[kind]():Object.keys(GROUPS[kind]))};if(k.who=='goalkeepers')k={...k,stat:odds({a:1,k:1}),comp:odds({PL:3,CL:1})};
+else if(kind in WHO){k={...mix(),by:kind,who:any(WHO[kind]?WHO[kind]():Object.keys(GROUPS[kind]))};if(kind=='mates'||kind=='bosses')Object.assign(k,c(odds({a:5,g:2,y:2,gs:1}),odds({PL:9,IN:1})));if(k.who=='goalkeepers')k={...k,stat:odds({a:1,k:1}),comp:odds({PL:3,CL:1})};
 if((kind=='also'&&tally.club[k.comp]?.[k.who])||k.who==k.comp||(k.by=='won'&&COMP[k.comp]==k.who&&k.stat=='u'))continue}
+else if(kind=='wcapps')k=c('a','WC','',Math.random()<.5?any(['Brazil','Germany','Argentina','Italy','England','France','Spain','Netherlands','Mexico']):'');
 else if(kind=='extra')k=c(odds({y:3,u:3,k:3,p:3}),odds({PL:6,CH:2,LL:2,SA:2,BL:2,CL:2}));
 else if(kind=='season'){const y=2012+Math.random()*13|0,m=odds({PL:6,LL:2,SA:2,BL:1});k={...c(m=='PL'?any(['g','gs']):'g',m),era:y+'/'+String(y+1).slice(2)}}
 else if(kind=='recent'){const m=odds({PL:6,LL:2,SA:2,BL:1});k={...c(odds({a:4,g:4,s:2}),m,'',Math.random()<.5?any(over(tally.nat[m],25)):''),era:'since 2020'}}
@@ -234,7 +239,7 @@ $('newcat').onclick=()=>{D.game=null;save();setHome()};
 // ---- load
 const grab=async(u,cb)=>{const r=await fetch(u);if(!r.ok)throw Error(r.status);if(!r.body)return r.json();const rd=r.body.getReader(),b=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;b.push(value);n+=value.length;cb?.(n)}return JSON.parse(await new Blob(b).text())};
 const boot=async d=>{let l=null;try{l=JSON.parse(localStorage.getItem(KEY))}catch(e){}take(d?.set?d:l);drawHome();
-try{CL=await grab('data/clubs.json');[GROUPS,TABLES]=await Promise.all(['data/groups.json','data/stats.json'].map(u=>grab(u)));P=(await grab('data/players.json',n=>$('cinfo').textContent='Loading players, '+(n/1e6).toFixed(1)+' MB')).map(mk);ready=1;drawHome()}
+try{CL=await grab('data/clubs.json');[GROUPS,TABLES]=await Promise.all(['data/groups.json','data/stats.json'].map(u=>grab(u)));for(const g of Object.values(GROUPS))for(const k in g){let n=0;g[k]=g[k].map(x=>n+=x)}P=(await grab('data/players.json',n=>$('cinfo').textContent='Loading players, '+(n/1e6).toFixed(1)+' MB')).map(mk);ready=1;drawHome()}
 catch(e){console.error(e);$('cinfo').textContent='The player list didn’t load. Check your connection and reopen the page.'}};
 const h=window.claude?.hot;h?.ready?h.ready(boot):boot(h?.data);
 }

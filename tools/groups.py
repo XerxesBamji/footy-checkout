@@ -57,10 +57,22 @@ for l in STAYS.split('\n'):
     for e in z.split(';'):
         k,a,b_=e.split(':');put(hand[nm],tid[k],(day(a+'-01'),(pd.Timestamp(b_+'-01')+pd.offsets.MonthEnd()).toordinal()))
 GROUPS=collections.defaultdict(dict)
+# STARS come first, then everyone well known by the numbers: a long Premier League, Champions League or England career
+got=lambda v,c:sum(r[2] for r in v['rows'] if r[0]==c and r[2]>0)
+known={i for i,v in P.items() if mine[i] and (got(v,'PL')>=230 or got(v,'CL')>=75 or (v['nat']=='England' and got(v,'IN')>=20 and got(v,'PL')>=100))}
+STARS+=sorted({P[i]['nm'] for i in known if len(idx[f(P[i]['nm'])])==1}-set(STARS))
 for nm in STARS:
     i=hand.get(nm) or find(nm)
     if i is None or not mine[i]: print('no seasons for',nm);continue
     GROUPS['mate'][P[i]['nm']]={j for t,lo,hi in mine[i] for j,x,y in team[t] if j!=i and min(hi,y)-max(lo,x)>=14}
+
+for (y,n_),x in SQUAD.items():
+    if y>=1990: GROUPS['wcy'].setdefault(str(y),set()).update(x);GROUPS['wcn'].setdefault(n_.replace('West Germany','Germany'),set()).update(x)
+for nm in STARS:
+    i=hand.get(nm) or find(nm);x=set().union(*[x for x in SQUAD.values() if i in x])-{i}
+    if len(x)>=40: GROUPS['wcmate'][P[i]['nm']]=x
+GROUPS['wcn']={k:v for k,v in GROUPS['wcn'].items() if len(v)>=60}
+GROUPS['won']['World Cup']=set().union(*[SQUAD[k] for k in WCWIN.items()])
 
 # Managers' spells: club:from:to. Players count if they played for the club that season and were there under them.
 BOSSES='''Alex Ferguson|Manchester United:1992-07:2013-06
