@@ -1,0 +1,66 @@
+import pandas as pd,unicodedata,re,json,collections
+import pathlib
+HERE=pathlib.Path(__file__).parent;D=str(HERE/'raw')+'/';OUT=HERE.parent/'public'/'data'
+f=lambda s:re.sub(r'[^a-z ]','',unicodedata.normalize('NFKD',str(s).replace('ø','o').replace('Ø','O').replace('ł','l').replace('đ','d').replace('ı','i').replace('ß','ss').replace('æ','ae').replace('-',' ')).encode('ascii','ignore').decode().lower()).strip()
+p=pd.read_csv(D+'player_performances.csv',low_memory=False);pr=pd.read_csv(D+'player_profiles.csv',low_memory=False)
+pr['nm']=pr.player_name.str.replace(r' \(\d+\)$','',regex=True)
+bad=pr.player_name.isna()
+pr.loc[bad,'nm']=pr.player_slug[bad].astype(str).str.replace('-',' ').str.title()
+print('unnamed',bad.sum(),list(pr.nm[bad])[:400:12])
+pr['nat']=pr.citizenship.fillna('').str.split('  ').str[0].replace({'Türkiye':'Turkey','Korea, South':'South Korea','Korea, North':'North Korea',"Cote d'Ivoire":'Ivory Coast','Ireland':'Republic of Ireland'})
+pr['yr']=pd.to_datetime(pr.date_of_birth,errors='coerce').dt.year.fillna(0).astype(int)
+C={'GB1':'PL','GB2':'CH','GB3':'L1','GB4':'L2','SC1':'SP','ES1':'LL','IT1':'SA','L1':'BL','FR1':'FR','NL1':'NL','PO1':'PT','CL':'CL','EL':'EL','UEFA':'EL','UCOL':'EC'}
+q=p[p.competition_id.isin(C)&(p.season_name!='25/26')&(p.nb_on_pitch>0)].copy();q['c']=q.competition_id.map(C)
+q['ys']=q.season_name.str[:2].astype(int).map(lambda y:y+1900 if y>40 else y+2000)
+tn=q.sort_values('ys').groupby('team_id').team_name.last().str.replace(r' \(-.*?\)','',regex=True)
+g=q.groupby(['player_id','c','team_id'])[['nb_on_pitch','goals','assists']].sum().astype(int).reset_index()
+P={}
+info=pr.set_index('player_id')[['nm','nat','yr']].to_dict('index')
+def pl(i):
+    if i not in P: P[i]=dict(info[i],rows=[])
+    return P[i]
+for r in g.itertuples():
+    if r.player_id in info: pl(r.player_id)['rows'].append([r.c,tn[r.team_id],r.nb_on_pitch,r.goals,r.assists])
+n=pd.read_csv(D+'player_national_performances.csv').merge(pr[['player_id','citizenship']],on='player_id')
+n['ct']=n.citizenship.fillna('').str.split('  ').str[0]
+b=n.groupby(['ct','team_id']).agg(mx=('matches','max'),k=('matches','size')).reset_index();b=b[(b.mx>=55)&(b.k>12)].sort_values('mx',ascending=False).drop_duplicates('ct')
+T=dict(zip(b.team_id,b.ct));NM={'Türkiye':'Turkey','Korea, South':'South Korea',"Cote d'Ivoire":'Ivory Coast','Ireland':'Republic of Ireland'}
+print(len(T),'nations; dup teams',len(b)-b.team_id.nunique())
+for r in n[n.team_id.isin(T)&(n.matches>0)].itertuples():
+    pl(r.player_id)['nat']=NM.get(T[r.team_id],T[r.team_id]); P[r.player_id]['rows'].append(['IN','',int(r.matches),int(r.goals),-1])
+# index
+idx=collections.defaultdict(list)
+for i,v in P.items(): idx[f(v['nm'])].append(i)
+new=[0]
+AL={'andy cole':'andrew cole','andrew cole':'andy cole','heung min son':'son heung min'}
+def find(name,nat=None,comp=None):
+    c=idx.get(f(name),[]) or idx.get(AL.get(f(name),''),[])
+    if comp: 
+        c2=[i for i in c if any(r[0]==comp for r in P[i]['rows'])]
+        if c2: c=c2
+    if nat: c=[i for i in c if P[i]['nat']==nat]
+    return max(c,key=lambda i:sum(max(r[2],0) for r in P[i]['rows'])) if c else None
+def add(name,nat,rows,yr=0):
+    new[0]-=1;P[new[0]]=dict(nm=name,nat=nat,yr=yr,rows=rows);idx[f(name)].append(new[0]);return new[0]
+exec(open(HERE/'extra.py').read())
+# tournaments
+r=pd.read_csv(D+'res.csv').drop_duplicates(['date','home_team','away_team']);s=pd.read_csv(D+'gs.csv').merge(r[['date','home_team','away_team','tournament']],on=['date','home_team','away_team'])
+s=s[s.own_goal.astype(str).str.upper()!='TRUE'];hit=miss=0
+for t,c in [('FIFA World Cup','WC'),('UEFA Euro','EU')]:
+    for (nm,te),k in s[s.tournament==t].groupby(['scorer','team']).size().items():
+        i=find(nm,te)
+        if i is None: miss+=1;i=add(nm,te,[])
+        else: hit+=1
+        P[i]['rows'].append([c,'',-1,int(k),-1])
+print('tournament scorers matched',hit,'added',miss)
+clubs=sorted({r[1] for v in P.values() for r in v['rows']});ci={c:i for i,c in enumerate(clubs)}
+L=[]
+for i,v in P.items():
+    if not v['rows']: continue
+    a=[v['nm'],v['nat'],v['yr']]
+    for c,k,x,y,z in v['rows']: a+=[c,ci[k],x,y,z]
+    L.append((-sum(max(r[2],0) for r in v['rows']),a))
+L.sort(key=lambda t:t[0])
+J=lambda a:'[\n'+',\n'.join(json.dumps(x,allow_nan=False,ensure_ascii=False,separators=(',',':')) for x in a)+'\n]\n'
+open(OUT/'players.json','w').write(J([x[1] for x in L]));open(OUT/'clubs.json','w').write(J(clubs))
+print(len(L),'players',len(clubs),'clubs');import os;print(os.path.getsize(OUT/'players.json'))

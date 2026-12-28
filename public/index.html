@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Footy Checkout</title>
+<meta name="claude:search" content="A football quiz played like darts. Players start on 501 (or fewer), name real footballers, and each footballer's goals, appearances, assists or caps come off the score until someone checks out. Pass and play for up to six, solo, or against the computer, with a new random question dealt at the start of every game, and a live count of possible checkouts. Dark frosted-glass panels over a lit dartboard. Also known as football darts or a football 501 game.">
+<meta name="theme-color" content="#100d0c"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Always dark: black room, lit dartboard, sisal lettering, red for actions, green for a hit */
+:root{color-scheme:dark;--bg:#100d0c;--ink:#f7ecd9;--dim:#d3c6b8;--line:#ffffff30;--soft:#ffffff14;--btn:#cf2340e0;--hit:#5fd39a;--bust:#ff8794}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}body{margin:0;background:none;color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,11vw,52px)}h2{font-size:26px}h3{font-size:20px}
+p{margin:0}.w{max-width:760px;margin:auto;padding-inline:16px}[hidden]{display:none!important}
+button,select,input{font:inherit;color:inherit;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--soft);padding:8px 14px}
+button{cursor:pointer;font-weight:600}.go{background:var(--btn);border-color:var(--btn);color:#fff;font-size:18px;width:100%;min-height:54px;border-top-color:#ffffff70;box-shadow:0 10px 26px #cf234055}#start{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+button:disabled{opacity:.5}:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.dim{color:var(--dim)}.row{display:flex;gap:8px;flex-wrap:wrap}.link{border:0;background:none;padding:8px 4px;text-decoration:underline;text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Glass: one fixed backdrop, frosted panels over it. Controls inside a panel are tinted, not blurred, to keep phones smooth */
+.bg{position:fixed;inset:0 0 -100px;z-index:-1;overflow:hidden;background:radial-gradient(circle at 92% 4%,#a3203a 0,#a3203a00 46%),radial-gradient(circle at 0 52%,#0b6b47 0,#0b6b4700 44%),radial-gradient(circle at 100% 88%,#8a1c34 0,#8a1c3400 46%),#100d0c}
+.bg svg{position:absolute;width:320px;height:320px;right:-112px;top:-122px}
+[data-v=play] .bg svg{width:370px;height:370px;right:-120px;top:-70px;opacity:.75}
+@media(min-width:620px){.bg svg{right:20px;top:-40px}}
+.set section,#resume,.band .w,#sug,#call,#lw,.end section,dialog{background:linear-gradient(150deg,#ffffff24,#ffffff0a 45%),#1a1211a6;border:1px solid #ffffff2e;border-top-color:#ffffff5c;border-radius:20px;box-shadow:0 14px 34px #0006,inset 0 1px 0 #ffffff26;-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5)}
+.set section,.end section{padding:18px 16px}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.set section,#resume,.band .w,#sug,#call,#lw,.end section,dialog{background-color:#1e1917f2}}
+@media (prefers-reduced-transparency:reduce){.set section,#resume,.band .w,#sug,#call,#lw,.end section,dialog{background:#1e1917;-webkit-backdrop-filter:none;backdrop-filter:none}}
+</style></head><body><div class="bg" aria-hidden="true"><svg id="board" viewBox="-200 -200 400 400"></svg></div>
+
+
+<main id="home">
+<style>
+.hero{position:relative}
+.hero .w{min-height:320px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding-block:24px;position:relative}
+.hero p{max-width:19em;font-size:17px}
+.hero h1{max-width:5em}
+#start{position:sticky;bottom:12px;z-index:2}.set{padding-block:24px;display:grid;gap:28px}.set section{display:grid;gap:12px}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pl{display:grid;gap:8px}.pl div{display:flex;gap:8px}.pl input{flex:1}
+.opt{display:grid;gap:16px}.seg{display:flex}.seg button{flex:1;border-radius:0;margin-left:-1px;padding:6px 4px}.seg button:first-child{border-radius:12px 0 0 12px;margin:0}.seg button:last-child{border-radius:0 12px 12px 0}
+.opt .l{font-size:15px;font-weight:600;margin-bottom:6px}
+</style>
+<div class="hero"><div class="w"><h1>Footy Checkout</h1><p>A new question every game. Name footballers to bring your score down to zero.</p></div></div>
+<div class="w set">
+<button class="go" id="resume" hidden>Carry on with your game</button>
+<section><h2>Players</h2><div class="pl" id="names"></div><div class="row"><button id="addp">Add a player</button><button id="addc">Add the computer</button></div></section>
+<section><h2>Rules</h2><div class="opt" id="opts"></div></section>
+<p id="cinfo" class="dim">Loading players…</p><button class="go" id="start" disabled>Start</button>
+<p class="dim" style="font-size:14px">League and European numbers run to the end of 2024/25, caps to September 2025, World Cup and Euros goals to July 2026. Records before the late 1990s have gaps, and only the biggest names have been filled in. When a number is missing or wrong you can set it yourself during a game. Data: Transfermarkt via the open football-datasets project, international_results, and Wikipedia records lists.</p>
+</div></main>
+
+<main id="play" hidden>
+<style>
+.band{padding:12px 12px 0;max-width:760px;margin:auto}
+.band .w{padding-block:12px 16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}.top b{font-size:18px;line-height:1.2}.top button{flex:none;background:#ffffff1c;color:var(--ink);border-color:#ffffff50;min-height:44px}
+.now{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+#big{font-size:104px;line-height:.95;font-variant-numeric:tabular-nums}
+#outs{font-weight:600;min-height:24px}#who{font-size:18px;font-weight:600;overflow-wrap:anywhere}#clock{font-size:44px;background:#0000004d;border:1px solid var(--line);border-radius:12px;padding:4px 12px}
+.others{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.others div{background:#0000004d;border:1px solid var(--line);border-radius:12px;padding:6px 12px;display:flex;gap:8px;align-items:baseline;font-size:15px}.others .num{font-size:24px}.others .on{background:var(--ink);border-color:var(--ink);color:#100d0c}
+.area{padding-block:14px 40px;display:grid;gap:12px}
+#q{width:100%;min-height:54px;font-size:18px;border:1px solid #ffffff70;background:#2a201dcc;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.area>.row button,.end>.row button{background:#2a201da6;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}#q::placeholder{color:#e3d8ca}
+#sug{display:grid;border-radius:16px;overflow:hidden}#sug:empty{display:none}#sug button{border:0;border-radius:0;border-bottom:1px solid var(--line);text-align:left;display:flex;justify-content:space-between;gap:10px;align-items:center}#sug button:last-child{border:0}#sug span{font-weight:400;font-size:14px;color:var(--dim);text-align:right}
+#call{min-height:58px;border-radius:16px;padding:12px 14px;font-weight:600}
+#call .num{font-size:30px;margin-right:8px}.hit{color:var(--hit)}.bust{color:var(--bust)}
+#lw{padding:4px 16px}#lw:has(ol:empty){display:none}ol li:last-child{border:0}ol{list-style:none;margin:0;padding:0}ol li{display:grid;grid-template-columns:minmax(0,1fr) auto 3.4em;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);align-items:baseline}ol small{display:block;color:var(--dim);font-size:14px}ol .num{font-size:22px;text-align:right}
+</style>
+<div class="band"><div class="w"><div class="top"><b id="ptitle"></b><button id="quit">Menu</button></div>
+<div class="now"><div><div id="who"></div><div class="num" id="big"></div><div id="outs"></div></div><div class="num" id="clock" hidden></div></div><div class="others" id="others"></div></div></div>
+<div class="w area"><input id="q" placeholder="Name a footballer" aria-label="Name a footballer" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="go">
+<div id="sug"></div><div id="call" aria-live="polite"></div>
+<div class="row"><button id="undo">Undo</button><button id="skip">Pass</button><button id="hint">Hint</button><button id="fix">Set a number</button></div>
+<div id="lw"><ol id="log"></ol></div></div></main>
+
+<main id="end" hidden>
+<style>.cols{display:grid;gap:24px}@media(min-width:620px){.cols{grid-template-columns:1fr 1fr}}.end{display:grid;gap:24px;padding-block:24px}</style>
+<div class="hero"><div class="w"><h1 id="won"></h1><p id="wonp"></p></div></div>
+<div class="w end"><button class="go" id="next"></button><div class="row"><button id="newcat">Menu</button><button id="undo2">Undo last throw</button></div>
+<div class="cols"><section><h2>How it went</h2><ol id="elog"></ol></section><section><h2>Names nobody said</h2><ol id="missed"></ol></section></div></div></main>
+
+<dialog id="dlg"><style>dialog{padding:20px;width:min(92vw,400px);color:var(--ink);background-color:#1a1211d9}dialog::backdrop{background:#0008}dialog form{display:grid;gap:12px}dialog label{display:grid;gap:4px}</style>
+<form id="fform"><h2>Set a number</h2><p class="dim" id="fcat"></p><label>Footballer<input id="fname" autocomplete="off"></label><label>Their number<input id="fnum" inputmode="numeric" autocomplete="off"></label><p class="dim">Saved on this phone for this category.</p><button class="go">Save</button><button type="button" id="fcancel">Cancel</button></form></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const fold=s=>s.replace(/ø/gi,'o').replace(/ł/gi,'l').replace(/đ/gi,'d').replace(/ı/g,'i').replace(/ß/g,'ss').replace(/æ/gi,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/-/g,' ').replace(/[^a-z0-9 ]/g,'').trim();
+// ---- dartboard with a football for a bull
+{let o='<g id="bd"><circle r="198" fill="#1b1210"/>';const pt=(r,a)=>[r*Math.sin(a),-r*Math.cos(a)].map(v=>v.toFixed(1)).join(' '),seg=(a,b,i,c)=>{const s=Math.PI/20,m=i*Math.PI/10;return `<path fill="${c}" d="M${pt(b,m-s)}A${b} ${b} 0 0 1 ${pt(b,m+s)}L${pt(a,m+s)}A${a} ${a} 0 0 0 ${pt(a,m-s)}Z"/>`};
+[20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5].forEach((n,i)=>{const d=i%2,w=d?'#f1dfc0':'#2b1f1c',k=d?'#0b7a4b':'#e2263f';o+=seg(40,160,i,w)+seg(92,104,i,k)+seg(150,162,i,k);const [x,y]=pt(180,i*Math.PI/10).split(' ');o+=`<text x="${x}" y="${+y+7}" text-anchor="middle" fill="#fff" font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="21">${n}</text>`});
+const pent=(cx,cy,r,t)=>'M'+[0,1,2,3,4].map(i=>(cx+r*Math.sin(t+i*1.2566)).toFixed(1)+' '+(cy-r*Math.cos(t+i*1.2566)).toFixed(1)).join('L')+'Z';
+o+='<clipPath id="bc"><circle r="40"/></clipPath><circle r="40" fill="#fff"/><g clip-path="url(#bc)"><path fill="#1b1210" d="'+pent(0,0,14,0);for(let i=0;i<5;i++){const a=i*1.2566;o+=pent(37*Math.sin(a),-37*Math.cos(a),14,a+Math.PI)}o+='"/><path stroke="#1b1210" stroke-width="2" d="';for(let i=0;i<5;i++){const a=i*1.2566;o+=`M${pt(14,a)}L${pt(25,a)}`}o+='"/></g><circle r="40" fill="none" stroke="#1b1210" stroke-width="2"/></g>';$('board').innerHTML=o}
+// ---- categories
+const COMP={PL:'Premier League',CH:'Championship',L1:'League One',L2:'League Two',ENG:'English top four divisions',SP:'Scottish Premiership',LL:'La Liga',SA:'Serie A',BL:'Bundesliga',FR:'Ligue 1',NL:'Eredivisie',PT:'Primeira Liga',TOP5:'Top five leagues',CL:'Champions League',EL:'Europa League and UEFA Cup',EC:'Conference League',IN:'International',WC:'World Cup',EU:'Euros'};
+const GROUP={ENG:['PL','CH','L1','L2'],TOP5:['PL','LL','SA','BL','FR']};
+const STAT={a:'appearances',g:'goals',s:'assists',gs:'goals and assists'};
+const NOCLUB=['IN','WC','EU'];
+const c=(stat,comp,club='',nat='')=>({stat,comp,club,nat});
+const short=k=>k.replace(/ (FC|AFC)$/,'').replace(/^AFC /,'');
+const title=k=>{const s=k.comp=='IN'?(k.stat=='a'?'caps':'goals'):STAT[k.stat];if(k.comp=='IN')return (k.nat||'International')+' '+s;return (k.club?short(k.club)+', ':'')+COMP[k.comp]+' '+s+(k.nat?', '+k.nat+' players':'')};
+const key=k=>[k.stat,k.comp,k.club,k.nat].join('|');
+const allowed=(s,cm)=>['WC','EU'].includes(cm)?s=='g':cm=='IN'?s=='a'||s=='g':true;
+// ---- data
+let P=[],CL=[],pool=new Map();
+const values=k=>{const m=new Map(),cs=GROUP[k.comp]||[k.comp],ci=k.club?CL.indexOf(k.club):-1;
+P.forEach((p,i)=>{if(k.nat&&p.nat!=k.nat)return;let v=0,ok=0;for(let j=3;j<p.r.length;j+=5){const r=p.r;if(!cs.includes(r[j])||(k.club&&r[j+1]!=ci))continue;const x=k.stat=='a'?r[j+2]:k.stat=='g'?r[j+3]:k.stat=='s'?r[j+4]:r[j+4]<0?-1:r[j+3]+r[j+4];if(x>0){v+=x;ok=1}}if(ok)m.set(i,v)});
+for(const[n,f]of Object.entries(D.fixes[key(k)]||{})){let i=P.findIndex(p=>p.id==n);if(i<0){i=P.length;P.push(mk([f.n,'added by you',0]));}m.set(i,f.v)}return m};
+const mk=r=>{const f=fold(r[0]);return{n:r[0],nat:r[1],y:r[2],r,f,t:f.split(' '),id:f+'|'+r[1]+'|'+r[2]}};
+// ---- saved state
+const KEY='footy-checkout-1';
+const D={set:{names:[{n:'Player 1'},{n:'Player 2'}],start:501,fin:'ten',cap:1,bogey:0,timer:0,legs:1,random:1},mine:[],fixes:{},game:null,recent:[]};
+const take=o=>{if(o&&o.set){if(!o.set.random)o.set.start=501;o.set.random=1;Object.assign(D.set,o.set);D.mine=o.mine||[];D.fixes=o.fixes||{};D.game=o.game||null;D.recent=o.recent||[]}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+window.claude?.hot?.snapshot?.(()=>JSON.parse(JSON.stringify(D)));
+// ---- setup screen
+let ready=0;
+const show=v=>{document.body.dataset.v=v;for(const x of['home','play','end'])$(x).hidden=x!=v;scrollTo(0,0);clearInterval(tick);clearTimeout(cpuT)};
+let tick=0,cpuT=0;
+const scoring=()=>[...pool.values()].filter(v=>!D.set.cap||v<=180).sort((a,b)=>b-a);
+const suggest=()=>{const s=scoring().slice(0,30).reduce((a,b)=>a+b,0);return s>=2500?501:s>=1500?301:s>=500?101:51};
+const drawHome=()=>{$('start').disabled=!ready;$('cinfo').hidden=!!ready;$('resume').hidden=!ready||!D.game;
+$('names').innerHTML=D.set.names.map((p,i)=>`<div>${p.cpu?`<select id="n${i}" aria-label="Computer level" style="flex:1">${[1,2,3].map(l=>`<option value="${l}" ${p.cpu==l?'selected':''}>Computer, ${['easy','medium','hard'][l-1]}</option>`).join('')}</select>`:`<input id="n${i}" maxlength="16" value="${esc(p.n)}" aria-label="Player ${i+1} name">`}${D.set.names.length>1?`<button data-x="${i}" aria-label="Remove player ${i+1}">Remove</button>`:''}</div>`).join('');
+$('addp').hidden=D.set.names.length>5;$('addc').hidden=D.set.names.length>5||D.set.names.some(p=>p.cpu);
+$('opts').innerHTML=[['start','Start on',[[51,51],[101,101],[301,301],[501,501],[701,701]]],['fin','Finish',[['ten','0 to −10'],['zero','Exactly 0']]],['cap','Numbers over 180',[[1,'Bust'],[0,'Allowed']]],['bogey','Scores you can’t throw with three darts',[[1,'Bust'],[0,'Allowed']]],['timer','Time per turn',[[0,'None'],[15,'15 s'],[30,'30 s'],[60,'60 s']]],['legs','First to',[[1,'1 leg'],[2,'2'],[3,'3'],[5,'5']]]].map(([f,l,o])=>`<div><div class="l">${l}</div><div class="seg">${o.map(([v,t])=>`<button data-o="${f}" data-v="${v}" aria-pressed="${D.set[f]==v}">${t}</button>`).join('')}</div></div>`).join('')};
+// ---- the question: builds a fresh category from any league, club, country and stat, skipping the last 60 it gave
+const any=a=>a[Math.random()*a.length|0],odds=o=>{let x=Math.random()*Object.values(o).reduce((a,b)=>a+b);for(const k in o)if((x-=o[k])<0)return k;return Object.keys(o)[0]};
+let tally=null;const HOME='England,Scotland,Wales,Republic of Ireland,Northern Ireland,France,Germany,Spain,Italy,Portugal,Netherlands,Belgium,Croatia,Denmark,Sweden,Norway,Poland,Turkey,Brazil,Argentina,Uruguay,Colombia,Mexico,United States,Ivory Coast,Nigeria,Ghana,Senegal,Cameroon,Morocco,Japan,South Korea,Australia'.split(',');
+const count=()=>{const t={club:{},nat:{}};for(const p of P){const seen=new Set;for(let j=3;j<p.r.length;j+=5){const m=p.r[j],n=CL[p.r[j+1]];if(n)(t.club[m]??={})[n]=(t.club[m][n]||0)+1;if(!seen.has(m)){seen.add(m);(t.nat[m]??={})[p.nat]=(t.nat[m][p.nat]||0)+1}}}return t};
+const surprise=()=>{tally??=count();const over=(o,n)=>Object.keys(o||{}).filter(k=>k&&o[k]>=n),big=k=>(tally.club.CL[k]||0)>=45;let k;
+for(let t=0;t<150;t++){const kind=odds({club:42,nat:24,euro:12,country:14,league:8});
+if(kind=='club'){const m=odds({PL:40,LL:14,SA:14,BL:12,FR:8,SP:4,CH:8}),L=over(tally.club[m],60).filter(x=>['PL','CH'].includes(m)||big(x));k=c(odds({a:50,g:32,s:8,gs:10}),m,any(L)||'')}
+else if(kind=='nat'){const m=odds({PL:45,LL:12,SA:12,BL:10,FR:5,CL:12,TOP5:4});k=c(odds({a:55,g:35,gs:10}),m,'',m=='TOP5'?any(over(tally.nat.PL,30)):any(over(tally.nat[m],m=='PL'?25:40)))}
+else if(kind=='euro')k=c(odds({a:60,g:40}),odds({CL:75,EL:25}),any(over(tally.club.CL,60)));
+else if(kind=='country')k=c(odds({a:65,g:35}),'IN','',any(HOME));
+else k=c(odds({a:40,g:35,s:12,gs:13}),odds({PL:4,LL:3,SA:3,BL:3,FR:2,SP:2,CH:2,L1:1,NL:1,PT:1,TOP5:2,CL:3,EL:2}));
+if(D.recent.includes(key(k)))continue;const v=[...values(k).values()].filter(x=>x<=180).sort((a,b)=>b-a);if(v.length>=30&&v.slice(0,30).reduce((a,b)=>a+b,0)>=500)break}
+D.recent.push(key(k));D.recent=D.recent.slice(-60);return k};
+$('names').oninput=e=>{const p=D.set.names[+e.target.id.slice(1)];if(p.cpu)p.cpu=+e.target.value;else p.n=e.target.value;save()};
+$('names').onclick=e=>{const i=e.target.dataset.x;if(i!=null){D.set.names.splice(i,1);drawHome();save()}};
+$('addp').onclick=()=>{D.set.names.push({n:'Player '+(D.set.names.filter(p=>!p.cpu).length+1)});drawHome();save()};
+$('addc').onclick=()=>{D.set.names.push({n:'Computer',cpu:2});drawHome();save()};
+$('opts').onclick=e=>{const o=e.target.dataset.o;if(!o)return;const v=e.target.dataset.v;D.set[o]=o=='fin'?v:+v;drawHome();save()};
+// ---- the game. G holds everything a leg needs, so undo is a stack of copies
+let G=null,sel=-1,list=[];
+const BOGEY=[163,166,169,172,173,175,176,178,179];
+const newLeg=(wins,first)=>{const s=D.set;return{cat:null,rule:{start:s.start,fin:s.fin,cap:s.cap,bogey:s.bogey,timer:s.timer,legs:s.legs},pl:s.names.map((p,i)=>({n:(p.n||'').trim()||'Player '+(i+1),cpu:p.cpu||0,s:s.start,d:0})),wins:wins||s.names.map(()=>0),turn:first,first,log:[],used:[],won:-1,hist:[]}};
+// a random game reveals its category as it opens, and starts lower if the numbers are small
+const deal=()=>{const k=surprise();pool=values(k);return[k,Math.min(D.set.start,suggest())]};const reveal=()=>'Your question: '+title(G.cat)+'.'+(G.rule.start<D.set.start?' Low numbers, so you start on '+G.rule.start+'.':'');
+$('start').onclick=()=>{G=newLeg(null,0);const[k,n]=deal();G.cat={...k};G.rule.start=n;G.pl.forEach(p=>p.s=n);G.msg=reveal();D.game=G;save();play()};
+$('resume').onclick=()=>{G=D.game;pool=values(G.cat);G.won<0?play():finish()};
+const play=()=>{show('play');pool=values(G.cat);$('q').value='';list=[];draw();turnStart()};
+const cur=()=>G.pl[G.turn];
+const draw=()=>{const p=cur();$('ptitle').textContent=title(G.cat);$('who').textContent=G.pl.length>1?p.n:'To go';$('big').textContent=p.s;
+{const a=usable().map(([,v])=>p.s-v).filter(x=>x<=0&&x>=(G.rule.fin=='ten'?-10:0)),z=a.filter(x=>!x).length,n=a.length;$('outs').textContent=!n?'No checkouts from here':n+(n==1?' checkout':' checkouts')+(G.rule.fin=='ten'?', '+z+' on zero':'')}
+$('others').innerHTML=G.pl.length>1?G.pl.map((x,i)=>`<div class="${i==G.turn?'on':''}">${esc(x.n)} <span class="num">${x.s}</span>${G.rule.legs>1?`<span>${G.wins[i]} won</span>`:''}</div>`).join(''):'';
+const l=G.log[0];$('call').innerHTML=G.msg?esc(G.msg):l?callText(l):'Pick someone. '+(G.rule.cap?'180 is the most one name can score.':'Any number counts.');
+$('log').innerHTML=G.log.map(row).join('');$('undo').disabled=!G.hist.length;$('q').disabled=!!p.cpu;for(const b of['skip','hint','fix'])$(b).disabled=!!p.cpu;sugg()};
+const row=l=>`<li><span>${esc(l.n)}<small>${G.pl.length>1?esc(G.pl[l.p].n)+(l.why?', ':''):''}${esc(l.why||'')}</small></span><span class="num ${l.ok?'hit':'bust'}">${l.v==null?'–':l.v}</span><span class="num">${l.s}</span></li>`;
+const callText=l=>l.ok?`<span class="num hit">${l.v}</span>${esc(l.n)}`:`<span class="num bust">${l.v==null?'0':'Bust'}</span>${esc(l.n)}${l.v==null?'':', '+l.v}. ${esc(l.why)}.`;
+const push=()=>{const{hist,...r}=G;hist.push(JSON.stringify(r));if(hist.length>40)hist.shift()};
+const throwIt=(name,v,id)=>{push();G.msg='';const p=cur(),floor=G.rule.fin=='ten'?-10:0;let ok=1,why='';p.d++;
+if(v==null){ok=0;why=id?'Not in this category':name=='Passed'?'No throw':'Out of time'}else if(G.rule.cap&&v>180){ok=0;why='Over 180'}else if(G.rule.bogey&&BOGEY.includes(v)){ok=0;why='Not a three-dart score'}else if(p.s-v<floor){ok=0;why='Too many'}
+if(ok)p.s-=v;if(id)G.used.push(id);G.log.unshift({n:name,v,p:G.turn,s:p.s,ok,why,id});
+if(ok&&p.s<=0){G.won=G.turn;G.wins[G.turn]++;save();return finish()}
+G.turn=(G.turn+1)%G.pl.length;$('q').value='';list=[];save();draw();turnStart()};
+const turnStart=()=>{clearInterval(tick);clearTimeout(cpuT);const p=cur();$('clock').hidden=!G.rule.timer||!!p.cpu;
+if(p.cpu){cpuT=setTimeout(cpu,1500);return}
+if(G.rule.timer){let t=G.rule.timer;$('clock').textContent=t;tick=setInterval(()=>{if($('dlg').open)return;$('clock').textContent=--t;if(t<=0){clearInterval(tick);throwIt('Time up',null)}},1000)}};
+const usable=()=>[...pool].filter(([i,v])=>!G.used.includes(P[i].id)&&(!G.rule.cap||v<=180)&&!(G.rule.bogey&&BOGEY.includes(v)));
+const cpu=()=>{const p=cur(),l=p.cpu,fl=G.rule.fin=='ten'?-10:0,a=usable().sort((x,y)=>y[1]-x[1]).slice(0,[60,200,700][l-1]),fit=a.filter(([,v])=>p.s-v>=fl),out=fit.filter(([,v])=>p.s-v<=0),pick=x=>x[Math.random()*x.length|0];
+if(out.length&&Math.random()<[.3,.6,.9][l-1]){const[i,v]=pick(out);return throwIt(P[i].n,v,P[i].id)}
+const safe=fit.filter(([,v])=>p.s-v>0);if(!safe.length||Math.random()<[.25,.12,.03][l-1])return throwIt('Passed',null);
+const[i,v]=pick(safe.slice(0,Math.max(8,Math.ceil(safe.length*[1,.6,.3][l-1]))));throwIt(P[i].n,v,P[i].id)};
+// ---- search: every player in the database, best known first, so the list gives nothing away
+const lev=(a,b,m)=>{if(Math.abs(a.length-b.length)>m)return 9;let r=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(r[j]+1,n[j-1]+1,r[j-1]+(a[i-1]!=b[j-1]));r=n}return r[b.length]};
+const search=q=>{const t=fold(q).split(' ').filter(Boolean),o=[];if(t.join('').length<3)return o;const full=t.join(' ');
+for(let i=0;i<P.length;i++)if(P[i].f==full)o.push(i);
+for(let i=0;i<P.length&&o.length<7;i++)if(P[i].f!=full&&t.every(x=>P[i].t.some(y=>y.startsWith(x))))o.push(i);
+if(o.length<3&&full.length>4){const w=t.map(x=>[x,x.length>6?2:x.length>3?1:0]);for(let i=0;i<P.length&&o.length<7;i++)if(!o.includes(i)&&w.every(([x,m])=>P[i].t.some(y=>lev(x,y,m)<=m)))o.push(i)}return o.slice(0,7)};
+const sugg=()=>{const v=$('q').value;list=search(v);$('sug').innerHTML=list.map(i=>{const p=P[i],u=G.used.includes(p.id);return `<button data-i="${i}" ${u?'disabled':''}>${esc(p.n)}<span>${u?'Already said':esc(p.nat)+(p.y?', born '+p.y:'')}</span></button>`}).join('')+(fold(v).length>2&&!list.length?'<button data-i="new">Can’t find them. Set a number</button>':'')};
+let deb=0;$('q').oninput=()=>{clearTimeout(deb);deb=setTimeout(sugg,90)};
+const say=i=>{const p=P[i];if(!p||cur().cpu||G.used.includes(p.id))return;throwIt(p.n,pool.has(i)?pool.get(i):null,p.id);if(!cur().cpu&&G.won<0)$('q').focus()};
+$('q').onkeydown=e=>{if(e.key=='Enter'){clearTimeout(deb);sugg();if(list.length==1||(list.length&&P[list[0]].f==fold($('q').value)&&!(list[1]&&P[list[1]].f==P[list[0]].f)))say(list[0])}};
+$('sug').onclick=e=>{const b=e.target.closest('button');if(!b)return;b.dataset.i=='new'?openFix($('q').value):say(+b.dataset.i)};
+const undo=()=>{do{G={...JSON.parse(G.hist.pop()),hist:G.hist}}while(G.hist.length&&cur().cpu);D.game=G;save();play()};
+$('undo').onclick=undo;$('undo2').onclick=undo;
+$('skip').onclick=()=>throwIt('Passed',null);
+$('hint').onclick=()=>{const s=cur().s,fl=G.rule.fin=='ten'?-10:0,a=usable().filter(([,v])=>s-v>=fl).sort((x,y)=>y[1]-x[1]),out=a.filter(([,v])=>s-v<=0),b=(out.length?out:a).slice(0,12),x=b[Math.random()*b.length|0];
+G.msg=x?(out.length?'This one finishes: ':'Try ')+P[x[0]].n.split(' ').map(w=>w[0]+'.').join(' ')+' from '+P[x[0]].nat:'Nothing left that fits.';draw()};
+$('quit').onclick=()=>{D.game=G;save();setHome()};
+const setHome=()=>{show('home');drawHome()};
+// ---- hand-set numbers
+let redo=0;
+const openFix=n=>{const l=G.log[0];redo=!n&&l&&l.id&&l.v==null?1:0;$('fname').value=n||(redo?l.n:'');$('fnum').value='';$('fcat').textContent=title(G.cat)+(redo?'. Saving replays that turn.':'');$('dlg').showModal()};
+$('fix').onclick=()=>openFix('');$('fcancel').onclick=()=>$('dlg').close();
+$('fform').onsubmit=e=>{e.preventDefault();const n=$('fname').value.trim(),v=parseInt($('fnum').value,10);if(!n||!(v>=0&&v<2000)){$('fcat').textContent='Add a name and a whole number.';return}
+const l=G.log[0],same=redo&&fold(l.n)==fold(n);let id=same?l.id:null;
+if(!id){const h=P.filter(p=>p.f==fold(n));id=(h[0]||{id:fold(n)+'|added by you|0'}).id}
+(D.fixes[key(G.cat)]??={})[id]={n,v};$('dlg').close();
+if(same){G={...JSON.parse(G.hist.pop()),hist:G.hist};D.game=G}
+pool=values(G.cat);save();
+if(same){$('clock').hidden=true;throwIt(n,v,id)}else{G.msg=n+' is now set.';$('q').value=n;draw()}};
+// ---- end of a leg
+const finish=()=>{show('end');const w=G.pl[G.won],over=G.wins[G.won]>=G.rule.legs,solo=G.pl.length==1;
+$('won').textContent=solo?'Checked out':w.n+(over&&G.rule.legs>1?' wins the match':' wins');$('wonp').textContent=`${G.log[0].n}, ${G.log[0].v}, finished it after ${w.d} ${w.d==1?'throw':'throws'}.`+(G.rule.legs>1?' Legs: '+G.pl.map((p,i)=>p.n+' '+G.wins[i]).join(', ')+'.':'');
+$('next').textContent=(over?'Play again':'Next leg')+', new question';$('elog').innerHTML=G.log.map(row).join('');
+$('missed').innerHTML=[...pool].filter(([i])=>!G.used.includes(P[i].id)).sort((a,b)=>b[1]-a[1]).filter(([,v])=>!G.rule.cap||v<=180).slice(0,12).map(([i,v])=>`<li><span>${esc(P[i].n)}<small>${esc(P[i].nat)}</small></span><span></span><span class="num">${v}</span></li>`).join('')};
+const cont=()=>{const over=G.wins[G.won]>=G.rule.legs,f=(G.first+1)%G.pl.length,o=G;const rule={...o.rule};const[k,n]=deal();rule.start=n;G={...o,cat:k,rule,pl:o.pl.map(p=>({...p,s:rule.start,d:0})),wins:over?o.wins.map(()=>0):o.wins,turn:f,first:f,log:[],used:[],won:-1,hist:[],msg:''};G.msg=reveal();D.game=G;save();play()};
+$('next').onclick=()=>cont();
+$('newcat').onclick=()=>{D.game=null;save();setHome()};
+// ---- load
+const grab=async(u,cb)=>{const r=await fetch(u);if(!r.ok)throw Error(r.status);if(!r.body)return r.json();const rd=r.body.getReader(),b=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;b.push(value);n+=value.length;cb?.(n)}return JSON.parse(await new Blob(b).text())};
+const boot=async d=>{let l=null;try{l=JSON.parse(localStorage.getItem(KEY))}catch(e){}take(d?.set?d:l);drawHome();
+try{CL=await grab('data/clubs.json');P=(await grab('data/players.json',n=>$('cinfo').textContent='Loading players, '+(n/1e6).toFixed(1)+' MB')).map(mk);ready=1;drawHome()}
+catch(e){console.error(e);$('cinfo').textContent='The player list didn’t load. Check your connection and reopen the page.'}};
+const h=window.claude?.hot;h?.ready?h.ready(boot):boot(h?.data);
+}
+</script></body></html>
