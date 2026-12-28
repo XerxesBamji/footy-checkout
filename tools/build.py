@@ -1,7 +1,7 @@
 import pandas as pd,unicodedata,re,json,collections
 import pathlib
 HERE=pathlib.Path(__file__).parent;D=str(HERE/'raw')+'/';OUT=HERE.parent/'public'/'data'
-f=lambda s:re.sub(r'[^a-z ]','',unicodedata.normalize('NFKD',str(s).replace('ø','o').replace('Ø','O').replace('ł','l').replace('đ','d').replace('ı','i').replace('ß','ss').replace('æ','ae').replace('-',' ')).encode('ascii','ignore').decode().lower()).strip()
+f=lambda s:re.sub(r'[^a-z ]','',unicodedata.normalize('NFKD',str(s).replace('ø','o').replace('Ø','O').replace('ł','l').replace('đ','d').replace('ı','i').replace('ß','ss').replace('ð','d').replace('Ð','D').replace('þ','th').replace('Þ','Th').replace('æ','ae').replace('-',' ')).encode('ascii','ignore').decode().lower()).strip()
 p=pd.read_csv(D+'player_performances.csv',low_memory=False);pr=pd.read_csv(D+'player_profiles.csv',low_memory=False)
 pr['nm']=pr.player_name.str.replace(r' \(\d+\)$','',regex=True)
 bad=pr.player_name.isna()
@@ -49,10 +49,12 @@ exec(open(HERE/'worldcup.py').read())
 r=pd.read_csv(D+'res.csv').drop_duplicates(['date','home_team','away_team']);s=pd.read_csv(D+'gs.csv').merge(r[['date','home_team','away_team','tournament']],on=['date','home_team','away_team'])
 s=s[s.own_goal.astype(str).str.upper()!='TRUE'];hit=miss=0
 for t,c in [('FIFA World Cup','WC'),('UEFA Euro','EU')]:
-    for (nm,te),k in s[s.tournament==t].groupby(['scorer','team']).size().items():
+    for (nm,te),(k,last) in s[s.tournament==t].groupby(['scorer','team']).date.agg(['size','max']).apply(tuple,axis=1).items():
         i=find(nm,te)
         if i is None: # same name under another country label, if they were in a squad for this tournament
             z=[j for j in idx.get(f(nm),[]) if any(j in x for x in (SQUAD if c=='WC' else EURO).values())];i=z[0] if len(z)==1 else None
+            z=[j for j in idx.get(f(nm),[]) if P[j]['yr'] and 17<=int(last[:4])-P[j]['yr']<=40 and sum(max(x[2],0) for x in P[j]['rows'])>=80]
+            if i is None and len(z)==1: i=z[0]
         if i is None: miss+=1;i=add(nm,te,[])
         else: hit+=1
         P[i]['rows'].append([c,'',-1,int(k),-1])

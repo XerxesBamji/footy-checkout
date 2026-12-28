@@ -9,7 +9,7 @@ WCP={};fresh=0
 for r_ in wp.itertuples():
     if r_.player_id not in nation: continue
     nm=' '.join(x for x in (r_.given_name,r_.family_name) if x!='not applicable');w={x for x in f(nm).split() if len(x)>2}
-    h=[i for i in born.get(r_.birth_date,[]) if w&set(f(info[i]['nm']).split())]
+    h=[i for i in born.get(r_.birth_date,[]) if same(info[i]['nm'],nm)]
     i=max(h,key=lambda i:len(w&set(f(info[i]['nm']).split()))) if h else find(nm,nation[r_.player_id]) or next((i for i in idx.get(f(nm),[]) if str(P[i]['yr'])==r_.birth_date[:4]),None)
     if i is None:
         if napp.get(r_.player_id,0)<1: continue
@@ -29,7 +29,7 @@ AW=json.load(open(HERE/'awards.json'));EURO=collections.defaultdict(set);lost=[]
 for k,v in AW['euros'].items():
     y,n_=k.split('|')
     for nm,b_ in v:
-        w={x for x in f(nm).split() if len(x)>2};h=[i for i in born.get(b_,[]) if w&set(f(info[i]['nm']).split())]
+        w={x for x in f(nm).split() if len(x)>2};h=[i for i in born.get(b_,[]) if same(info[i]['nm'],nm)]
         i=max(h,key=lambda i:len(w&set(f(info[i]['nm']).split()))) if h else find(nm,n_)
         if i is None: lost.append(nm+' '+y);continue
         if i>0: pl(i)
