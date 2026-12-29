@@ -18,6 +18,8 @@ It needs a web server, because the page fetches its data files.
 - `public/data/groups.json`: groups of players used to narrow a question (teammates, managers, title winners, positions and so on), as gaps between positions in `players.json`
 - `public/data/stats.json`: extra numbers (cards, clean sheets, penalties, single seasons, transfer fees), as pairs of gap to the next position and number
 - `tools/`: rebuilds the data
+- `tools/recent.py`: brings the sources together, matching players by id, birthday and club
+- `tools/names.json`: the names people know, where the Premier League's differ
 - `tools/awards.json`: award winners and Euro squads read from Wikipedia by `tools/wiki.py`
 
 ## Rebuild the data
@@ -30,4 +32,4 @@ Figures added by hand for older players are in `tools/extra.py`. Odd one-off que
 
 ## Data
 
-League and European numbers run to the end of 2024/25, and caps to September 2025. Records before the late 1990s have gaps. Sources: Transfermarkt via [football-datasets](https://github.com/salimt/football-datasets), [international_results](https://github.com/martj42/international_results), the [Fjelstul World Cup Database](https://github.com/jfjelstul/worldcup) (© Joshua C. Fjelstul, CC BY-SA 4.0, matched and cut down here) and Wikipedia (records and award lists, squads, and league totals for about 900 players the first source lacks; text under CC BY-SA 4.0).
+Premier League numbers are the league's own records, 1992/93 to the day `tools/official.py` was last run. Run it and `tools/build.py` again to bring this season up to date. Other leagues, cups and Europe run to the end of 2025/26, except the lower English divisions and the Conference League, which stop at 2024/25. Caps are from summer 2026. Older leagues abroad have gaps. Sources: the Premier League, Transfermarkt via [football-datasets](https://github.com/salimt/football-datasets) and [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets), [international_results](https://github.com/martj42/international_results), the [Fjelstul World Cup Database](https://github.com/jfjelstul/worldcup) (© Joshua C. Fjelstul, CC BY-SA 4.0, matched and cut down here) and Wikipedia (records and award lists and squads; text under CC BY-SA 4.0).

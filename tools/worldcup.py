@@ -16,7 +16,6 @@ for r_ in wp.itertuples():
         y=r_.birth_date[:4];i=add(nm,nation[r_.player_id],[],int(y) if y.isdigit() else 0);fresh+=1
     if i>0: pl(i)
     WCP[r_.player_id]=i
-    if i in WHAND.values(): P[i]['nat']=nation[r_.player_id]
     if napp.get(r_.player_id): P[i]['rows'].append(['WC','',int(napp[r_.player_id]),-1,-1])
 print('World Cup players matched',len(WCP)-fresh,'added',fresh)
 SQUAD=collections.defaultdict(set)
@@ -35,9 +34,9 @@ for k,v in AW['euros'].items():
         if i>0: pl(i)
         EURO[int(y),n_].add(i)
 print('Euro squad players not found',len(lost),lost[:15])
-AKA={'Rod Wallace':'Rodney Wallace','Matthew Le Tissier':'Matt Le Tissier','Son Heung-min':'Heung-min Son','Alisson Becker':'Alisson','Andy Robertson':'Andrew Robertson','Eiður Guðjohnsen':'Eidur Gudjohnsen','Gabriel':'Gabriel Magalhães','Gylfi Sigurðsson':'Gylfi Sigurdsson','Jonny':'Jonny Otto','Savo Milošević':'Savo Milosevic','Andrei Arshavin':'Andrey Arshavin'}
+AKA={'Andrew Johnson':'Andy Johnson','Andrei Kanchelskis':'Andrey Kanchelskis','Alex Manninger':'Alexander Manninger','Benjani Mwaruwari':'Benjani','Thiago':'Igor Thiago','Rod Wallace':'Rodney Wallace','Matthew Le Tissier':'Matt Le Tissier','Son Heung-min':'Heung-min Son','Alisson Becker':'Alisson','Andy Robertson':'Andrew Robertson','Eiður Guðjohnsen':'Eidur Gudjohnsen','Gabriel':'Gabriel Magalhães','Gylfi Sigurðsson':'Gylfi Sigurdsson','Jonny':'Jonny Otto','Savo Milošević':'Savo Milosevic','Andrei Arshavin':'Andrey Arshavin'}
 AWARD={}
 for k,v in AW['awards'].items():
-    r_={nm:find(nm,None,'PL') or find(AKA.get(nm,nm),None,'PL') for nm in v}
+    r_={nm:next((i for i in (find(nm,None,'PL'),find(AKA.get(nm,nm),None,'PL')) if i is not None and hasPL(i)),None) for nm in v}
     print(k,len(v),'not found',[n for n,i in r_.items() if i is None or not any(x[0]=='PL' for x in P[i]['rows'])])
     AWARD[k]={i for i in r_.values() if i is not None}

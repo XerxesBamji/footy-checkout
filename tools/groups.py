@@ -1,36 +1,10 @@
 # Groups of players and extra numbers for the random questions, run by build.py.
 # Teammates: two players count if both played for the club
 # that season and their stays overlapped by two weeks or more. Internationals are not covered.
-STARS='''Emile Heskey,Peter Crouch,Robbie Keane,Michael Owen,Nicolas Anelka,Craig Bellamy,Jermain Defoe,Steven Gerrard,Frank Lampard,Wayne Rooney,Cristiano Ronaldo,Lionel Messi,Zlatan Ibrahimović,Thierry Henry,Didier Drogba,Jamie Vardy,Harry Kane,Mohamed Salah,James Milner,Ashley Young,Joe Cole,Rio Ferdinand,John Terry,David Beckham,Paul Scholes,Ryan Giggs,Jamie Carragher,Fernando Torres,Luis Suárez,Mario Balotelli,Carlos Tevez,Dimitar Berbatov,Darren Bent,Andy Carroll,Kevin Nolan,Jay-Jay Okocha,Louis Saha,Tim Cahill,Tim Howard,Mikel Arteta,Cesc Fàbregas,Robin van Persie,Theo Walcott,Aaron Lennon,Gareth Bale,Luka Modrić,Kyle Walker,Joe Hart,Shaun Wright-Phillips,Scott Parker,Gareth Barry,Stewart Downing,Mark Noble,Jack Grealish,Danny Ings,Danny Welbeck,Daniel Sturridge,Raheem Sterling,Jordan Henderson,Eden Hazard,Sergio Agüero,Vincent Kompany,Kevin De Bruyne,Virgil van Dijk,Christian Eriksen,Marouane Fellaini,Romelu Lukaku,Olivier Giroud,Mesut Özil,Alexis Sánchez,Paul Pogba,Edinson Cavani,Neymar,Kylian Mbappé,Karim Benzema,Sergio Ramos,Andrea Pirlo,Ronaldinho,Andriy Shevchenko,Hernán Crespo,Robert Lewandowski,Antoine Griezmann,Dirk Kuyt,Xabi Alonso,Javier Mascherano,Charlie Adam,Grant Holt,Rickie Lambert,Troy Deeney,Glenn Murray,Callum Wilson,Chris Wood,Bukayo Saka,Marcus Rashford,Harry Maguire,Phil Jones,Jonjo Shelvey,Demba Ba,Harry Kewell,Mark Viduka,Shay Given,Jussi Jääskeläinen,David James,Brad Friedel,Kevin Phillips,Bobby Zamora,Clint Dempsey,Damien Duff,Danny Murphy,Jack Wilshere,Wilfried Zaha,Christian Benteke,Gabriel Agbonlahor,Ross Barkley,Dele Alli,Jesse Lingard,Roy Keane,Patrick Vieira,Dwight Yorke,Sol Campbell,Ruud van Nistelrooy,Edgar Davids,Emmanuel Adebayor,William Gallas,Ashley Cole,Glen Johnson,Pepe Reina,Alan Shearer,Gianluigi Buffon,Iker Casillas,Xavi,Andrés Iniesta,Gerard Piqué,Carles Puyol,Dani Alves,Philipp Lahm,Thomas Müller,Manuel Neuer,Arjen Robben,Franck Ribéry,Toni Kroos,Sergio Busquets,Raúl,Luís Figo,Zinédine Zidane,Paolo Maldini,Alessandro Del Piero,Francesco Totti,Clarence Seedorf,Marek Hamsik,Petr Cech,Edwin van der Sar,Nemanja Matic,Willian,Juan Mata,Pedro,Ángel Di María,Radamel Falcao,Diego Costa,Gonzalo Higuaín,Álvaro Morata,Bruno Fernandes,Erling Haaland,Marco Reus,Mats Hummels,Jadon Sancho,Phil Foden,Bernardo Silva,İlkay Gündoğan,Riyad Mahrez,Kasper Schmeichel,Leighton Baines,Phil Jagielka,Séamus Coleman,Richarlison,Jordan Pickford,Adam Lallana,Michail Antonio,Jarrod Bowen,Dimitri Payet,Aaron Cresswell,Ollie Watkins,Emiliano Martínez,John McGinn,Tyrone Mings,Teemu Pukki,Shane Long,Jonathan Walters,Ryan Shawcross,Charlie Austin,Lewis Dunk,Pascal Groß,Matt Ritchie,Allan Saint-Maximin,Kieran Trippier,Nolberto Solano,Joey Barton,Stephen Ireland,Micah Richards,Nedum Onuoha,Richard Dunne,Robbie Savage,Muzzy Izzet,Neil Lennon,Gary Neville,Phil Neville,Nicky Butt,Andy Cole,Teddy Sheringham,Jimmy Floyd Hasselbaink,Eidur Gudjohnsen,Gianfranco Zola,Claude Makélélé,Michael Ballack,Florent Malouda,Gilberto Silva,Robert Pirès,Jens Lehmann,Tomas Rosicky,Aaron Ramsey,Laurent Koscielny,Per Mertesacker,Granit Xhaka,Pierre-Emerick Aubameyang,Alexandre Lacazette'''.split(',')
-# Players typed in by hand in extra.py have no seasons in the source, so their stays are listed here: club:from:to
-STAYS='''Alan Shearer|Blackburn Rovers:1992-07:1996-07;Newcastle United:1996-07:2006-06
-Robbie Fowler|Liverpool FC:1993-07:2001-11;Leeds United:2001-11:2003-01;Manchester City:2003-01:2006-01;Liverpool FC:2006-01:2007-06;Blackburn Rovers:2008-09:2008-12
-Les Ferdinand|Queens Park Rangers:1992-07:1995-06;Newcastle United:1995-07:1997-07;Tottenham Hotspur:1997-07:2003-01;West Ham United:2003-01:2003-06;Leicester City:2003-07:2004-06;Bolton Wanderers:2004-07:2005-01
-Ian Wright|Arsenal FC:1992-07:1998-06;West Ham United:1998-07:1999-10
-Matt Le Tissier|Southampton FC:1992-07:2002-06
-Emile Heskey|Leicester City:1995-03:2000-03;Liverpool FC:2000-03:2004-06;Birmingham City:2004-07:2006-06;Wigan Athletic:2006-07:2009-01;Aston Villa:2009-01:2012-06;Bolton Wanderers:2014-12:2016-06
-Eric Cantona|Leeds United:1992-07:1992-11;Manchester United:1992-11:1997-06
-Dennis Bergkamp|Arsenal FC:1995-07:2006-06
-Mark Viduka|Leeds United:2000-07:2004-06;Middlesbrough FC:2004-07:2007-06;Newcastle United:2007-07:2009-06
-Duncan Ferguson|Everton FC:1994-10:1998-11;Newcastle United:1998-11:2000-08;Everton FC:2000-08:2006-06
-Ray Parlour|Arsenal FC:1992-07:2004-06;Middlesbrough FC:2004-07:2007-01
-Martin Keown|Everton FC:1992-07:1993-02;Arsenal FC:1993-02:2004-06
-David Seaman|Arsenal FC:1992-07:2003-06;Manchester City:2003-07:2004-01
-Gary McAllister|Leeds United:1992-07:1996-06;Coventry City:1996-07:2000-06;Liverpool FC:2000-07:2002-06
-Lee Dixon|Arsenal FC:1992-07:2002-06
-Kenny Cunningham|Wimbledon FC:1994-11:2002-06;Birmingham City:2002-07:2006-06
-Chris Perry|Wimbledon FC:1993-07:1999-06;Tottenham Hotspur:1999-07:2003-08;Charlton Athletic:2003-09:2005-06
-Jason Dodd|Southampton FC:1992-07:2005-01
-Kevin Davies|Southampton FC:1997-07:1998-05;Blackburn Rovers:1998-07:1999-08;Southampton FC:1999-08:2003-06;Bolton Wanderers:2003-07:2013-06
-Lee Bowyer|Charlton Athletic:1994-07:1996-06;Leeds United:1996-07:2003-01;West Ham United:2003-01:2003-06;Newcastle United:2003-07:2006-06;West Ham United:2006-07:2009-01;Birmingham City:2009-01:2011-06
-Nigel Martyn|Crystal Palace:1992-07:1996-06;Leeds United:1996-07:2003-08;Everton FC:2003-09:2006-06
-Stephen Carr|Tottenham Hotspur:1993-07:2004-08;Newcastle United:2004-08:2008-06;Birmingham City:2009-02:2013-06
-Steve Watson|Newcastle United:1992-07:1998-10;Aston Villa:1998-10:2000-07;Everton FC:2000-07:2005-06;West Bromwich Albion:2005-07:2007-01
-Nick Barmby|Tottenham Hotspur:1992-07:1995-07;Middlesbrough FC:1995-08:1996-10;Everton FC:1996-11:2000-07;Liverpool FC:2000-07:2002-08;Leeds United:2002-08:2004-06
-Paul Telfer|Coventry City:1995-07:2001-10;Southampton FC:2001-11:2005-06'''
+STARS='''Emile Heskey,Alan Smith,Mark Pembridge,Peter Crouch,Robbie Keane,Michael Owen,Nicolas Anelka,Craig Bellamy,Jermain Defoe,Steven Gerrard,Frank Lampard,Wayne Rooney,Cristiano Ronaldo,Lionel Messi,Zlatan Ibrahimović,Thierry Henry,Didier Drogba,Jamie Vardy,Harry Kane,Mohamed Salah,James Milner,Ashley Young,Joe Cole,Rio Ferdinand,John Terry,David Beckham,Paul Scholes,Ryan Giggs,Jamie Carragher,Fernando Torres,Luis Suárez,Mario Balotelli,Carlos Tevez,Dimitar Berbatov,Darren Bent,Andy Carroll,Kevin Nolan,Jay-Jay Okocha,Louis Saha,Tim Cahill,Tim Howard,Mikel Arteta,Cesc Fàbregas,Robin van Persie,Theo Walcott,Aaron Lennon,Gareth Bale,Luka Modrić,Kyle Walker,Joe Hart,Shaun Wright-Phillips,Scott Parker,Gareth Barry,Stewart Downing,Mark Noble,Jack Grealish,Danny Ings,Danny Welbeck,Daniel Sturridge,Raheem Sterling,Jordan Henderson,Eden Hazard,Sergio Agüero,Vincent Kompany,Kevin De Bruyne,Virgil van Dijk,Christian Eriksen,Marouane Fellaini,Romelu Lukaku,Olivier Giroud,Mesut Özil,Alexis Sánchez,Paul Pogba,Edinson Cavani,Neymar,Kylian Mbappé,Karim Benzema,Sergio Ramos,Andrea Pirlo,Ronaldinho,Andriy Shevchenko,Hernán Crespo,Robert Lewandowski,Antoine Griezmann,Dirk Kuyt,Xabi Alonso,Javier Mascherano,Charlie Adam,Grant Holt,Rickie Lambert,Troy Deeney,Glenn Murray,Callum Wilson,Chris Wood,Bukayo Saka,Marcus Rashford,Harry Maguire,Phil Jones,Jonjo Shelvey,Demba Ba,Harry Kewell,Mark Viduka,Shay Given,Jussi Jääskeläinen,David James,Brad Friedel,Kevin Phillips,Bobby Zamora,Clint Dempsey,Damien Duff,Danny Murphy,Jack Wilshere,Wilfried Zaha,Christian Benteke,Gabriel Agbonlahor,Ross Barkley,Dele Alli,Jesse Lingard,Roy Keane,Patrick Vieira,Dwight Yorke,Sol Campbell,Ruud van Nistelrooy,Edgar Davids,Emmanuel Adebayor,William Gallas,Ashley Cole,Glen Johnson,Pepe Reina,Alan Shearer,Gianluigi Buffon,Iker Casillas,Xavi,Andrés Iniesta,Gerard Piqué,Carles Puyol,Dani Alves,Philipp Lahm,Thomas Müller,Manuel Neuer,Arjen Robben,Franck Ribéry,Toni Kroos,Sergio Busquets,Raúl,Luís Figo,Zinédine Zidane,Paolo Maldini,Alessandro Del Piero,Francesco Totti,Clarence Seedorf,Marek Hamsik,Petr Cech,Edwin van der Sar,Nemanja Matic,Willian,Juan Mata,Pedro,Ángel Di María,Radamel Falcao,Diego Costa,Gonzalo Higuaín,Álvaro Morata,Bruno Fernandes,Erling Haaland,Marco Reus,Mats Hummels,Jadon Sancho,Phil Foden,Bernardo Silva,İlkay Gündoğan,Riyad Mahrez,Kasper Schmeichel,Leighton Baines,Phil Jagielka,Séamus Coleman,Richarlison,Jordan Pickford,Adam Lallana,Michail Antonio,Jarrod Bowen,Dimitri Payet,Aaron Cresswell,Ollie Watkins,Emiliano Martínez,John McGinn,Tyrone Mings,Teemu Pukki,Shane Long,Jonathan Walters,Ryan Shawcross,Charlie Austin,Lewis Dunk,Pascal Groß,Matt Ritchie,Allan Saint-Maximin,Kieran Trippier,Nolberto Solano,Joey Barton,Stephen Ireland,Micah Richards,Nedum Onuoha,Richard Dunne,Robbie Savage,Muzzy Izzet,Neil Lennon,Gary Neville,Phil Neville,Nicky Butt,Andy Cole,Teddy Sheringham,Jimmy Floyd Hasselbaink,Eidur Gudjohnsen,Gianfranco Zola,Claude Makélélé,Michael Ballack,Florent Malouda,Gilberto Silva,Robert Pirès,Jens Lehmann,Tomas Rosicky,Aaron Ramsey,Laurent Koscielny,Per Mertesacker,Granit Xhaka,Pierre-Emerick Aubameyang,Alexandre Lacazette'''.split(',')
 day=lambda t:pd.Timestamp(t).toordinal()
 moves=collections.defaultdict(list)
-h=pd.read_csv(D+'transfer_history.csv',usecols=['player_id','transfer_date','from_team_id','to_team_id']).dropna()
+h=TRANSFERS[['player_id','transfer_date','from_team_id','to_team_id']].dropna()
 for i,d,a,b_ in h.sort_values('transfer_date').itertuples(index=False): moves[i].append((day(d),a,b_))
 def stays(i,t,lo,hi):
     # the parts of one season that player i spent at team t, by transfer dates; all of it when there are none
@@ -44,27 +18,20 @@ def stays(i,t,lo,hi):
     return o or [(lo,hi)]
 team=collections.defaultdict(list);mine=collections.defaultdict(list)
 def put(i,t,s): team[t].append((i,)+s);mine[i].append((t,)+s)
-u=p[(p.nb_on_pitch>0)&(p.season_name!='25/26')&p.player_id.isin(list(P))][['player_id','team_id','season_name']].drop_duplicates()
+u=p[(p.nb_on_pitch>0)&p.player_id.isin(list(P))][['player_id','team_id','season_name']].drop_duplicates()
 for i,t,s in u.itertuples(index=False):
     if '/' in s: y=int(s[:2]);y+=1900 if y>40 else 2000;lo,hi=day(f'{y}-07-01'),day(f'{y+1}-06-30')
     else: lo,hi=day(s+'-01-01'),day(s+'-12-31')
     for x in stays(i,t,lo,hi): put(i,t,x)
 tid={}
 for t,k in tn.items(): tid.setdefault(k,t)
-hand={v['nm']:i for i,v in P.items() if i<0 and any(r[0]=='PL' for r in v['rows'])}
-for l in STAYS.split('\n'):
-    nm,z=l.split('|')
-    for e in z.split(';'):
-        k,a,b_=e.split(':');put(hand[nm],tid[k],(day(a+'-01'),(pd.Timestamp(b_+'-01')+pd.offsets.MonthEnd()).toordinal()))
-for i,t,(lo,hi) in WSTAY: put(i,t,(day(f'{lo}-07-01'),day(f'{hi}-06-30')) if hi>lo else (day(f'{lo}-01-01'),day(f'{lo}-12-31')))
-hand={**WHAND,**hand}
 GROUPS=collections.defaultdict(dict)
 # STARS come first, then everyone well known by the numbers: a long Premier League, Champions League or England career
 got=lambda v,c:sum(r[2] for r in v['rows'] if r[0]==c and r[2]>0)
 known={i for i,v in P.items() if mine[i] and (got(v,'PL')>=230 or got(v,'CL')>=75 or (v['nat']=='England' and got(v,'IN')>=20 and got(v,'PL')>=100))}
 STARS+=sorted({P[i]['nm'] for i in known if len(idx[f(P[i]['nm'])])==1}-set(STARS))
 for nm in STARS:
-    i=hand.get(nm) or find(nm)
+    i=find(nm,None,'PL') or find(nm)
     if i is None or not mine[i]: print('no seasons for',nm);continue
     GROUPS['mate'][P[i]['nm']]={j for t,lo,hi in mine[i] for j,x,y in team[t] if j!=i and min(hi,y)-max(lo,x)>=14}
 
@@ -74,7 +41,7 @@ for (y,n_),x in EURO.items(): GROUPS['eury'].setdefault(str(y),set()).update(x);
 GROUPS['eurn']={k:v for k,v in GROUPS['eurn'].items() if len(v)>=60}
 GROUPS['award']=AWARD
 for nm in STARS:
-    i=hand.get(nm) or find(nm);x=set().union(*[x for x in [*SQUAD.values(),*EURO.values()] if i in x])-{i}
+    i=find(nm,None,'PL') or find(nm);x=set().union(*[x for x in [*SQUAD.values(),*EURO.values()] if i in x])-{i}
     if len(x)>=40: GROUPS['wcmate'][P[i]['nm']]=x
 GROUPS['wcn']={k:v for k,v in GROUPS['wcn'].items() if len(v)>=60}
 EURWIN={1996:'Germany',2000:'France',2004:'Greece',2008:'Spain',2012:'Spain',2016:'Portugal',2020:'Italy',2024:'Spain'}
@@ -128,54 +95,37 @@ Nuno Espírito Santo|Valencia CF:2014-07:2015-11;FC Porto:2016-07:2017-05;Wolver
 Marco Silva|Hull City:2017-01:2017-05;Watford FC:2017-07:2018-01;Everton FC:2018-07:2019-11;Fulham FC:2021-07:2025-06
 Paul Lambert|Norwich City:2009-09:2012-05;Aston Villa:2012-07:2015-01
 Martin Jol|Tottenham Hotspur:2004-11:2007-10;Hamburger SV:2008-07:2009-05;Ajax Amsterdam:2009-07:2010-11;Fulham FC:2011-07:2013-11'''
+# The match files name both managers for every game since 2012, which gives last season's spells and some newer managers
+NEWER='Arne Slot,Andoni Iraola,Oliver Glasner,Ange Postecoglou,Rúben Amorim,Thomas Frank,Enzo Maresca,Roberto De Zerbi,Daniel Farke,Scott Parker,Erik ten Hag,Ralph Hasenhüttl,Fabian Hürzeler,Marcelo Bielsa,Régis Le Bris,Xabi Alonso,Luis Enrique,Hansi Flick,Vincent Kompany'.split(',')
+BOSS={l.split('|')[0]:[tuple(e.split(':')) for e in l.split('|')[1].split(';')] for l in BOSSES.split('\n')};LISTED=set(BOSS)
+games_=pd.concat([gm[['date','season',f'{x}_club_id',f'{x}_club_manager_name']].set_axis(['d','s','t','m'],axis=1) for x in ('home','away')]).dropna().sort_values('d')
+for (nm,t),z in games_[games_.m.isin(LISTED|set(NEWER))].groupby(['m','t']):
+    if t not in tn: continue
+    if nm in LISTED: z=z[z.s==2025]
+    run=[]
+    for d_ in z.d:
+        if run and day(d_)-day(run[-1][1])<120: run[-1][1]=d_
+        else: run.append([d_,d_])
+    BOSS.setdefault(nm,[]).extend((tn[t],a_[:7],b_[:7]) for a_,b_ in run)
+print('managers not found',set(NEWER)-set(BOSS))
 mend=lambda t:(pd.Timestamp(t+'-01')+pd.offsets.MonthEnd()).toordinal()
-for l in BOSSES.split('\n'):
-    nm,z=l.split('|')
-    GROUPS['boss'][nm]={j for e in z.split(';') for k,a,b_ in [e.split(':')] for j,x,y in team[tid[k]] if min(mend(b_),y)-max(day(a+'-01'),x)>=14}
+for nm,z in BOSS.items():
+    GROUPS['boss'][nm]={j for k,a,b_ in z for j,x,y in team[tid[k]] if min(mend(b_),y)-max(day(a+'-01'),x)>=14}
 
 # Winners, one club per season from 1992/93: anyone who played in that competition for them that season
 MU,ARS,CHE,MC,LIV='Manchester United','Arsenal FC','Chelsea FC','Manchester City','Liverpool FC';RM,BA,MI,BM='Real Madrid','FC Barcelona','AC Milan','Bayern Munich'
-PLW=[MU,MU,'Blackburn Rovers',MU,MU,ARS,MU,MU,MU,ARS,MU,ARS,CHE,CHE,MU,MU,MU,CHE,MU,MC,MU,MC,CHE,'Leicester City',CHE,MC,MC,LIV,MC,MC,MC,MC,LIV]
-CLW=['Olympique Marseille',MI,'Ajax Amsterdam','Juventus FC','Borussia Dortmund',RM,MU,RM,BM,RM,MI,'FC Porto',LIV,BA,MI,MU,BA,'Inter Milan',BA,CHE,BM,RM,BA,RM,RM,RM,LIV,BM,CHE,RM,MC,RM,'Paris Saint-Germain']
-assert len(PLW)==len(CLW)==33
+PLW=[MU,MU,'Blackburn Rovers',MU,MU,ARS,MU,MU,MU,ARS,MU,ARS,CHE,CHE,MU,MU,MU,CHE,MU,MC,MU,MC,CHE,'Leicester City',CHE,MC,MC,LIV,MC,MC,MC,MC,LIV,ARS]
+CLW=['Olympique Marseille',MI,'Ajax Amsterdam','Juventus FC','Borussia Dortmund',RM,MU,RM,BM,RM,MI,'FC Porto',LIV,BA,MI,MU,BA,'Inter Milan',BA,CHE,BM,RM,BA,RM,RM,RM,LIV,BM,CHE,RM,MC,RM,'Paris Saint-Germain','Paris Saint-Germain']
+assert len(PLW)==len(CLW)==34
 for nm,cc,W in [('Premier League','PL',PLW),('Champions League','CL',CLW)]:
     w={(y+1992,tid[k]) for y,k in enumerate(W)}
     z=q[q.c==cc];g_={i for i,y,t in z[['player_id','ys','team_id']].itertuples(index=False) if (y,t) in w}
-    if cc=='PL': g_|={i for i in hand.values() for t,lo,hi in mine[i] for y,k in w if k==t and min(hi,day(f'{y+1}-05-31'))-max(lo,day(f'{y}-08-01'))>60}
     GROUPS['won'][nm]=g_
 
-# What the profiles say. Hand-entered players: position|left foot|cm if it matters|city
-SELF='''Alan Shearer|Centre-Forward|||Newcastle upon Tyne
-Robbie Fowler|Centre-Forward|left||Liverpool
-Les Ferdinand|Centre-Forward|||London
-Ian Wright|Centre-Forward|||London
-Matt Le Tissier|Attacking Midfield|||
-Emile Heskey|Centre-Forward|||
-Eric Cantona|Centre-Forward|||
-Dennis Bergkamp|Centre-Forward|||Amsterdam
-Mark Viduka|Centre-Forward|||
-Duncan Ferguson|Centre-Forward||193|
-Ray Parlour|Midfield|||
-Martin Keown|Centre-Back|||
-David Seaman|Goalkeeper||193|
-Gary McAllister|Midfield|||
-Lee Dixon|Right-Back|||Manchester
-Kenny Cunningham|Centre-Back|||Dublin
-Chris Perry|Centre-Back|||London
-Jason Dodd|Right-Back|||
-Kevin Davies|Centre-Forward|||
-Lee Bowyer|Midfield|||London
-Nigel Martyn|Goalkeeper|||
-Stephen Carr|Right-Back|||Dublin
-Steve Watson|Right-Back|||
-Nick Barmby|Attacking Midfield|||
-Paul Telfer|Right-Back|||'''
-own={hand[a[0]]:a[1:] for a in (l.split('|') for l in SELF.split('\n'))}
+# What the profiles say
 CITY={'Lisboa':'Lisbon','Newcastle upon Tyne':'Newcastle'}
 CITIES={'London','Manchester','Liverpool','Birmingham','Dublin','Glasgow','Paris','Amsterdam','Madrid','São Paulo','Rio de Janeiro','Buenos Aires','Lisboa','Rotterdam','Leeds','Sheffield','Nottingham','Marseille','Barcelona','Montevideo','Lagos'}
 facts={i:(str(a).split(' - ')[-1],b_,h_ if h_==h_ else 0,z) for i,a,b_,h_,z in pr[['player_id','position','foot','height','place_of_birth']].itertuples(index=False) if i in P}
-facts.update(WFACT)
-for i,(a,b_,h_,z) in own.items(): facts[i]=(a,b_,float(h_ or 0),z)
 POS={'Goalkeeper':'goalkeepers','Centre-Back':'centre-backs','Left-Back':'left-backs','Right-Back':'right-backs','Defensive Midfield':'defensive midfielders','Attacking Midfield':'attacking midfielders','Centre-Forward':'strikers','Left Winger':'wingers','Right Winger':'wingers'}
 for i,(a,b_,h_,z) in facts.items():
     A=lambda k,n: GROUPS[k].setdefault(n,set()).add(i)
@@ -186,8 +136,6 @@ for i,(a,b_,h_,z) in facts.items():
     if 150<h_<=172: A('pos','players under 5ft 8in')
     if z in CITIES: A('city',CITY.get(z,z))
 u=q[(q.c=='PL')].groupby('player_id').team_id.agg(set).to_dict()
-for i in hand.values():
-    if mine[i]: u[i]={t for t,_,_ in mine[i]}
 for k in (4,5): GROUPS['many'][f'{k} or more Premier League clubs']={i for i,t in u.items() if len(t)>=k}
 
 # Extra numbers. TABLES['y|PL'] = {player: yellow cards}, and so on
@@ -196,19 +144,17 @@ def table(k,s): TABLES[k]={int(i):int(v) for i,v in s.items() if v>0 and i in P}
 for c_ in ('PL','CH','LL','SA','BL','CL'):
     z=q[q.c==c_].groupby('player_id')
     for k,col in (('y','yellow_cards'),('u','subed_in'),('k','clean_sheets'),('p','penalty_goals')): table(f'{k}|{c_}',z[col].sum())
-KNOWN={'y|PL':{'Lee Bowyer':99,'Kevin Davies':101},'k|PL':{'David Seaman':141,'Nigel Martyn':137},'p|PL':{'Alan Shearer':56}}
-for k,v in KNOWN.items():
-    for nm,x in v.items(): TABLES[k][hand[nm]]=x
+TABLES['p|PL'][find('Alan Shearer',None,'PL')]=56 # penalties were not logged in the 1990s
 for c_ in ('PL','LL','SA','BL'):
-    for y in range(2012,2025):
+    for y in range(2012,2026):
         z=q[(q.c==c_)&(q.ys==y)].groupby('player_id');e=f'{y}/{(y+1)%100:02d}'
         table(f'g|{c_}|{e}',z.goals.sum())
         if c_=='PL': table(f'gs|{c_}|{e}',z.goals.sum()+z.assists.sum())
     z=q[(q.c==c_)&(q.ys>=2020)].groupby('player_id')
     for k,col in (('a','nb_on_pitch'),('g','goals'),('s','assists')): table(f'{k}|{c_}|since 2020',z[col].sum())
-fee=pd.read_csv(D+'transfer_history.csv',usecols=['player_id','transfer_date','to_team_id','transfer_type','transfer_fee'])
+fee=TRANSFERS[['player_id','transfer_date','to_team_id','transfer_type','transfer_fee']].copy()
 fee['m']=pd.to_numeric(fee.transfer_fee,errors='coerce')/1e6
-fee=fee[(fee.m>=1)&(fee.transfer_type=='Transfer')&(fee.transfer_date<'2025-06-01')&fee.player_id.isin(list(P))]
+fee=fee[(fee.m>=1)&(fee.transfer_type=='Transfer')&fee.player_id.isin(list(P))]
 top=(fee.groupby('player_id').m.max()+.5).astype(int);table('f|',top)
 GROUPS['cost']['€50 million or more']=set(top.index[top>=50]);GROUPS['cost']['€20 million or more']=set(top.index[top>=20])
 for t,z in fee.groupby('to_team_id'):

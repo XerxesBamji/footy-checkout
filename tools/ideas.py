@@ -10,14 +10,8 @@ def fun(name,ids):
     if n<30: print('too few:',name,n);return
     GROUPS['fun'][name]=ids
 
-# ---- every Premier League season of every player: the main source, then career tables for the rest
+# ---- every Premier League season of every player
 SE=[(i,t,y,a,g_) for i,t,y,a,g_ in q[q.c=='PL'].groupby(['player_id','team_id','ys'])[['nb_on_pitch','goals']].sum().reset_index().itertuples(index=False)]
-short_=[]
-for i,k in {**{i:k for k,i in WTITLE.items()},**{i:next((k for k in BOX if re.sub(r' \(.*','',k)==nm),None) for nm,i in hand.items() if i not in WTITLE.values()}}.items():
-    c_=career(CAREER.get(k) or []) if k else None
-    if c_: SE+=[(i,t,y,a,g_) for (t,y),(a,g_) in c_[0].items() if a]
-    else: short_.append(P[i]['nm'])
-print('no season-by-season record for',len(short_),short_[:12])
 def tally(w,col):
     d=collections.Counter()
     for r in SE:
@@ -28,9 +22,6 @@ def both(kind,title,w,goals=True):
     if goals: idea(kind,'Premier League goals '+title,tally(w,4),200)
 BD=dict(pr[['player_id','date_of_birth']].dropna().itertuples(index=False))
 BD={i:tuple(int(x) for x in str(v)[:10].split('-')) for i,v in BD.items()}
-for k,(d,_,_) in WIKI.items():
-    i=WTITLE.get(k) or hand.get(k)
-    if i is not None and len(d)==3: BD[i]=tuple(d)
 age=lambda i,y:y-BD[i][0]-((8,1)<BD[i][1:]) if i in BD else 99 if i not in P or not P[i]['yr'] else y-P[i]['yr'] # on 1 August
 both('age','in seasons they began as a teenager',lambda i,t,y,a,g_:age(i,y)<20)
 both('age','in seasons they began aged 17 or under',lambda i,t,y,a,g_:age(i,y)<18,False)
@@ -38,7 +29,7 @@ both('age','in seasons they began aged 30 or over',lambda i,t,y,a,g_:30<=age(i,y
 both('age','in seasons they began aged 34 or over',lambda i,t,y,a,g_:34<=age(i,y)<60)
 for n in (21,24,27): idea('age',f'Premier League goals in the season they began aged {n}',tally(lambda i,t,y,a,g_:age(i,y)==n,4))
 for a_,b_,n in ((1992,2000,'in the 1990s'),(2000,2010,'in the 2000s'),(2010,2020,'in the 2010s')): both('era',n,lambda i,t,y,a,g_:a_<=y<b_)
-now={t for t in p[(p.competition_id=='GB1')&(p.season_name=='25/26')].team_id};inpl=lambda t,y:t in now if y==2025 else y in INPL[t]
+inpl=lambda t,y:y>LAST or y in INPL[t]
 champ={(tid[k],y+1992) for y,k in enumerate(PLW)}
 both('fate','for clubs that went down that season',lambda i,t,y,a,g_:not inpl(t,y+1))
 both('fate','for newly promoted clubs',lambda i,t,y,a,g_:y>1992 and not inpl(t,y-1))
@@ -66,7 +57,6 @@ for n,v in SETS.items():
 
 # ---- cups and other leagues. Kept to 2010 onwards or to known players, where the records are good
 pp=p[(p.nb_on_pitch>0)&p.player_id.isin(list(P))].copy();yr_=pp.season_name.astype(str);pp['y']=[int(s[:2])+(1900 if int(s[:2])>40 else 2000) if '/' in s else int(s) for s in yr_]
-pp=pp[pp.season_name!='25/26']
 for ids,n in (({'FAC'},'FA Cup'),({'CGB'},'League Cup'),({'CDR'},'Copa del Rey'),({'DFB'},'German Cup')):
     z=pp[pp.competition_id.isin(ids)&(pp.y>=2010)].groupby('player_id');idea('cup',n+' appearances since 2010',z.nb_on_pitch.sum());idea('cup',n+' goals since 2010',z.goals.sum(),200)
 z=pp[pp.competition_id.isin({'FAC','CGB'})&(pp.y>=2010)].groupby('player_id');idea('cup','FA Cup and League Cup goals since 2010',z.goals.sum(),200)
@@ -95,11 +85,11 @@ comp_=sd[sd.tournament.isin(['FIFA World Cup','UEFA Euro'])]
 scorers('nations','World Cup and Euros goals added together since 1990',comp_[comp_.y>=1990],150)
 
 # ---- money. (The injuries table is no use here: it stops at 15 injuries a player.)
-mv=pd.read_csv(D+'player_market_value.csv');idea('money','Highest ever market value in € millions',(mv.groupby('player_id').value.max()/1e6+.5).astype(int))
+mv=VALUES;idea('money','Highest ever market value in € millions',(mv.groupby('player_id').value.max()/1e6+.5).astype(int))
 for n in (20,30): 
     mv['y']=mv.date_unix.str[:4].astype(int);z=mv[[i in BD and y-BD[i][0]==n for i,y in zip(mv.player_id,mv.y)]];idea('money',f'Market value in € millions in the year they turned {n}',(z.groupby('player_id').value.max()/1e6+.5).astype(int))
 idea('money','All their transfer fees added up, in € millions',(fee.groupby('player_id').m.sum()+.5).astype(int))
-sold=pd.read_csv(D+'transfer_history.csv',usecols=['player_id','transfer_date','from_team_id','transfer_type','transfer_fee']);sold['m']=pd.to_numeric(sold.transfer_fee,errors='coerce')/1e6;sold=sold[(sold.m>=1)&(sold.transfer_type=='Transfer')&(sold.transfer_date<'2025-06-01')]
+sold=TRANSFERS.copy();sold['m']=pd.to_numeric(sold.transfer_fee,errors='coerce')/1e6;sold=sold[(sold.m>=1)&(sold.transfer_type=='Transfer')]
 for t,z in sold.groupby('from_team_id'):
     if t in tn and tn[t] in PLC|{'SL Benfica','FC Porto','Ajax Amsterdam','Borussia Dortmund','AS Monaco','Sporting CP','RB Leipzig','Juventus FC','Real Madrid','FC Barcelona'}: 
         d=(z.groupby('player_id').m.max()+.5).astype(int)

@@ -49,7 +49,7 @@ button:disabled{opacity:.5}:focus-visible{outline:3px solid #fff;outline-offset:
 <section><h2>Players</h2><div class="pl" id="names"></div><div class="row"><button id="addp">Add a player</button><button id="addc">Add the computer</button></div></section>
 <section><h2>Rules</h2><div class="opt" id="opts"></div></section>
 <p id="cinfo" class="dim">Loading players…</p><button class="go" id="start" disabled>Start</button>
-<p class="dim" style="font-size:14px">League and European numbers run to the end of 2024/25, caps to September 2025, World Cup and Euros goals to July 2026. Records before the late 1990s have gaps, and only the biggest names have been filled in. When a number is missing or wrong you can set it yourself during a game. Data: Transfermarkt via the open football-datasets project, international_results, the Fjelstul World Cup Database (CC BY-SA 4.0), and Wikipedia records lists.</p>
+<p class="dim" style="font-size:14px">Premier League numbers come from the league’s own records, from 1992 up to 29 December 2026. Other leagues, cups and Europe run to the end of 2025/26, except the lower English divisions and the Conference League, which stop at 2024/25. Caps are from summer 2026, and older leagues abroad have gaps. When a number is missing or wrong you can set it yourself during a game. Data: the Premier League, Transfermarkt via the open football-datasets and transfermarkt-datasets projects, international_results, the Fjelstul World Cup Database (CC BY-SA 4.0), and Wikipedia records lists.</p>
 </div></main>
 
 <main id="play" hidden>
@@ -160,7 +160,7 @@ if((kind=='also'&&tally.club[k.comp]?.[k.who])||k.who==k.comp||(k.by=='won'&&COM
 else if(kind[0]=='x'){const o=Object.keys(TABLES).filter(x=>x.startsWith('x|'+kind.slice(1)+'|'));k=c('x',any(o).slice(2));if(Math.random()<.2)Object.assign(k,any([{nat:any(['England','France','Brazil','Spain','Netherlands','Scotland','Republic of Ireland'])},{by:'pos',who:any(Object.keys(GROUPS.pos))},{by:'area',who:any(Object.keys(AREA))}]))}
 else if(kind=='wcapps')k=c('a','WC','',Math.random()<.5?any(['Brazil','Germany','Argentina','Italy','England','France','Spain','Netherlands','Mexico']):'');
 else if(kind=='extra')k=c(odds({y:3,u:3,k:3,p:3}),odds({PL:6,CH:2,LL:2,SA:2,BL:2,CL:2}));
-else if(kind=='season'){const y=2012+Math.random()*13|0,m=odds({PL:6,LL:2,SA:2,BL:1});k={...c(m=='PL'?any(['g','gs']):'g',m),era:y+'/'+String(y+1).slice(2)}}
+else if(kind=='season'){const y=2012+Math.random()*14|0,m=odds({PL:6,LL:2,SA:2,BL:1});k={...c(m=='PL'?any(['g','gs']):'g',m),era:y+'/'+String(y+1).slice(2)}}
 else if(kind=='recent'){const m=odds({PL:6,LL:2,SA:2,BL:1});k={...c(odds({a:4,g:4,s:2}),m,'',Math.random()<.5?any(over(tally.nat[m],25)):''),era:'since 2020'}}
 else if(kind=='fee')k=Math.random()<.6?c('f','',any(Object.keys(TABLES).filter(x=>x.startsWith('f||'))).slice(3)):{...c('f',''),...any([{nat:any(HOME)},{by:'pos',who:any(Object.keys(GROUPS.pos))},{by:'boss',who:any(Object.keys(GROUPS.boss))},{by:'area',who:any(Object.keys(AREA))},{}])};
 else if(kind=='euro')k=c(odds({a:60,g:40}),odds({CL:75,EL:25}),any(over(tally.club.CL,60)));
