@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Downloads the raw tables that build.py reads (about 280 MB) into tools/raw, which git ignores.
+# Downloads the raw tables that build.py reads (about 310 MB) into tools/raw, which git ignores.
 set -euo pipefail
 cd "$(dirname "$0")"; mkdir -p raw; cd raw
 T=main/datalake/transfermarkt
-for f in player_performances player_profiles player_national_performances transfer_history; do
+for f in player_performances player_profiles player_national_performances transfer_history player_market_value; do
   curl -fL "https://raw.githubusercontent.com/salimt/football-datasets/$T/$f/$f.csv" -o "$f.csv"
   if head -c 60 "$f.csv" | grep -q git-lfs; then
     curl -fL "https://media.githubusercontent.com/media/salimt/football-datasets/$T/$f/$f.csv" -o "$f.csv"

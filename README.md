@@ -16,7 +16,7 @@ It needs a web server, because the page fetches its data files.
 - `public/data/players.json`: one row per player: name, nationality, birth year, then repeating groups of competition, club index, appearances, goals, assists (-1 means unknown)
 - `public/data/clubs.json`: club names, looked up by index
 - `public/data/groups.json`: groups of players used to narrow a question (teammates, managers, title winners, positions and so on), as gaps between positions in `players.json`
-- `public/data/stats.json`: extra numbers (cards, clean sheets, penalties, single seasons, transfer fees), as pairs of position and number
+- `public/data/stats.json`: extra numbers (cards, clean sheets, penalties, single seasons, transfer fees), as pairs of gap to the next position and number
 - `tools/`: rebuilds the data
 - `tools/awards.json`: award winners and Euro squads read from Wikipedia by `tools/wiki.py`
 
@@ -26,7 +26,7 @@ It needs a web server, because the page fetches its data files.
     pip install pandas
     python3 tools/build.py
 
-Figures added by hand for older players are in `tools/extra.py`. The stars, managers and winners used in questions are listed in `tools/groups.py`.
+Figures added by hand for older players are in `tools/extra.py`. Odd one-off questions (ages, decades, London clubs, surnames, star signs, money) are in `tools/ideas.py`, which is the place to add more. The stars, managers and winners used in questions are listed in `tools/groups.py`.
 
 ## Data
 

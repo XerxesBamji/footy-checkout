@@ -59,7 +59,9 @@ for t,c in [('FIFA World Cup','WC'),('UEFA Euro','EU')]:
         else: hit+=1
         P[i]['rows'].append([c,'',-1,int(k),-1])
 print('tournament scorers matched',hit,'added',miss)
+SCORED=s # groups.py reuses the short names
 exec(open(HERE/'groups.py').read())
+exec(open(HERE/'ideas.py').read())
 clubs=sorted({r[1] for v in P.values() for r in v['rows']});ci={c:i for i,c in enumerate(clubs)}
 L=[]
 for i,v in P.items():
@@ -76,5 +78,7 @@ at={x[2]:n for n,x in enumerate(L)};W=lambda v:json.dumps(v,ensure_ascii=False,s
 gaps=lambda a:[y-x for x,y in zip([0]+a,a)]
 rows=lambda d:',\n'.join(W(k)+':'+W(v) for k,v in d.items())
 open(OUT/'groups.json','w').write('{\n'+',\n'.join(W(k)+':{\n'+rows({n:gaps(sorted(at[j] for j in x if j in at)) for n,x in v.items()})+'}' for k,v in GROUPS.items())+'\n}\n')
-open(OUT/'stats.json','w').write('{\n'+rows({k:[y for j,x in sorted(((at[j],x) for j,x in v.items() if j in at)) for y in (j,x)] for k,v in TABLES.items()})+'\n}\n')
+def pairs(v):
+    a=sorted((at[j],x) for j,x in v.items() if j in at);return [y for g_,x in zip(gaps([j for j,_ in a]),(x for _,x in a)) for y in (g_,x)]
+open(OUT/'stats.json','w').write('{\n'+rows({k:pairs(v) for k,v in TABLES.items()})+'\n}\n')
 print(len(L),'players',len(clubs),'clubs');import os;print(os.path.getsize(OUT/'players.json'))

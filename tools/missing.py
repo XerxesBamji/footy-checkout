@@ -57,7 +57,7 @@ def pl(i):
 hasPL=lambda i:any(r[0]=='PL' for r in P[i]['rows'])
 exec(open(HERE/'careers.py').read())
 CAREER=HERE/'raw'/'wiki_careers.json';CAREER=json.loads(CAREER.read_text()) if CAREER.exists() else {}
-WSTAY=[];todo=[];tabled=0;WFACT={};WHAND={};left=[]
+WSTAY=[];todo=[];tabled=0;WFACT={};WHAND={};WTITLE={};left=[]
 LAND={'West Germany':'Germany','Macedonia':'North Macedonia','FR Yugoslavia':'Yugoslavia','Matabeleland':'Zimbabwe','Birmingham England':'England','USA':'United States','Zaire':'DR Congo'}
 def country(g):
     # (country, True if it is their senior national team): senior side first, then a B or youth side, then birthplace
@@ -76,7 +76,7 @@ for k,(d,o,bad) in WIKI.items():
     if len(d)<3 or not (o or bad): continue
     h=[i for i in born.get('%04d-%02d-%02d'%tuple(d),[]) if same(info[i]['nm'],nm)]
     if any(i in P and hasPL(i) for i in h) or any(hasPL(i) and P[i]['yr'] in (0,d[0]) for i in idx.get(f(nm),[])): continue
-    if any(i in P and hasPL(i) and abs(sum(r[2] for r in P[i]['rows'] if r[0]=='PL')-sum(x[1] for x in o))<=3 and difflib.SequenceMatcher(None,f(info[i]['nm']),f(nm)).ratio()>.6 for i in born.get('%04d-%02d-%02d'%tuple(d),[])): print('same person, other spelling',nm);continue
+    if any(i in P and hasPL(i) and abs(sum(r[2] for r in P[i]['rows'] if r[0]=='PL')-sum(x[1] for x in o))<=3 and (difflib.SequenceMatcher(None,f(info[i]['nm']),f(nm)).ratio()>.6 or sum(x[1] for x in o)>=20) for i in born.get('%04d-%02d-%02d'%tuple(d),[])): print('same person, other spelling',nm);continue
     todo.append(k);c_=career(CAREER.get(k) or [])
     if c_ and not (bad|{x[0] for x in o})<=c_[1]: c_=None
     if c_: o=[(t,a_,g_,y,y+1,0) for (t,y),(a_,g_) in c_[0].items() if a_];tabled+=1
@@ -93,11 +93,13 @@ for k,(d,o,bad) in WIKI.items():
         WSTAY.append((i,t,(lo,hi)))
     P[i]['rows']+=[['PL',tn[t],a_,g_,-1] for t,(a_,g_) in s_.items()]
     WHAND[nm if nm not in WHAND else k]=i
+    WTITLE[k]=i
     if f(P[i]['nm'])!=f(nm): print('listed as',P[i]['nm'],'- Wikipedia:',nm)
     if i<0:
         g=FIELD[k];z=g.get('position','').lower()
         hm=re.search(r'(\d)\.(\d\d)',g.get('height',''));b_=re.match(r'\[*([^|\],\n]*)',g.get('birth_place',''))
         pos=next((v for a_,v in (('goalkeeper','Goalkeeper'),('centre back','Centre-Back'),('centre-back','Centre-Back'),('central defender','Centre-Back'),('left back','Left-Back'),('left-back','Left-Back'),('right back','Right-Back'),('right-back','Right-Back'),('winger','Left Winger'),('striker','Centre-Forward'),('forward','Centre-Forward'),('defensive midfielder','Defensive Midfield'),('attacking midfielder','Attacking Midfield')) if a_ in z),'')
         WFACT[i]=(pos,'',float(hm[1]+hm[2]) if hm else 0,b_[1].strip() if b_ else '')
+todo+=[k for k in BOX if re.sub(r' \(.*','',k) in {v['nm'] for i,v in P.items() if i<0 and hasPL(i)} and k not in todo] # hand-entered players, for ideas.py
 (HERE/'raw'/'wiki_todo.json').write_text(json.dumps({'left':todo},ensure_ascii=False))
 print('added from Wikipedia',len(WHAND),'(season tables read',tabled,') left out',len(left),'; run wiki_careers.py, then build again, if tables are missing for',sum(k not in CAREER for k in todo))
